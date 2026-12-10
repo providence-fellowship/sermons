@@ -27,6 +27,8 @@ def labels(text, strict=False):
         ("Romans 8, verse 1", ["Romans 8:1"]),
         ("Romans 8:28 and 2 Corinthians 5:17", ["Romans 8:28", "2 Corinthians 5:17"]),
         ("Ephesians 2, verses 8 and 9", ["Ephesians 2:8-9"]),
+        ("I do want to read Matthew 28, 18 through 20.", ["Matthew 28:18-20"]),
+        ("Romans 8, 12 people came", ["Romans 8"]),
     ],
 )
 def test_transcript_refs(text, expected):

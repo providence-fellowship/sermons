@@ -1,0 +1,1586 @@
+{
+ "model": "large-v3-turbo",
+ "duration": 2911.7,
+ "segments": [
+  [
+   1.9,
+   9.8,
+   "Hey, this morning we have a special guest with us, Pastor Andy Wolfe from Hope, and we know Hope and Pastor Andy."
+  ],
+  [
+   9.8,
+   25.0,
+   "They were so good to house us for almost like two and a half years, three years, something like that, and they were nothing but good and kind and generous to lend all that they had to us as a church."
+  ],
+  [
+   25.24,
+   30.66,
+   "So that was a good season, and I'm so grateful for them, always will be."
+  ],
+  [
+   31.08,
+   37.68,
+   "I'm grateful to Andy, his friendship, and just his encouragements to me more and more over time."
+  ],
+  [
+   37.88,
+   42.88,
+   "So he is here this morning to bring the word to us, and I know it will be wonderful."
+  ],
+  [
+   43.2,
+   58.52,
+   "So Andy can come. Well, it's good to be with you guys this morning."
+  ],
+  [
+   58.96,
+   63.58,
+   "I bring you greetings from Hope, and it's good to see you all."
+  ],
+  [
+   64.0,
+   76.14,
+   "And I'm kind of sad because I don't get to see you guys more regularly on Sunday evenings, but I'm glad that God has brought you guys here and regularly praying for you guys."
+  ],
+  [
+   76.42,
+   83.72,
+   "You're kind of in my path between my home and heading over to the church, so I'm often thanking you guys as I drive down Wall Triana here."
+  ],
+  [
+   84.66,
+   100.26,
+   "Chad and I have continued to spend some time together, and it's always an encouragement to see what God's doing in his life and in your guys' life, and so continue to pray that God would bless you and continue to open up avenues."
+  ],
+  [
+   105.65,
+   111.53,
+   "It's great to be with you guys. If you have your Bibles, go ahead and open them up to Matthew chapter 9."
+  ],
+  [
+   111.69,
+   123.31,
+   "I hope we have been taking a journey through the Gospel of Matthew, and we took quite a while to get through the Sermon on the Mount, as I think you should."
+  ],
+  [
+   123.8,
+   131.68,
+   "And so now we're heading more into the narrative passages, and this passage is one that we covered a few weeks ago that I wanted to share with you."
+  ],
+  [
+   132.06,
+   138.08,
+   "But before we do, let me pray, and then actually let me read the passage first, and then let me pray."
+  ],
+  [
+   139.54,
+   143.18,
+   "Matthew 9, starting in verse 9 down through verse 13."
+  ],
+  [
+   144.39,
+   154.27,
+   "This is what God's Word says. As Jesus passed on from there, he saw a man called Matthew sitting at the tax booth."
+  ],
+  [
+   154.92,
+   160.53,
+   "And he said to him, Follow me. And he rose and followed him."
+  ],
+  [
+   161.24,
+   164.08,
+   "And Jesus reclined at table in the house."
+  ],
+  [
+   164.6,
+   169.4,
+   "Behold, many tax collectors and sinners came and were reclining with Jesus and his disciples."
+  ],
+  [
+   169.78,
+   178.18,
+   "And when the Pharisees saw this, they said to his disciples, Why does your teacher eat with tax collectors and sinners?"
+  ],
+  [
+   180.19,
+   185.21,
+   "But when he heard it, he said, Those who are well have no need of a physician."
+  ],
+  [
+   197.36,
+   210.62,
+   "Let's pray. God, I thank You that You call us to Yourself."
+  ],
+  [
+   211.16,
+   221.64,
+   "You call us and You make us Your own. And Lord, I thank You that You don't just call us to You, but You call us into a community of faith."
+  ],
+  [
+   222.32,
+   225.88,
+   "And Lord, I thank you for Providence and what you're doing here."
+  ],
+  [
+   226.08,
+   229.2,
+   "I thank you for the partnership and the connection."
+  ],
+  [
+   230.2,
+   235.02,
+   "Lord, I thank you that you are working in their midst."
+  ],
+  [
+   236.22,
+   250.75,
+   "And Lord, I pray this morning that as we open up your word, as we seek to understand what you have for us, Lord, that our hearts would be open, that our ears would be open, not just to learn and understand, but to be transformed."
+  ],
+  [
+   253.76,
+   263.48,
+   "Lord, I thank You that Your Word is powerful to do that work, and I thank You that Your Spirit is active among us to do that work in us."
+  ],
+  [
+   263.58,
+   274.11,
+   "Lord, I confess my complete inability to do any of that, and yet You are not only capable, but You're desiring to work."
+  ],
+  [
+   274.89,
+   278.93,
+   "And so, Lord, open our eyes to our sin."
+  ],
+  [
+   279.11,
+   286.77,
+   "Open our eyes to our Savior. Help us to Lord, come and worship Him."
+  ],
+  [
+   287.57,
+   291.13,
+   "And Lord, follow Him as He leads us this morning."
+  ],
+  [
+   291.81,
+   294.55,
+   "So do that work in us this morning, in Jesus' name."
+  ],
+  [
+   294.95,
+   305.16,
+   "Amen. You know, there's a theme in Scripture that we often, I think, especially as parents, like to repeat."
+  ],
+  [
+   305.66,
+   308.02,
+   "And it comes up in several different places."
+  ],
+  [
+   309.1,
+   319.24,
+   "It comes up prominently... In the book of 1 Corinthians chapter 15 when Paul actually quotes a poet and he says, bad company corrupts good morals."
+  ],
+  [
+   319.8,
+   325.7,
+   "As a parent, we are concerned about who our kids hang out with."
+  ],
+  [
+   326.0,
+   337.1,
+   "And probably you have either had those discussions or you've been in those discussions of who it is that you are around and who your parents tell you you should be around."
+  ],
+  [
+   337.48,
+   348.28,
+   "Proverbs brings this up. Prominently in Proverbs 13, verse 20, when it says, whoever walks with the wise becomes wise, but the company of fools suffers harm."
+  ],
+  [
+   349.41,
+   357.93,
+   "And I've had many conversations with my own kids asking them the question, are you in the company of the wise or are you in the company of fools?"
+  ],
+  [
+   358.35,
+   366.99,
+   "And when your kids do something that's foolish, oftentimes it is connected to the fools that they hang out with."
+  ],
+  [
+   368.37,
+   378.73,
+   "The writer of Psalm 1, He says it this way, Blessed is the man who walks in the counsel of the wicked, nor stands in the seat of sinners, nor sits in the seat of scoffers."
+  ],
+  [
+   380.05,
+   387.55,
+   "He's connecting who it is that you hang with, who it is that you are around, to how it is they are oriented towards God."
+  ],
+  [
+   388.13,
+   391.8,
+   "When I was growing up, we used to call this peer pressure, right?"
+  ],
+  [
+   392.4,
+   402.54,
+   "And the question that my parents would ask me, and I'm sure that you might have heard before or been asked before, is if your Friends jumped off a bridge."
+  ],
+  [
+   402.82,
+   409.08,
+   "Would you jump off a bridge? And the correct answer to that question is, well, it depends on how high the bridge is, right?"
+  ],
+  [
+   410.08,
+   412.22,
+   "You've got to know the context of the bridge."
+  ],
+  [
+   412.38,
+   415.62,
+   "Like, some bridges are fun to jump off of, and I probably would jump off that bridge."
+  ],
+  [
+   417.25,
+   424.53,
+   "But we have this idea that those that we are around pressure us into a certain path."
+  ],
+  [
+   425.25,
+   431.23,
+   "And it is good and wise for us as parents to consider who it is that it's influencing."
+  ],
+  [
+   431.77,
+   445.81,
+   "Not only our kids, but ourselves. But here in this text, I want you to think about that principle maybe a little bit differently, because I think what Jesus does here actually turns that idea upside down."
+  ],
+  [
+   447.89,
+   458.09,
+   "And as we watch Jesus, it should cause us to think more clearly about not only his mission, but reconsider our mission as well."
+  ],
+  [
+   459.89,
+   472.87,
+   "The book of Matthew It was written by Matthew, a close associated apostle of Jesus, and it's been written with the kind of perspective to show Jesus as the King."
+  ],
+  [
+   473.41,
+   484.13,
+   "You can look at the first few chapters, and really, these are set up so that you can see the genealogy and the place where the King comes from."
+  ],
+  [
+   484.51,
+   497.15,
+   "And then if you look at the next few chapters, chapters 3 and 4, it's really kind of the confirmation and the emergence of the king as he goes into the wilderness and he comes out to be presented by John the Baptist."
+  ],
+  [
+   498.72,
+   513.35,
+   "And then in chapters 5 through 7, I would say you get the teaching or the presentation of the kingdom as he says, listen, you have a certain idea of what a kingdom looks like, but I'm going to tell you what... My kingdom looks like."
+  ],
+  [
+   513.47,
+   516.79,
+   "And it looks very different than the kingdoms of this world."
+  ],
+  [
+   517.65,
+   531.27,
+   "But then as you get into chapters 8 and 9, what happens is this kingdom that has been introduced with the king coming, this kingdom that has been described with the king talking about it, begins to emerge."
+  ],
+  [
+   531.45,
+   541.59,
+   "And the authority of the king steps into full view as he heals the sick, as he... He preaches as he shows his power over the natural and over the supernatural."
+  ],
+  [
+   543.32,
+   549.28,
+   "And here, in chapter 9, is another instance of this kingdom breaking into reality."
+  ],
+  [
+   550.53,
+   555.55,
+   "And he does it, Matthew does it here, by highlighting his own call to Jesus."
+  ],
+  [
+   558.23,
+   560.47,
+   "It helps if we see a couple things here."
+  ],
+  [
+   560.59,
+   565.27,
+   "The first thing that we see is what I would call the calling of a sinner."
+  ],
+  [
+   565.97,
+   579.67,
+   "Look at verse 9 again. On from there, he saw a man called Matthew sitting at the tax booth, and he said to him, Follow me."
+  ],
+  [
+   580.09,
+   586.77,
+   "And he rose, and he followed him. Now, up to this point, Matthew has been unintroduced."
+  ],
+  [
+   586.93,
+   593.55,
+   "He's introduced a few of the followers of Jesus, he's talked about the crowds, but he has been unnamed up to this point in the book."
+  ],
+  [
+   593.67,
+   597.93,
+   "And for the first time, we're introduced to the writer of this book."
+  ],
+  [
+   598.8,
+   601.62,
+   "But he does it in a very unassuming kind of way."
+  ],
+  [
+   603.91,
+   612.06,
+   "It's a few sentences, but you have to get the context of the first century world to understand it."
+  ],
+  [
+   613.47,
+   617.81,
+   "Jesus is coming from crossing the Sea of Galilee."
+  ],
+  [
+   617.95,
+   622.95,
+   "He's coming into the city of Capernaum, which was his kind of home base for his mission at this time."
+  ],
+  [
+   623.37,
+   639.25,
+   "He's maybe even walking up the shore, and he comes to this tax collector's Now, to understand this, you have to understand a little bit about tax collectors."
+  ],
+  [
+   639.65,
+   644.99,
+   "The ancient Near East world tax collectors were Jews that worked for the Romans."
+  ],
+  [
+   646.17,
+   650.73,
+   "They were really kind of betrayers of their own ethnicity."
+  ],
+  [
+   650.73,
+   658.93,
+   "They were kind of the people that were looked down upon because they had allied themselves with the occupying force."
+  ],
+  [
+   661.0,
+   668.42,
+   "And they would sit at the edge of town, and as commerce would come in and out, they would collect the money that was due to the Roman authorities."
+  ],
+  [
+   668.9,
+   682.28,
+   "In this case, maybe he's sitting at the edge of the Sea of Galilee, and his fishermen had gone, and they had caught their daily catch, and they would come in, and there would be an accounting, and they would figure out how much they owed as their tax."
+  ],
+  [
+   684.98,
+   688.3,
+   "They were known mainly for their corruption."
+  ],
+  [
+   695.05,
+   702.03,
+   "They didn't earn a normal wage. Their wages were normally by taking some off the top of the taxes."
+  ],
+  [
+   703.09,
+   716.37,
+   "They were allowed to take a certain amount and to say the Roman government charges you this, but we're going to add a 1% or 2% or 5% fee, and that would be their commission off of this work."
+  ],
+  [
+   716.83,
+   723.85,
+   "And so it was a regular source of income, but it was also a regular way that they could extort the people."
+  ],
+  [
+   724.42,
+   729.34,
+   "Because they had the power of the Roman government behind them, and they could say, here is what you need to pay."
+  ],
+  [
+   731.38,
+   742.56,
+   "In fact, they were so known for their corruption that when some of them come to John the Baptist in Luke chapter 3, and they ask John the Baptist, well, how is it that we should repent?"
+  ],
+  [
+   742.56,
+   745.88,
+   "How is it that we should seek to follow what you're doing?"
+  ],
+  [
+   745.92,
+   749.14,
+   "He says to them, collect no more than you're due."
+  ],
+  [
+   751.61,
+   756.29,
+   "Meaning that it was a regular ongoing practice that they collected more."
+  ],
+  [
+   759.18,
+   777.21,
+   "And no doubt it was not just the financial, but it was just even their alignment with the nation of Rome that they would interact and eat and ritually be unclean on a regular basis that these tax collectors were looked down upon."
+  ],
+  [
+   779.8,
+   791.13,
+   "And Jesus walks up to this tax booth, seeing this man Matthew, who was Very likely an outcast to those that were around him."
+  ],
+  [
+   791.29,
+   795.79,
+   "And he looks at him and simply says to him, follow me."
+  ],
+  [
+   799.12,
+   802.92,
+   "Now, it's a simple statement. It's a simple command."
+  ],
+  [
+   804.7,
+   806.76,
+   "But I want you to see the weight of it."
+  ],
+  [
+   807.69,
+   815.77,
+   "Because as he says to Matthew, follow me, it's not just him saying, oh, just come and come check out my ministry."
+  ],
+  [
+   816.01,
+   820.73,
+   "Come spend some time with me. He's saying to Matthew, come and follow me."
+  ],
+  [
+   821.94,
+   833.37,
+   "Matthew doesn't record it, and I think it's interesting to note that he doesn't, but Luke records the fact that he leaves everything to follow Jesus."
+  ],
+  [
+   834.48,
+   843.24,
+   "It's not just that he steps out of the booth and he has a conversation, but he literally leaves everything that he has to follow Jesus."
+  ],
+  [
+   843.58,
+   846.44,
+   "And this was different than the other disciples."
+  ],
+  [
+   846.44,
+   848.32,
+   "It was different than the other apostles."
+  ],
+  [
+   849.45,
+   855.37,
+   "A few chapters ago in Matthew, Jesus had called these other disciples to him, and they were fishermen."
+  ],
+  [
+   855.87,
+   864.15,
+   "And they were likely fishermen because they were fishermen, and their fathers were fishermen, and their grandfathers and their uncles were fishermen, and so it was a family business."
+  ],
+  [
+   865.41,
+   872.51,
+   "And so when Jesus calls those disciples to him, they simply step out of the family business and everybody else keeps running it."
+  ],
+  [
+   872.69,
+   877.95,
+   "And we know that that's the case because when Jesus is crucified, what do they do?"
+  ],
+  [
+   879.42,
+   889.37,
+   "They go back. They're fishing again. And so, while they were following Jesus, they kind of had a backup plan."
+  ],
+  [
+   889.76,
+   892.78,
+   "They had an opportunity to go back to something else."
+  ],
+  [
+   893.9,
+   895.84,
+   "But that was not the case with Matthew."
+  ],
+  [
+   897.2,
+   912.8,
+   "Matthew, sitting in this tax collector's booth, earning a significant wage, when he stepped out of the tax collector's booth, there was no doubt someone right behind him willing to step into it."
+  ],
+  [
+   914.44,
+   927.71,
+   "This was a lucrative career, and all it meant that you had to align yourself with the Romans, and so if he stepped out of the way, surely somebody else would step in and begin to collect these taxes."
+  ],
+  [
+   930.22,
+   937.88,
+   "It's an interesting picture, it's an interesting view here of what it means to follow Jesus, right?"
+  ],
+  [
+   939.17,
+   946.68,
+   "An immediate obedience, but an obedience that was costly to Matthew."
+  ],
+  [
+   948.62,
+   956.26,
+   "It doesn't tell us here in this text Jesus' previous interactions with Matthew."
+  ],
+  [
+   956.26,
+   962.7,
+   "It's quite possible and probably probable that Matthew had heard and seen Jesus before."
+  ],
+  [
+   963.45,
+   968.24,
+   "Jesus was... Famous here in Capernaum. He had done miracles."
+  ],
+  [
+   968.24,
+   974.48,
+   "He had done teaching. And it's possible that Matthew was there in the crowd listening and hearing."
+  ],
+  [
+   974.48,
+   980.92,
+   "So I don't want you to get the impression that Jesus just walks up to this tax collector's booth and he looks Matthew in the eye and he says, follow me."
+  ],
+  [
+   981.18,
+   985.92,
+   "And not knowing anything about him or what he was teaching, Matthew just kind of went, oh, okay."
+  ],
+  [
+   991.02,
+   1003.4,
+   "But he does follow him in such a way that it's immediate, complete, and full obedience, leaving behind all that he has to follow Jesus."
+  ],
+  [
+   1006.17,
+   1010.49,
+   "This would be something that would affect Matthew for the rest of his life."
+  ],
+  [
+   1011.96,
+   1016.4,
+   "And no doubt this moment was one that he was excited about."
+  ],
+  [
+   1017.4,
+   1021.66,
+   "In fact, he was so excited that he decides to throw a party."
+  ],
+  [
+   1023.35,
+   1037.16,
+   "Look at verse 10. And as Jesus reclined at table in the house, behold, many tax collectors and sinners came, and were reclining with Jesus and his disciples."
+  ],
+  [
+   1039.55,
+   1047.49,
+   "Jesus had called this sinner, he called this tax collector, and now this tax collector wants to tell his friends."
+  ],
+  [
+   1048.38,
+   1052.5,
+   "And so how do you tell your friends? You throw a party."
+  ],
+  [
+   1052.82,
+   1056.66,
+   "You say, I want to introduce you to this person that I met."
+  ],
+  [
+   1056.8,
+   1075.17,
+   "I want you to come and to meet. This person that I've left everything behind, I want you to understand who he is, and all of his friends were fellow workmates, fellow tax collectors, fellow sinners, as they're named."
+  ],
+  [
+   1077.33,
+   1083.63,
+   "Again, we have to understand a little bit about the first century world to understand this statement of tax collectors and sinners."
+  ],
+  [
+   1085.29,
+   1088.69,
+   "They might have included all kinds of different people."
+  ],
+  [
+   1090.07,
+   1095.1,
+   "Sinners might have included those that didn't follow The purity laws."
+  ],
+  [
+   1095.66,
+   1103.58,
+   "They didn't exactly follow all of the laws of the Old Testament and so that they were regularly and habitually unclean."
+  ],
+  [
+   1105.74,
+   1109.54,
+   "Maybe there are people that worked regularly on the Sabbath."
+  ],
+  [
+   1111.61,
+   1116.31,
+   "They would have been seen as sinners because those aren't the religious righteous people."
+  ],
+  [
+   1116.55,
+   1118.25,
+   "Those are not the people that are at temple."
+  ],
+  [
+   1118.49,
+   1123.06,
+   "Those are the people that are the sinners."
+  ],
+  [
+   1125.08,
+   1145.16,
+   "In some ways they could have just been Those people that were common or uneducated to the Pharisees, basically anybody who was not a Pharisee was in the category of a sinner because they didn't understand, they didn't follow all of the rules, they didn't even know all the rules, and so they were a sinner."
+  ],
+  [
+   1147.26,
+   1156.78,
+   "But it could have been much more difficult, much more public in the nature of their sin."
+  ],
+  [
+   1158.83,
+   1167.57,
+   "Matthew, when he talks about this group in Matthew 21 verses 32, he includes tax collectors and sinners and prostitutes."
+  ],
+  [
+   1170.25,
+   1172.95,
+   "These are people that were known for their sin."
+  ],
+  [
+   1173.07,
+   1177.73,
+   "They weren't just casually missing the law, but they were actually known for their sin."
+  ],
+  [
+   1180.37,
+   1185.27,
+   "And that is the collection of people that Jesus is here reclining at the table with."
+  ],
+  [
+   1189.81,
+   1191.99,
+   "I want you to get that picture for a second."
+  ],
+  [
+   1193.87,
+   1214.73,
+   "Jesus is invited to this meal. And he is there at this table interacting, maybe laughing, enjoying their company, eating with them, which in that culture, much like our culture today, would be a sign of hospitality and connection."
+  ],
+  [
+   1216.64,
+   1223.88,
+   "And he's sharing this meal with them. But there's a bit of controversy going on."
+  ],
+  [
+   1225.29,
+   1241.73,
+   "Because Jesus, this teacher, Jesus, this one who had declared the reality of the kingdom, is connecting himself, he is putting himself in the proximity of tax collectors and sinners."
+  ],
+  [
+   1245.9,
+   1251.22,
+   "Some people have some questions. Look at verse 11."
+  ],
+  [
+   1253.12,
+   1260.28,
+   "And when the Pharisees saw this, they said to his disciples, why does your teacher eat with tax collectors and sinners?"
+  ],
+  [
+   1261.26,
+   1263.44,
+   "Now again, I want you to get the picture here."
+  ],
+  [
+   1263.7,
+   1272.26,
+   "I don't think That Jesus is here having this dinner party and kind of peeking through the windows are the Pharisees."
+  ],
+  [
+   1273.16,
+   1277.94,
+   "I don't think they're kind of following him around and looking and going, okay, what is Jesus doing?"
+  ],
+  [
+   1279.33,
+   1286.36,
+   "But it was so notorious, it was so noteworthy that the word got out."
+  ],
+  [
+   1289.32,
+   1298.95,
+   "Somebody told them. It was so scandalous that Jesus would even be with these people that the word got back to them."
+  ],
+  [
+   1300.62,
+   1307.2,
+   "And these Pharisees, these religious leaders, these scribes wanted to know why."
+  ],
+  [
+   1309.86,
+   1317.49,
+   "Why would you do that? Why would you know those people?"
+  ],
+  [
+   1318.24,
+   1331.95,
+   "Why would you hang out with them? You see, for the scribes and the Pharisees, what it meant to be holy was to be separate."
+  ],
+  [
+   1335.79,
+   1345.0,
+   "Somewhat understandable, because even the origin of the word holy in the Old Testament has to be with being separated and being set aside."
+  ],
+  [
+   1346.12,
+   1363.69,
+   "But they had taken it that we are the righteous ones, we are the holy ones, and those people over there are the sinners, those people over there are the tax collectors, those people over there are the unholy ones, and we do not want to defile ourselves by being even close to them."
+  ],
+  [
+   1365.8,
+   1373.6,
+   "And so they approach the disciples. I think it's interesting and noteworthy that they approach the disciples and they don't approach Jesus."
+  ],
+  [
+   1375.68,
+   1379.48,
+   "They don't go to Jesus, they're actually going to the disciples."
+  ],
+  [
+   1379.48,
+   1382.14,
+   "And I think it says something about their question."
+  ],
+  [
+   1384.32,
+   1397.7,
+   "In other places, even as we get down to the next few verses, I think there are legitimate theological questions that are being asked, like the Apostles of John coming and saying, why don't your disciples fast?"
+  ],
+  [
+   1397.7,
+   1404.14,
+   "I think that's a legitimate question. I think they're wrestling with some theological issues."
+  ],
+  [
+   1404.58,
+   1407.86,
+   "Here, I don't think that the Pharisees are asking a question."
+  ],
+  [
+   1407.96,
+   1413.58,
+   "I think they're making an accusation, and they're just doing it in the form of a question."
+  ],
+  [
+   1415.06,
+   1420.72,
+   "They're casting doubt. They're going to the disciples because they want to put kind of a pebble in their shoe."
+  ],
+  [
+   1420.92,
+   1425.0,
+   "They want to say, is this guy really the guy you should be following?"
+  ],
+  [
+   1425.52,
+   1427.26,
+   "Don't you know who he's hanging out with?"
+  ],
+  [
+   1427.36,
+   1434.72,
+   "Don't you see what he's doing? And so they forward this accusation."
+  ],
+  [
+   1435.38,
+   1439.42,
+   "Why does your teacher eat with tax collectors and sinners?"
+  ],
+  [
+   1439.6,
+   1442.18,
+   "Doesn't he know who they are? Doesn't he know where they've been?"
+  ],
+  [
+   1442.32,
+   1447.4,
+   "Doesn't he know what they are doing? Doesn't He know what they believe?"
+  ],
+  [
+   1447.74,
+   1450.12,
+   "Doesn't He know who they hang out with?"
+  ],
+  [
+   1456.14,
+   1469.85,
+   "And Jesus answers the question by pointing back to His mission and mindset, and I think this is where it confronts us with our mission and our mindset."
+  ],
+  [
+   1472.6,
+   1493.52,
+   "Look at Jesus' answer, verse 12. He starts with the mission."
+  ],
+  [
+   1496.62,
+   1500.7,
+   "Jesus came with a specific mission in mind."
+  ],
+  [
+   1501.95,
+   1508.03,
+   "And it was clear, even in the book of Matthew, the writer is clear about what that mission is."
+  ],
+  [
+   1509.11,
+   1531.28,
+   "And it's clear from the very beginning, Matthew 1, verse 21, as the angel talks to Mary, it says, He says, I came on a mission, and the mission was, is to save people."
+  ],
+  [
+   1534.22,
+   1540.93,
+   "Now, these verses are before the advent of well visits, right?"
+  ],
+  [
+   1541.31,
+   1550.71,
+   "Some of you that are good go to the doctor regularly, which is none of you guys, right?"
+  ],
+  [
+   1550.99,
+   1557.49,
+   "We avoid the doctor as much as possible, except when your wife, you know, It convinces you that you're supposed to go."
+  ],
+  [
+   1559.39,
+   1564.21,
+   "So we don't just go show up to the doctor being well and say everything's good."
+  ],
+  [
+   1565.79,
+   1568.75,
+   "You show up to the doctor when you are sick."
+  ],
+  [
+   1569.05,
+   1571.95,
+   "You go to the hospital when there's a problem."
+  ],
+  [
+   1572.59,
+   1575.55,
+   "But I want you to imagine this backwards for a second."
+  ],
+  [
+   1576.56,
+   1586.94,
+   "What if you were to go into the doctor's office and you were to sit in the waiting room and you were to sit there for 10 minutes, 15 minutes?"
+  ],
+  [
+   1587.8,
+   1596.01,
+   "20 minutes, an hour, two hours. Some of you are saying that's what my normal doctor visit is like, right?"
+  ],
+  [
+   1597.63,
+   1605.15,
+   "And eventually you walk up and you knock on the little window and you say, hey, am I going to be seen today?"
+  ],
+  [
+   1607.47,
+   1612.26,
+   "And the lady at the counter says, well, I don't know."
+  ],
+  [
+   1613.59,
+   1619.78,
+   "There's a lot of sick people out here. And the doctor's not sure he wants to go out and hang out with all the sick people."
+  ],
+  [
+   1622.92,
+   1628.81,
+   "You would be like, what? Like, that's your job."
+  ],
+  [
+   1629.25,
+   1634.06,
+   "That's your mission. Like, that's the point of you being here."
+  ],
+  [
+   1638.89,
+   1646.09,
+   "Jesus says His mission is to come to be with those who are sick."
+  ],
+  [
+   1647.1,
+   1651.58,
+   "Those who are well have no need of a physician, only those who are sick."
+  ],
+  [
+   1655.33,
+   1662.8,
+   "He says, that's why I'm here. In other words, He's saying, why would I not hang out with tax collectors and sinners?"
+  ],
+  [
+   1662.82,
+   1670.72,
+   "Why would I not hang out with the sickest of people Because these are the people that need what I have."
+  ],
+  [
+   1672.7,
+   1677.96,
+   "He was developing and helping them see the very mission that he was on."
+  ],
+  [
+   1680.94,
+   1684.64,
+   "But it wasn't just about mission, it was also about a mindset."
+  ],
+  [
+   1687.99,
+   1692.71,
+   "He says, let me give you another picture, another example."
+  ],
+  [
+   1693.98,
+   1698.71,
+   "Verse 13, go and learn what this means."
+  ],
+  [
+   1699.61,
+   1703.49,
+   "Whenever you see something like that in Scripture, it's good for us to kind of take note of it."
+  ],
+  [
+   1705.44,
+   1712.0,
+   "Because Jesus here is not Just spouting off a proverb, he's actually pointing them back."
+  ],
+  [
+   1714.77,
+   1718.85,
+   "Much of the book of Matthew, I told you, was written to a Jewish audience."
+  ],
+  [
+   1719.05,
+   1724.71,
+   "Matthew was trying to help people see the glory and the reality of Jesus as the King."
+  ],
+  [
+   1725.07,
+   1733.33,
+   "And so much of Matthew points them back and brings them forward, points them back and brings them forward, shows them the pictures in the Old Testament and brings them forward."
+  ],
+  [
+   1733.51,
+   1735.31,
+   "And here Jesus is doing that same thing."
+  ],
+  [
+   1735.43,
+   1737.91,
+   "He says, listen, you think you're learned."
+  ],
+  [
+   1739.08,
+   1743.66,
+   "You think you are the scholars? You think you understand truth?"
+  ],
+  [
+   1745.89,
+   1750.76,
+   "You need to go back to school. Go and learn!"
+  ],
+  [
+   1752.53,
+   1767.6,
+   "And he points them back to Hosea 6-6. The book of Hosea 6-6 says this, For I desire steadfast love and not sacrifice the knowledge of God rather than burnt offerings."
+  ],
+  [
+   1770.33,
+   1777.2,
+   "In other words, he's saying to them, you guys, do you even know your Old Testament?"
+  ],
+  [
+   1780.9,
+   1794.17,
+   "The whole book of Hosea is this brutal book that talks about the glory and the grace of God even in the midst of spiritual adultery."
+  ],
+  [
+   1799.5,
+   1811.59,
+   "What we would think that that would require is for those people to become religious, but the problem was is they were religious, but it had nothing to do with their heart."
+  ],
+  [
+   1813.71,
+   1822.74,
+   "And so here in Hosea he says, listen, I'm not interested in your sacrifice."
+  ],
+  [
+   1822.74,
+   1826.86,
+   "I'm not interested in your ritual. I'm not interested in your do-goodism."
+  ],
+  [
+   1827.14,
+   1831.2,
+   "I'm not interested in you just going and performing things."
+  ],
+  [
+   1831.2,
+   1842.83,
+   "I'm interested in your love for me. I'm interested in the knowledge that you have for God rather than the things that you will do for God."
+  ],
+  [
+   1845.34,
+   1852.06,
+   "He says, I want you to understand and love and follow me and not just do religious things."
+  ],
+  [
+   1858.0,
+   1861.02,
+   "Jesus is saying here, it's a change in your mindset."
+  ],
+  [
+   1863.18,
+   1876.1,
+   "I desire mercy and not sacrifice. You see, I think what Jesus is doing here is dividing the world a different way than we normally do."
+  ],
+  [
+   1878.49,
+   1881.41,
+   "Even a different way than the Pharisees were doing it."
+  ],
+  [
+   1881.82,
+   1884.52,
+   "The Pharisees had the world divided up fairly simply."
+  ],
+  [
+   1884.68,
+   1889.66,
+   "It was very black and white. There were good people and there were bad people."
+  ],
+  [
+   1892.57,
+   1895.57,
+   "There were religious people and there were sinners."
+  ],
+  [
+   1896.27,
+   1898.37,
+   "And that was the division of the world."
+  ],
+  [
+   1900.54,
+   1903.1,
+   "There was religious and there was pagan."
+  ],
+  [
+   1905.68,
+   1908.82,
+   "But Jesus divides the world up differently."
+  ],
+  [
+   1910.52,
+   1917.22,
+   "He doesn't divide it up into good and bad, but what he does is he divides it up into the humble and the arrogant."
+  ],
+  [
+   1919.38,
+   1926.82,
+   "He divides it up between those that see the reality of their sin and those who do not."
+  ],
+  [
+   1929.6,
+   1943.41,
+   "You see, what The Pharisees failed to see is they had a terminal condition, but they just didn't understand the diagnosis."
+  ],
+  [
+   1944.19,
+   1954.05,
+   "They were standing outside the party and saying, those are the sinners, but the problem was is the sinners were inside and outside."
+  ],
+  [
+   1955.67,
+   1961.47,
+   "The difference was not their state, the difference was whether they acknowledged the reality of their state."
+  ],
+  [
+   1966.05,
+   1977.07,
+   "I don't know if you've ever been around people That have come to the end of things in their life, but it's pretty refreshing, actually."
+  ],
+  [
+   1979.86,
+   2002.25,
+   "If you've ever been around a group of people, whether it's those that are kind of at the end of their rope in homeless ministry, whether it's those that are suffering with some kind of addiction, and you sit down with them, one thing you don't have to tell them is that they're sinners or that they have a problem."
+  ],
+  [
+   2005.56,
+   2020.37,
+   "But oftentimes, when we get to Together in church, what we do is we become religious people, and we are the good, righteous, kind, moral people."
+  ],
+  [
+   2021.21,
+   2027.91,
+   "And those people, whoever those people are, are the people that are out there with the real issues."
+  ],
+  [
+   2031.31,
+   2038.72,
+   "Jesus says, I've come to call not the righteous, but sinners."
+  ],
+  [
+   2040.62,
+   2044.88,
+   "See, the difference was not whether they were inside the party or outside the party."
+  ],
+  [
+   2044.98,
+   2047.92,
+   "The difference was not where they worked or what they did."
+  ],
+  [
+   2048.12,
+   2052.14,
+   "The difference was whether they acknowledged their position before God."
+  ],
+  [
+   2058.72,
+   2062.96,
+   "The question becomes, for us, how do we do with this?"
+  ],
+  [
+   2064.02,
+   2070.24,
+   "How do we think about this? What is it that we should apply out of this?"
+  ],
+  [
+   2072.32,
+   2076.88,
+   "Well, my first question is, what is your view of yourself?"
+  ],
+  [
+   2079.21,
+   2083.54,
+   "What is your orientation? How do you see yourself?"
+  ],
+  [
+   2083.76,
+   2089.74,
+   "Do you see yourself as righteous and good, or do you see yourself as a sinner?"
+  ],
+  [
+   2093.06,
+   2108.2,
+   "One of my favorite ways to describe the gospel, and it's not original with me, is that people of the gospel are blind beggars that have found bread and are simply telling other blind beggars where to find it."
+  ],
+  [
+   2111.43,
+   2121.55,
+   "The truth is that none of us have earned the reality of what Christ has done for us in His perfect life, His sacrificial death, and His glorious resurrection."
+  ],
+  [
+   2121.91,
+   2134.15,
+   "Yet oftentimes what we do is we divide up the world between the good and the bad, and mysteriously sometimes we're always in the good and somebody else is in the bad."
+  ],
+  [
+   2138.39,
+   2144.26,
+   "So the first question that this text begs us to ask is what is our orientation?"
+  ],
+  [
+   2146.55,
+   2151.82,
+   "How do we see ourselves? Are we the humble or are we the proud?"
+  ],
+  [
+   2152.12,
+   2159.4,
+   "Are we those that acknowledge our sickness or are those that we just haven't really wanted to listen to the diagnosis?"
+  ],
+  [
+   2161.72,
+   2166.88,
+   "Or maybe even worse, we think that we have somehow overcome that diagnosis."
+  ],
+  [
+   2173.03,
+   2186.65,
+   "The second thing that I think this text begs us to ask is where are we and why are we at a certain place at the scale between what I would call Isolation and influence."
+  ],
+  [
+   2194.45,
+   2208.01,
+   "I mentioned at the beginning several texts, several statements, several proverbs that we think about how we are connected to or who we are influenced by."
+  ],
+  [
+   2208.99,
+   2218.17,
+   "I remember many, many years ago a youth pastor used to talk about this and he used to always ask the question, are you a thermostat or are you a thermometer, right?"
+  ],
+  [
+   2218.62,
+   2221.64,
+   "A thermometer, you put in something and it tells you the temperature, right?"
+  ],
+  [
+   2221.82,
+   2224.44,
+   "It rises or lowers to a certain temperature."
+  ],
+  [
+   2224.66,
+   2231.14,
+   "Or are you a thermostat, right? You have a thermostat in your house, and if you're like me in the summer, you set it to 80 degrees."
+  ],
+  [
+   2231.46,
+   2236.68,
+   "And if you're my wife in the summer, you set it to 72 degrees, and then we fight about it all the time, right?"
+  ],
+  [
+   2237.22,
+   2239.94,
+   "Why? Because it's determining the temperature in the house."
+  ],
+  [
+   2241.13,
+   2243.71,
+   "It's not taking the temperature, it's determining the temperature."
+  ],
+  [
+   2243.93,
+   2247.45,
+   "And so the question was, are you a thermostat or are you a thermometer?"
+  ],
+  [
+   2249.64,
+   2255.08,
+   "And we wrestle with this reality of isolation and influence."
+  ],
+  [
+   2255.1,
+   2260.82,
+   "And I hear Christians read a text like this, and their immediate response is, well, I'm not Jesus."
+  ],
+  [
+   2263.59,
+   2266.93,
+   "My answer is good. If you've gotten a little bit of theology, you're correct."
+  ],
+  [
+   2266.93,
+   2278.22,
+   "You are not Jesus. But are we not following the pattern of our Lord?"
+  ],
+  [
+   2278.86,
+   2283.6,
+   "Are we not listening to the prayers that He Himself prayed for us?"
+  ],
+  [
+   2285.49,
+   2297.67,
+   "John 17. Verses 14 and 15, what does he pray for us in his high priestly prayer that they would be in the world but not of the world?"
+  ],
+  [
+   2299.15,
+   2303.47,
+   "Do we somehow think that Jesus's prayer is not enough?"
+  ],
+  [
+   2308.67,
+   2321.81,
+   "I fear sometimes that while we look at early Christianity and we maybe even mock the idea of monasticism, That people would look at the world and they would go, oh, it's bad out there."
+  ],
+  [
+   2321.81,
+   2325.31,
+   "We better build our own spots. We better make our walls."
+  ],
+  [
+   2325.49,
+   2331.49,
+   "We better get behind them. We do the exact same thing."
+  ],
+  [
+   2334.03,
+   2339.51,
+   "Because we don't want to be around or be influenced by those people."
+  ],
+  [
+   2340.4,
+   2352.56,
+   "And insert whatever those people are. We want to look and find a plumber with a fish on his truck, right?"
+  ],
+  [
+   2352.95,
+   2367.75,
+   "We want to go and we want to give our business to the fast food place that has the, you know, has the Bible verse on their cup, even if it's on the bottom, right?"
+  ],
+  [
+   2369.5,
+   2388.72,
+   "We live in these communities where we're isolated and insulated from everyone, and yet here is Jesus at the party, with the sinner, with the tax collector."
+  ],
+  [
+   2394.34,
+   2402.04,
+   "And I know some of you are probably... Thinking at this moment, boy, isn't there a place for us to pull away from those who influence us towards sin?"
+  ],
+  [
+   2402.14,
+   2416.08,
+   "And my answer to that would be yes. If you're someone that struggles with alcoholism, my encouragement to you today would not be, well, go to the bar and preach the gospel there."
+  ],
+  [
+   2420.99,
+   2433.41,
+   "But I wonder if we haven't tipped the balances to such a spot that we Pull away from the world that we now become the Pharisees."
+  ],
+  [
+   2440.3,
+   2443.64,
+   "Is there a place for us thinking we are better than someone?"
+  ],
+  [
+   2444.65,
+   2451.1,
+   "No. Is there a place for us to develop an us versus them mentality?"
+  ],
+  [
+   2451.71,
+   2466.3,
+   "And you can put whatever us versus them in that statement that you want, how someone thinks of an issue, how someone votes, how someone acts or reacts to the news of the day."
+  ],
+  [
+   2466.73,
+   2474.27,
+   "What influences them? Is there a place for us to look at and go, there's an us versus them?"
+  ],
+  [
+   2474.27,
+   2484.83,
+   "My answer to that would be no. Is the church the place for righteous, good, moral people?"
+  ],
+  [
+   2486.65,
+   2493.99,
+   "No. The church is the place for sinners."
+  ],
+  [
+   2495.41,
+   2499.91,
+   "The church is the place for those who understand the reality of what Christ has done."
+  ],
+  [
+   2503.9,
+   2515.01,
+   "If we ever create a church where I can't talk or confess or show my real problems, We are ultimately failing the mission of Jesus."
+  ],
+  [
+   2520.29,
+   2529.26,
+   "When we become more religious people than gospel people, we've lost the mindset of our Savior."
+  ],
+  [
+   2534.64,
+   2541.08,
+   "I'd encourage you to think today as you look at this text, where am I on this continuum of isolation and influence?"
+  ],
+  [
+   2542.95,
+   2554.49,
+   "Where is it that I am interacting and regularly touching and talking to and having a meal with those that I consider A sinner."
+  ],
+  [
+   2558.56,
+   2565.22,
+   "The final question that comes to my mind as I look at a text like this is, where is our mercy?"
+  ],
+  [
+   2568.92,
+   2572.26,
+   "Jesus tells us in verse 13, go and learn what this means."
+  ],
+  [
+   2572.42,
+   2592.25,
+   "I desire mercy and not sacrifice. I really wonder today if we were to do, if we were to go out here and do a man on the street interview, and we would just start to randomly ask people, what are Christians known for?"
+  ],
+  [
+   2595.15,
+   2605.22,
+   "What is a Christian like? I have a feeling that as we begin to ask people what they would say is they will, well, there are people that go to church."
+  ],
+  [
+   2607.35,
+   2609.31,
+   "There are people that vote a certain way."
+  ],
+  [
+   2611.09,
+   2620.93,
+   "There are people that have certain convictions or believe certain things about moral realities in the world."
+  ],
+  [
+   2623.8,
+   2627.48,
+   "But I wonder how many people would say they are people of mercy."
+  ],
+  [
+   2631.68,
+   2636.56,
+   "Isn't that what Jesus said? That the world will know them by our love?"
+  ],
+  [
+   2639.78,
+   2652.48,
+   "Jesus says here, I desire mercy. That doesn't mean that we look at every moral issue and go, oh, well, that's not that big a deal."
+  ],
+  [
+   2652.86,
+   2655.82,
+   "No, we understand what the Scriptures say."
+  ],
+  [
+   2655.96,
+   2665.6,
+   "We seek to live out what the Scriptures say, but are we characterized in our attitudes and in our actions by mercy?"
+  ],
+  [
+   2667.84,
+   2670.06,
+   "You see, that changes the way that we look at people."
+  ],
+  [
+   2672.72,
+   2682.85,
+   "It changes the way that we see them. We don't see them as The other, we don't see them as the them and the us, we see them as people that need mercy just like we did."
+  ],
+  [
+   2687.39,
+   2698.15,
+   "And why can we do that? Well, John is very clear about this, 1 John 4 verses 19 through 21."
+  ],
+  [
+   2698.55,
+   2702.87,
+   "We love, or you could say we show mercy, why?"
+  ],
+  [
+   2703.72,
+   2706.76,
+   "Because we have first been shown mercy."
+  ],
+  [
+   2717.07,
+   2738.43,
+   "This tax collector, Matthew, probably isolated from his People around him, he was probably the person that never would have considered darkening the door of the temple."
+  ],
+  [
+   2739.26,
+   2755.54,
+   "He knew his position, he knew the people's attitude around him, and Jesus comes up to him and he says, follow, and changes the whole trajectory of his life, right?"
+  ],
+  [
+   2756.39,
+   2761.83,
+   "We stand as beneficiaries reading the Gospel of Matthew because of this moment."
+  ],
+  [
+   2763.67,
+   2771.28,
+   "Because our Lord was on mission. To save those that were lost."
+  ],
+  [
+   2772.08,
+   2791.62,
+   "To heal those that were sick. My encouragement to you is to follow our Lord, to remember what you have been saved from."
+  ],
+  [
+   2793.52,
+   2800.49,
+   "To remember the reality that we are just blind beggars telling other blind beggars how to find bread."
+  ],
+  [
+   2802.2,
+   2806.48,
+   "That there is not a righteous person among us."
+  ],
+  [
+   2808.37,
+   2818.59,
+   "There is only sinners who have been saved by God's Let's pray."
+  ],
+  [
+   2818.93,
+   2830.29,
+   "God, I thank you that, Lord, you came to seek and to save those that were lost."
+  ],
+  [
+   2833.71,
+   2843.9,
+   "And God, we realize, we confess, we acknowledge that that was us."
+  ],
+  [
+   2846.87,
+   2855.25,
+   "Lord, I pray that you would destroy, Lord, our sense of self-righteousness."
+  ],
+  [
+   2856.89,
+   2870.55,
+   "I pray that you would Lord, I pray that you would make us people of mission and mercy."
+  ],
+  [
+   2873.28,
+   2892.0,
+   "Lord, I pray that you would give us eyes to see the people that you have put into our path, into our life, that we might not see them as irreligious or unrighteous, but that we might see them as sinners just like us."
+  ],
+  [
+   2892.68,
+   2901.75,
+   "In need of a salvation just like us. Lord, give us more dinners with tax collectors and sinners."
+  ],
+  [
+   2905.21,
+   2910.15,
+   "Lord, work in us even today. In Jesus' name, amen."
+  ]
+ ]
+}

@@ -162,6 +162,8 @@ _TAIL = re.compile(
             (?!\s+(?:{_NUMBERED_BASES})\b)
         )?
       |
+        ,\s*(?P<cv>\d{{1,3}})\s*(?:[-–—]|through|thru|to)\s*(?P<cv2>\d{{1,3}})(?![\d:])
+      |
         \s*[-–—]\s*(?P<cend>\d{{1,3}})(?![\d:]|\s*[-–—])
     )?
     """,
@@ -251,7 +253,7 @@ def _split_run_together(book: str, digits: str) -> tuple[int, int] | None:
 def _build(book: str, m: re.Match, start: int) -> Ref | None:
     g = m.groupdict()
     chapter = _to_int(g.get("cw") or g.get("cd") or g.get("c"))
-    verse, verse2 = _to_int(g.get("v")), _to_int(g.get("v2"))
+    verse, verse2 = _to_int(g.get("v") or g.get("cv")), _to_int(g.get("v2") or g.get("cv2"))
     chapter2, chapter_end = _to_int(g.get("c2")), _to_int(g.get("cend"))
     if chapter is None:
         return None
