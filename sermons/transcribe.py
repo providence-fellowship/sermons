@@ -124,9 +124,14 @@ def main() -> None:
     parser.add_argument("--device", default="auto", choices=["auto", "cuda", "cpu"])
     parser.add_argument("--batch-size", type=int)
     parser.add_argument("--only", help="transcribe just this sermon id (overwrites)")
+    parser.add_argument(
+        "--oldest-first",
+        action="store_true",
+        help="work from the oldest sermon forward (lets a second machine take the other end)",
+    )
     args = parser.parse_args()
 
-    sermons = sorted(load_sermons(), key=lambda s: s["published"], reverse=True)
+    sermons = sorted(load_sermons(), key=lambda s: s["published"], reverse=not args.oldest_first)
     if args.only:
         pending = [s for s in sermons if s["id"] == args.only]
     else:
