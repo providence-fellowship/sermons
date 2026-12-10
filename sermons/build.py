@@ -15,7 +15,7 @@ from pathlib import Path
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 from markupsafe import Markup, escape
 
-from . import CHURCH_NAME, CHURCH_URL, ROOT, SITE_TITLE, SPOTIFY_SHOW_URL, TRANSCRIPT_DIR
+from . import CHURCH_NAME, CHURCH_URL, DATA, ROOT, SITE_TITLE, SPOTIFY_SHOW_URL, TRANSCRIPT_DIR
 from .bible import BOOK_NAMES, CHAPTERS, TESTAMENT, Ref, find_refs, slug
 from .readings import bible, find_readings
 from .sync import load_sermons
@@ -163,6 +163,9 @@ def load() -> list[dict]:
         s["passage_refs"] = find_refs(s["passage"], strict=True)
         s["books"] = list(dict.fromkeys(r.book for r in s["passage_refs"]))
         path = TRANSCRIPT_DIR / f"{s['id']}.json"
+        generated = DATA / "summaries" / f"{s['id']}.json"
+        if generated.exists():
+            s["summary"] = json.loads(generated.read_text(encoding="utf-8"))["summary"]
         s["paragraphs"], s["mentions"], s["reading_count"] = [], [], 0
         s["passage_text"] = passage_text(s["passage_refs"])
         s["passage_verses"] = sum(len(b["verses"]) for b in s["passage_text"])

@@ -48,6 +48,13 @@ jobs:
       - name: Transcribe new sermons
         run: uv run python -m sermons.transcribe --max-pending 5 --limit 3
 
+      # Free-tier Gemini; a failure here must not block the deploy.
+      - name: Summarize new sermons
+        continue-on-error: true
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: uv run python -m sermons.summarize --max-pending 5 --limit 3
+
       - name: Commit new data
         run: |
           git config user.name "github-actions[bot]"

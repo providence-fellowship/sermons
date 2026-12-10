@@ -7,3 +7,4 @@ dist/
 *.mp3
 *.log
 *.tmp
+.env
