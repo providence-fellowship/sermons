@@ -46,10 +46,13 @@ jobs:
       # CPU-only here, so only a few new sermons per run. A large backlog is
       # skipped and should be transcribed on a machine with a GPU instead.
       - name: Transcribe new sermons
+        if: github.event_name != 'push'
         run: uv run python -m sermons.transcribe --max-pending 5 --limit 3
 
-      # Free-tier Gemini; a failure here must not block the deploy.
+      # Free-tier Gemini; a failure here must not block the deploy. Only on the schedule
+      # (or a manual run), never on a push, so pushing transcripts can't trigger it.
       - name: Summarize new sermons
+        if: github.event_name != 'push'
         continue-on-error: true
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
