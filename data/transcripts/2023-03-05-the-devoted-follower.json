@@ -1,0 +1,2306 @@
+{
+ "model": "large-v3-turbo",
+ "duration": 2803.71,
+ "segments": [
+  [
+   1.23,
+   15.15,
+   "Well, good evening, everyone. Okay, that's an icebreaker there."
+  ],
+  [
+   15.37,
+   19.62,
+   "Are we good? Can we hear me now? All right."
+  ],
+  [
+   19.9,
+   24.04,
+   "Well, welcome, everyone. Good to see everybody here tonight."
+  ],
+  [
+   24.66,
+   28.08,
+   "We're going to be in the book of Deuteronomy tonight, chapter 10."
+  ],
+  [
+   28.42,
+   38.14,
+   "We're going to start in verse 12. Before I read the passage, I want to kind of set the context because context is always important when we look at a passage of Scripture."
+  ],
+  [
+   38.66,
+   42.76,
+   "And for the context of our passage today, we really need to recall some of the history of Israel."
+  ],
+  [
+   43.35,
+   46.71,
+   "And so we find in Genesis 12 that God makes a covenant with Abraham."
+  ],
+  [
+   47.13,
+   50.91,
+   "God said, I'm giving you a land, and I will make you a great nation."
+  ],
+  [
+   51.47,
+   56.73,
+   "Your offspring will be as numerous as the stars in the sky, and all the families of earth will be blessed through you."
+  ],
+  [
+   57.59,
+   61.11,
+   "Abraham has a son, Isaac. Isaac has a son, Jacob."
+  ],
+  [
+   61.67,
+   65.93,
+   "Jacob is later renamed Israel, and his family becomes the nation of Israel."
+  ],
+  [
+   67.34,
+   88.98,
+   "Jacob had 12 sons. One of those sons was named Joseph, and if you remember your Bible school stories, Joseph's brother sells him into slavery, he goes to Egypt, but God is with him, God raises him up, and actually during a time of great famine, he rises to be second in command of Pharaoh himself."
+  ],
+  [
+   89.88,
+   93.8,
+   "And it's during this time that his family, of course, needs food as well."
+  ],
+  [
+   98.76,
+   100.76,
+   "Joseph knows who they are. They don't know who he is."
+  ],
+  [
+   101.14,
+   108.92,
+   "But through that experience, Joseph is able to bless his family, and Jacob and his family ends up moving to Egypt."
+  ],
+  [
+   109.1,
+   116.33,
+   "And we see that at the end of Genesis. As we start Exodus, we find that Joseph and Jacob have died."
+  ],
+  [
+   116.59,
+   119.63,
+   "And then we read that another Pharaoh rose up who didn't know Joseph."
+  ],
+  [
+   120.42,
+   124.24,
+   "And so he looks around and sees the nation of Israel and how God is blessing him."
+  ],
+  [
+   124.32,
+   127.08,
+   "They're multiplying, and he goes, okay, we've got to do something."
+  ],
+  [
+   127.8,
+   129.4,
+   "The solution is we're going to put them in slavery."
+  ],
+  [
+   130.2,
+   149.44,
+   "So he puts all the Israelites into slavery, and then later we find in Exodus that Moses, God appears to Moses in what we know as the burning bush, and God says, I'm going to use you, Moses, and I'm going to send you to Egypt, and I'm going to work my power over Pharaoh, over Egypt, and they're going to let the people go, and you're going to lead them out."
+  ],
+  [
+   149.74,
+   151.98,
+   "And so we see that happening just as God promised."
+  ],
+  [
+   152.62,
+   157.36,
+   "Moses leads the people out of Egypt, and he leads them all the way to this land."
+  ],
+  [
+   157.72,
+   164.79,
+   "That God had promised Abraham. And when they get to the edge of this land, they decide to send in spies."
+  ],
+  [
+   164.95,
+   170.52,
+   "So they send in 12 spies. They all come back saying, the land is exactly as God said it is."
+  ],
+  [
+   170.58,
+   172.08,
+   "It's a land flowing with milk and honey."
+  ],
+  [
+   172.6,
+   175.36,
+   "But 10 of the spies said, we can't do it."
+  ],
+  [
+   175.52,
+   178.98,
+   "The people are big. Their cities are large and they're fortified."
+  ],
+  [
+   179.34,
+   181.56,
+   "There's no way we can conquer this land."
+  ],
+  [
+   181.98,
+   186.2,
+   "And only two of the spies, Joshua and Caleb, trusted in the Lord and said, yes, we can do this."
+  ],
+  [
+   186.28,
+   192.78,
+   "Let's go do it. But in the end, the people trusted the majority report, and they refused to go into the land."
+  ],
+  [
+   192.98,
+   199.06,
+   "And because of their disobedience, God said, all of this generation will never set foot into that land."
+  ],
+  [
+   199.36,
+   203.72,
+   "And so Israel starts on this 40-year journey in the wilderness."
+  ],
+  [
+   205.9,
+   213.07,
+   "And during that journey in the wilderness, all but Joshua and Caleb and Moses passed away."
+  ],
+  [
+   215.31,
+   221.08,
+   "So as we get to the book of Deuteronomy, This kind of sets the scene for where we are."
+  ],
+  [
+   221.24,
+   232.72,
+   "We're at the end of that 40-year wilderness journey where the previous generation has died off, and we're before Joshua where we find that the people go in this time under Joshua to conquer the land."
+  ],
+  [
+   234.56,
+   246.98,
+   "And so as we look at Deuteronomy, we see that Moses gives a series of speeches to this next generation who were poised once again standing at the edge of the Promised Land as their ancestors were before them."
+  ],
+  [
+   248.99,
+   254.45,
+   "So he begins to prepare them. So he begins by reciting some of Israel's history."
+  ],
+  [
+   255.01,
+   260.37,
+   "And then starting with our passage today, Moses begins to shift from the history lesson to exhortation."
+  ],
+  [
+   261.93,
+   264.23,
+   "Moses knew that he was not going into the Promised Land."
+  ],
+  [
+   264.87,
+   270.03,
+   "He was disobedient. There was a time when God said, strike a rock, and he did, and that was what he was supposed to do."
+  ],
+  [
+   270.07,
+   273.29,
+   "There was another time when he said, Moses, speak to the rock, and he struck it instead."
+  ],
+  [
+   273.55,
+   277.89,
+   "And God said, because of your disobedience, you're not going to... Go into the land."
+  ],
+  [
+   278.45,
+   280.77,
+   "God allowed him to see the land, but not to go into it."
+  ],
+  [
+   281.89,
+   289.79,
+   "And so I think as we think about that, when we look at our passage today, Moses is kind of in this father figure, so to speak."
+  ],
+  [
+   291.15,
+   294.99,
+   "He's knowing that he's not going in with this next generation."
+  ],
+  [
+   295.96,
+   300.12,
+   "So if that were you, what would you want to say to the next generation?"
+  ],
+  [
+   300.4,
+   306.48,
+   "I think all of us would say we want to encourage our kids, our grandkids, our church to be faithful to the Lord."
+  ],
+  [
+   308.81,
+   312.38,
+   "But what does that mean? What would it look like for them?"
+  ],
+  [
+   313.12,
+   321.42,
+   "And what would you say? And so in this passage today, Moses gives us, I think, a fairly thorough picture of what should characterize the life and the heart of the believer."
+  ],
+  [
+   322.09,
+   326.09,
+   "And though these words were written specifically to Israel, they have application to us today."
+  ],
+  [
+   326.75,
+   329.15,
+   "And so with that, let's read our passage."
+  ],
+  [
+   329.49,
+   352.7,
+   "Deuteronomy 10, starting in verse 12. And the Word of God says, And now Israel, what does the Lord your God require of you but to fear the Lord your God, to walk in all His ways, to love Him, to serve the Lord your God with all your heart and with all your soul, and to keep the commandments and statutes of the Lord which I am commanding you today for your good?"
+  ],
+  [
+   353.82,
+   359.58,
+   "Behold, to the Lord your God belong heaven and the heaven of heavens, the earth with all that is in it."
+  ],
+  [
+   360.14,
+   363.96,
+   "Yet the Lord set His heart in love on your fathers and chose our offspring after them."
+  ],
+  [
+   364.18,
+   366.22,
+   "You above all peoples as you are this day."
+  ],
+  [
+   367.36,
+   370.68,
+   "Circumcise, therefore, the foreskin of your heart, and be no longer stubborn."
+  ],
+  [
+   371.61,
+   379.51,
+   "For the Lord your God is the God of gods and the Lord of lords, the great, the mighty, and the awesome God, who is not partial and takes no bribe."
+  ],
+  [
+   380.07,
+   385.01,
+   "He executes justice for the fatherless and the widow, and loves the sojourner, giving him food and clothing."
+  ],
+  [
+   385.67,
+   388.97,
+   "Love the sojourner, therefore, for you were sojourners in the land of Egypt."
+  ],
+  [
+   389.27,
+   392.97,
+   "You shall fear the Lord your God. You shall serve him and hold fast to him."
+  ],
+  [
+   405.53,
+   415.37,
+   "So the first thing I want to see in verses 12 and 13 is God's requirements."
+  ],
+  [
+   415.91,
+   418.47,
+   "Moses says, what does the Lord your God require of you?"
+  ],
+  [
+   421.11,
+   425.69,
+   "He begins this transition from reciting history to this exhortation."
+  ],
+  [
+   426.03,
+   431.19,
+   "He's going to tell them what God is asking them, what he expects of them, and he does it in the form of a rhetorical question."
+  ],
+  [
+   431.7,
+   434.66,
+   "The first thing he says is, fear the Lord your God."
+  ],
+  [
+   436.09,
+   441.27,
+   "The Hebrew word used here for fear refers to the highest reverence or highest honor you can give to someone."
+  ],
+  [
+   442.08,
+   444.28,
+   "This is God's expectation for his people."
+  ],
+  [
+   444.52,
+   451.25,
+   "He expects them to revere him in this way, to look upon him as awesome and holy."
+  ],
+  [
+   452.24,
+   458.82,
+   "And I think eight times in this passage, Moses says, your God, your God."
+  ],
+  [
+   459.12,
+   469.22,
+   "And so I think what he's painting for them is a picture between the true God and the gods they were going to see when they go to this land of Canaan, because there was auto worship everywhere, there were all kinds of false gods."
+  ],
+  [
+   469.52,
+   475.3,
+   "And so I think part of what Moses is stressing is, this is your God, this is what he looks like, this is what he expects."
+  ],
+  [
+   478.28,
+   485.41,
+   "And so I think what he's saying is, your God... Deserves the highest reverence, and I think we need to see Him as holy, as a holy God."
+  ],
+  [
+   486.71,
+   492.59,
+   "I think it's important for us to consider God's holiness because it leads us to proper reverence for Him."
+  ],
+  [
+   494.02,
+   500.7,
+   "And I think we have a hard time, at least I do, of considering God's holiness because we live in a fallen world."
+  ],
+  [
+   500.78,
+   503.14,
+   "We're fallen. The world around us is fallen."
+  ],
+  [
+   503.3,
+   513.87,
+   "Everything is tainted by sin. And so when Scripture says that God is separated from sin, He's completely set apart from sin, He cannot be approached by anything considered unholy."
+  ],
+  [
+   514.37,
+   516.83,
+   "At least for me, that's hard to kind of grasp and understand."
+  ],
+  [
+   518.4,
+   520.94,
+   "But we're given two throne room scenes in heaven."
+  ],
+  [
+   521.28,
+   531.7,
+   "We're given one in Isaiah 6. And in verse 3, it says the seraphim around the throne are saying, Holy, holy, holy is the Lord of hosts."
+  ],
+  [
+   531.82,
+   536.22,
+   "The whole earth is full of His glory. And the other one is in Revelation 4, 8."
+  ],
+  [
+   536.46,
+   541.84,
+   "And the four living creatures, we see them also saying, Holy, holy, holy is the Lord God Almighty."
+  ],
+  [
+   543.67,
+   549.41,
+   "So when we get glimpses into the throne room of heaven, what do we see those around the throne doing?"
+  ],
+  [
+   550.04,
+   553.06,
+   "They're declaring God as holy. They're seeing Him as holy."
+  ],
+  [
+   555.44,
+   560.54,
+   "And so I think their worship is God is holy."
+  ],
+  [
+   560.76,
+   564.54,
+   "We should have that proper view of worship ourselves."
+  ],
+  [
+   564.84,
+   568.72,
+   "Sorry, my allergies are kicking up. My mouth's dry now."
+  ],
+  [
+   570.67,
+   572.71,
+   "I think the same should be true for us."
+  ],
+  [
+   573.09,
+   579.24,
+   "A proper reverence for God. A proper view of its holiness will impact our behavior when we worship."
+  ],
+  [
+   580.34,
+   584.8,
+   "And worship not only includes the songs we sing, but it also includes the preaching of God's word."
+  ],
+  [
+   585.0,
+   586.88,
+   "A lot of times we think about worship, we just think about singing."
+  ],
+  [
+   587.48,
+   590.66,
+   "But worship, preaching is also a form of worship."
+  ],
+  [
+   591.14,
+   594.88,
+   "And we should consider both of those and approach both of those as holy."
+  ],
+  [
+   595.4,
+   599.02,
+   "And this is our proper attitude toward a thrice holy God."
+  ],
+  [
+   600.4,
+   603.06,
+   "The second thing he says is walk in all his ways."
+  ],
+  [
+   603.48,
+   614.96,
+   "So the first one was... A right attitude, and if you have a right attitude and you fear the Lord and you reference Him properly, this should lead to the next one, which is a proper behavior in how you walk, what your lifestyle is like."
+  ],
+  [
+   616.67,
+   619.69,
+   "So what is the proper behavior or lifestyle of a follower of God?"
+  ],
+  [
+   620.66,
+   624.64,
+   "And notice the word all. Walk in all His ways."
+  ],
+  [
+   625.54,
+   628.28,
+   "And when God says all in Scripture, He means all."
+  ],
+  [
+   628.72,
+   632.08,
+   "So partial obedience is not what He's looking for."
+  ],
+  [
+   632.2,
+   635.6,
+   "He's looking for a people that will follow all of His ways."
+  ],
+  [
+   637.29,
+   642.01,
+   "This was true for Israel, and for them, God had made it clear."
+  ],
+  [
+   642.23,
+   645.07,
+   "In Exodus and Leviticus, He had given His law."
+  ],
+  [
+   645.33,
+   650.76,
+   "He had told them, you know, we know the Ten Commandments, this is the moral law."
+  ],
+  [
+   650.9,
+   657.22,
+   "We see civil laws and how judges should behave and how society should function as a whole."
+  ],
+  [
+   657.6,
+   663.32,
+   "We see ceremonial laws with cleanliness and festivals and dyad and Levitical priesthood."
+  ],
+  [
+   663.44,
+   669.34,
+   "They're very detailed laws. God's way should not be a mystery to them."
+  ],
+  [
+   671.54,
+   675.54,
+   "And in Deuteronomy 5, verses 32 and 33, Moses says this a little differently."
+  ],
+  [
+   676.08,
+   679.88,
+   "You shall be careful, therefore, to do as the Lord your God has commanded you."
+  ],
+  [
+   680.3,
+   683.16,
+   "You shall not turn aside to the right hand or to the left."
+  ],
+  [
+   683.5,
+   691.62,
+   "You shall walk in all the way that the Lord your God has commanded you, that you may live, and that it may go well with you, and that you may live long in the land you possess."
+  ],
+  [
+   692.6,
+   696.26,
+   "So God had plainly told them what he expected, how they should behave."
+  ],
+  [
+   697.04,
+   699.82,
+   "And the same is true for us as disciples of Christ today."
+  ],
+  [
+   699.96,
+   702.8,
+   "The New Testament makes it clear the way we should walk."
+  ],
+  [
+   703.36,
+   707.28,
+   "And our desire should be not to walk in our own way, but to walk in God's way."
+  ],
+  [
+   707.91,
+   717.05,
+   "And Jesus said it this way in Matthew 7, 13 and 14, Enter by the narrow gate, for the gate is wide, and the way is easy that leads to destruction."
+  ],
+  [
+   717.9,
+   725.88,
+   "And those who enter by it are many, for the gate is narrow, and the way is hard that leads to life, and those who find it are few."
+  ],
+  [
+   726.62,
+   729.88,
+   "So God's way is not the easy way. God's way is the hard way."
+  ],
+  [
+   731.0,
+   741.52,
+   "But that is the way God expects. So both of these verses in Deuteronomy and in Matthew kind of paint this picture of a straight and narrow way that Israel must walk, and it's the way we must walk today."
+  ],
+  [
+   743.92,
+   745.9,
+   "The next thing he says to them is love him."
+  ],
+  [
+   749.05,
+   753.03,
+   "Love gets thrown around in our world today, and the world doesn't know what love is."
+  ],
+  [
+   753.17,
+   755.59,
+   "Love, most of the time in the world today, is something that's emotional."
+  ],
+  [
+   755.81,
+   757.63,
+   "I'm in love today. I'm not in love tomorrow."
+  ],
+  [
+   758.05,
+   762.23,
+   "I don't feel love towards you today. You know, it's wishy-washy."
+  ],
+  [
+   762.35,
+   767.77,
+   "But the love that Moses is talking about here, I think we could use the word devotion."
+  ],
+  [
+   768.01,
+   772.37,
+   "He's looking for devotion. And devotion speaks of something that's decision-based."
+  ],
+  [
+   773.37,
+   782.88,
+   "It's how God loves us. In 1 John 4, 19, he said, we love because he first loved us."
+  ],
+  [
+   783.69,
+   787.37,
+   "God chose to love us first, and we reciprocate that love back to him."
+  ],
+  [
+   787.69,
+   790.81,
+   "That's what he's looking for. We're kind of reflectors of his love back to him."
+  ],
+  [
+   791.1,
+   793.16,
+   "And reflectors of his love out to those around us."
+  ],
+  [
+   794.19,
+   798.81,
+   "So he's looking for this heart of devotion, not some wishy-washy kind of love."
+  ],
+  [
+   799.05,
+   803.65,
+   "He wants our devotion. And that, I think, requires a decision."
+  ],
+  [
+   803.65,
+   806.49,
+   "We have to decide to love him the way he decided to love us."
+  ],
+  [
+   808.62,
+   815.52,
+   "Jesus gives us the greatest commandment in Matthew 12, 29, and 30, which is actually a quote of Deuteronomy 6, 4, and 5."
+  ],
+  [
+   816.93,
+   832.38,
+   "And Jesus said, the most important, he's talking about the greatest commandment, the most important is, The Lord our God, the Lord is one, and you shall love the Lord your God with all your heart and with all your soul and with all your mind and with all your strength."
+  ],
+  [
+   833.04,
+   834.64,
+   "That sounds pretty complete, doesn't it?"
+  ],
+  [
+   836.13,
+   840.65,
+   "So loving the Lord with heart, soul, mind, and strength is to love him with everything we can."
+  ],
+  [
+   841.77,
+   846.69,
+   "That's a picture of devotion and that's the heart, that's what God wants from us is to love him that way."
+  ],
+  [
+   847.45,
+   850.51,
+   "He wants us to choose to love him that way with everything we can."
+  ],
+  [
+   853.38,
+   856.86,
+   "The next one he says is, serve the Lord your God with all your heart and with all your soul."
+  ],
+  [
+   857.1,
+   862.86,
+   "And so a person that loves God with heart and soul, I think naturally wants to serve him with heart and soul."
+  ],
+  [
+   863.57,
+   866.13,
+   "We want to do whatever he asks us to do."
+  ],
+  [
+   866.25,
+   868.05,
+   "We want to be obedient to whatever he requires."
+  ],
+  [
+   869.93,
+   874.59,
+   "And then he also says, starting in verse 13, keep the commandments and statutes of the Lord."
+  ],
+  [
+   875.5,
+   879.0,
+   "So again, I think a heart that is devoted to God in this way, that loves him this way."
+  ],
+  [
+   880.75,
+   883.21,
+   "He naturally wants to keep His commandments and His statutes."
+  ],
+  [
+   883.33,
+   897.11,
+   "We want to do what He says. So I think as we think about these five requirements, fear the Lord, walk in all of His ways, love Him, serve Him, keep the commandments, I think maybe the central one we could think about here would be love."
+  ],
+  [
+   897.59,
+   900.88,
+   "Because I think out of love, you give Him proper reverence."
+  ],
+  [
+   900.96,
+   902.8,
+   "Out of love, you want to walk in His ways."
+  ],
+  [
+   903.0,
+   906.94,
+   "Out of love, you want to serve. You want to serve in any way you can."
+  ],
+  [
+   906.94,
+   915.05,
+   "You want to keep His commandments. So I think these are the qualities that should characterize the heart of God's people."
+  ],
+  [
+   915.37,
+   918.09,
+   "I think that's what God's asking, is to love Him in this way."
+  ],
+  [
+   919.32,
+   923.5,
+   "And then Moses says, 13, which I'm commanding you today."
+  ],
+  [
+   924.54,
+   930.42,
+   "And it's not that these are actually Moses' commandments, but I think he's embracing God's commands as his own."
+  ],
+  [
+   930.74,
+   935.44,
+   "And so he's exhorting people to do what God would say."
+  ],
+  [
+   935.6,
+   939.06,
+   "He said, I want you to do what God wants you to do, so I'm telling you these things."
+  ],
+  [
+   939.26,
+   941.76,
+   "And I think Moses had probably learned this by experience."
+  ],
+  [
+   942.22,
+   948.76,
+   "He had gone through several things in his life, and by this time he's getting towards the end, he's probably learned by experience, you know, God's ways are the best ways."
+  ],
+  [
+   949.55,
+   953.59,
+   "And so I think that's why he says next, this is for your good at the end of 13."
+  ],
+  [
+   954.99,
+   967.04,
+   "Again, if we think about Moses in this parental role, wanting to, you know, say what he can to this next generation who's about to take another step, you know, in obedience to God that he's not going to be a part of."
+  ],
+  [
+   968.26,
+   972.75,
+   "So, you know, he would be, I think, saying what we would want to say."
+  ],
+  [
+   976.31,
+   980.53,
+   "As parents, we do this, right? We tell our kids things that are for their own good."
+  ],
+  [
+   981.13,
+   986.1,
+   "Eat your vegetables. Brush your teeth. Get to bed on time."
+  ],
+  [
+   987.36,
+   989.6,
+   "Don't touch things that are hot. Pick up your toys."
+  ],
+  [
+   990.28,
+   994.74,
+   "Study hard in school. And a lot of times those things are met with rolling eyes, right?"
+  ],
+  [
+   995.53,
+   1001.81,
+   "But we continue to tell them these things because we want to teach them responsibility and accountability."
+  ],
+  [
+   1002.53,
+   1004.61,
+   "We want them to make good choices in life."
+  ],
+  [
+   1005.86,
+   1008.28,
+   "And I think that's what Moses has detailed for us here."
+  ],
+  [
+   1008.48,
+   1013.75,
+   "This is God's good way. This is what he requires."
+  ],
+  [
+   1016.29,
+   1018.53,
+   "And now let's see God's right to make those requirements."
+  ],
+  [
+   1025.14,
+   1026.92,
+   "So God has a right to make requirements."
+  ],
+  [
+   1027.18,
+   1030.02,
+   "We'll read the first one. Moses gives us three here."
+  ],
+  [
+   1030.12,
+   1039.14,
+   "We'll read the first one in verse 14. Behold, to the Lord your God belong heaven and the heaven of heavens, the earth with all that is in it."
+  ],
+  [
+   1040.34,
+   1047.55,
+   "So the first thing Moses tells them, God is worthy of your commitment, your obedience, because All things belong to Him."
+  ],
+  [
+   1048.46,
+   1058.36,
+   "And again, He says, you're a God. The gods of the land of Canaan could not create anything, but we're told from the very first verse of Scripture that God is the creator of all things."
+  ],
+  [
+   1058.7,
+   1065.64,
+   "In the beginning, God. Whenever that beginning was, that gets debated, but whatever that beginning was, we know God was there."
+  ],
+  [
+   1066.4,
+   1071.36,
+   "And so He existed apart from any material things, any material universe."
+  ],
+  [
+   1072.0,
+   1081.43,
+   "He's completely set apart. We see all three persons of the Trinity represented in creation."
+  ],
+  [
+   1081.43,
+   1084.51,
+   "We see the Spirit in verse 2 hovering over the waters."
+  ],
+  [
+   1085.11,
+   1093.85,
+   "And we're not told specifically about Jesus' involvement in creation in Genesis, but we are in Colossians 1, verses 16 and 17."
+  ],
+  [
+   1094.46,
+   1105.93,
+   "For by Him all things were created, He being Jesus, in heaven and on earth, visible and invisible, whether thrones or dominions or rulers or authorities."
+  ],
+  [
+   1106.89,
+   1112.89,
+   "All things were created through him and for him, and he is before all things, and in him all things hold together."
+  ],
+  [
+   1113.65,
+   1116.53,
+   "So we see that Jesus has an important part in creation."
+  ],
+  [
+   1116.95,
+   1121.05,
+   "All things were created through him and for him, and all things hold together because of him."
+  ],
+  [
+   1123.66,
+   1127.2,
+   "So I've heard it said that creation was the will of the Father."
+  ],
+  [
+   1127.5,
+   1129.74,
+   "It was carried out by Jesus in the power of the Spirit."
+  ],
+  [
+   1131.19,
+   1134.51,
+   "But we see all three persons of the Trinity active in creation."
+  ],
+  [
+   1135.85,
+   1140.63,
+   "So as the owner of all things, Which would make him sovereign over all things."
+  ],
+  [
+   1141.65,
+   1144.47,
+   "God can choose what he does with his creation."
+  ],
+  [
+   1145.93,
+   1149.88,
+   "So what did he do for Israel? We see that in verse 15."
+  ],
+  [
+   1153.45,
+   1161.25,
+   "Yet the Lord set his heart in love on your fathers and chose their offspring after them, you above all peoples as you are this day."
+  ],
+  [
+   1163.02,
+   1170.32,
+   "God is the creator of all things, yet, the first word in verse 15, yet, he set his heart in love on your fathers."
+  ],
+  [
+   1170.89,
+   1174.81,
+   "And those fathers would be the ones that I started with, Abraham, Isaac, Jacob."
+  ],
+  [
+   1175.71,
+   1179.09,
+   "God chose to set His love on them. It's something He decided to do."
+  ],
+  [
+   1180.37,
+   1183.69,
+   "He decided to set them apart as a special people."
+  ],
+  [
+   1186.21,
+   1189.67,
+   "And in Deuteronomy 7, 6 and 7, He says this a little bit differently."
+  ],
+  [
+   1190.96,
+   1193.76,
+   "He says, For you are a people holy to the Lord your God."
+  ],
+  [
+   1194.74,
+   1198.34,
+   "The Lord your God has chosen you to be a people for His treasured possession."
+  ],
+  [
+   1199.52,
+   1202.44,
+   "Out of all the peoples who are on the face of the earth."
+  ],
+  [
+   1202.92,
+   1211.14,
+   "It was not because you were more in number than any other people that the Lord set his love on you and chose you, for you were the fewest of all peoples."
+  ],
+  [
+   1212.61,
+   1222.63,
+   "So Moses tells us here in Deuteronomy, out of all the peoples in the world, he chose Israel to be his treasured possession, a treasured possession."
+  ],
+  [
+   1222.83,
+   1225.19,
+   "And so, you know, we may all have some treasured possessions."
+  ],
+  [
+   1225.19,
+   1229.19,
+   "You probably do. It may be something your parents had or something your grandparents had."
+  ],
+  [
+   1229.71,
+   1231.63,
+   "Sometimes it's a piece of furniture, sometimes jewelry."
+  ],
+  [
+   1231.99,
+   1233.99,
+   "I have a pocket knife that was my grandfather's."
+  ],
+  [
+   1235.52,
+   1239.92,
+   "So we all have possessions, but we probably have some that we consider more treasured, a treasured possession."
+  ],
+  [
+   1240.97,
+   1244.23,
+   "And for those treasured possessions, we place high value on those things."
+  ],
+  [
+   1244.59,
+   1252.95,
+   "We take extra care to protect them. And so I just think that's a beautiful picture of God's choosing to love Israel."
+  ],
+  [
+   1253.13,
+   1254.79,
+   "He loves them as a treasured possession."
+  ],
+  [
+   1258.41,
+   1260.81,
+   "So then he says he chose them above all people."
+  ],
+  [
+   1262.62,
+   1266.86,
+   "And in the verses we read in Deuteronomy, he didn't choose them because they were great in money."
+  ],
+  [
+   1268.55,
+   1270.93,
+   "He didn't choose them because they had the most potential."
+  ],
+  [
+   1272.64,
+   1277.0,
+   "God's Word actually says they were the fewest of all peoples, the smallest, the littlest."
+  ],
+  [
+   1279.31,
+   1282.61,
+   "So I think we could say there's really nothing in them to merit God's favor."
+  ],
+  [
+   1283.22,
+   1289.19,
+   "He chose to set his heart and love on Abraham and Isaac and Jacob and down through the generations."
+  ],
+  [
+   1290.35,
+   1295.25,
+   "And we find that he honored that, he honored this commitment to them even when they were disobedient."
+  ],
+  [
+   1299.81,
+   1311.22,
+   "Moses is up on the mountain getting the Ten Commandments, and they see the smoke and the cloud and the thunder and the lightning, and they're like, well, that's it for him."
+  ],
+  [
+   1311.42,
+   1313.66,
+   "We're going to make a golden calf. You know, it didn't take that long."
+  ],
+  [
+   1314.31,
+   1320.48,
+   "So they were quick to divert, quick to divert."
+  ],
+  [
+   1323.4,
+   1332.7,
+   "Surely we are as well. And then he says at the end of 15, as you are this day, which was an affirmation of this continuation."
+  ],
+  [
+   1336.08,
+   1345.45,
+   "Moses is confirming that God's covenant promises still apply to them in spite of all their obedience because God decided he honors his word."
+  ],
+  [
+   1346.01,
+   1352.29,
+   "Even when they were disobedient, the covenant was still in play because it was confirmed by God himself."
+  ],
+  [
+   1353.63,
+   1364.5,
+   "And we see that at the end of the last verse, 22, where it says, For your fathers went down to Egypt seventy persons, and now the Lord your God has made you as numerous as the stars of heaven."
+  ],
+  [
+   1364.89,
+   1372.93,
+   "So the 70 persons was Jacob's family. That was the number that Scripture tells us that Jacob's family was when they relocated to Egypt during that time of the Great Famine."
+  ],
+  [
+   1373.74,
+   1376.88,
+   "And I think Moses is saying, God's still blessing you."
+  ],
+  [
+   1376.94,
+   1379.76,
+   "You're still multiplying. You're still as numerous as the stars in the sky."
+  ],
+  [
+   1379.76,
+   1383.62,
+   "So the covenant is continuing even in spite of your disobedience."
+  ],
+  [
+   1390.61,
+   1395.09,
+   "So just as Israel was chosen, we are chosen as well if we're in Christ."
+  ],
+  [
+   1397.29,
+   1401.29,
+   "Ephesians 1, 3, and 4 says, Blessed be the God and Father of our Lord Jesus Christ."
+  ],
+  [
+   1412.23,
+   1421.39,
+   "It says He chose us before the foundation of the world, before we had any opportunity to ever love Him, ever love Him back."
+  ],
+  [
+   1422.48,
+   1427.0,
+   "God says that He chose us in Him before the foundation of the world, if we're in Christ."
+  ],
+  [
+   1427.4,
+   1429.62,
+   "That's the prerequisite. We have to be in Christ."
+  ],
+  [
+   1433.78,
+   1435.38,
+   "It says it should be holy and blameless."
+  ],
+  [
+   1435.52,
+   1439.92,
+   "He's going to work in us to make us holy and blameless because Christ is holy and blameless."
+  ],
+  [
+   1441.26,
+   1446.49,
+   "And I don't know about you, but I think that should astonish us when you really think about it."
+  ],
+  [
+   1447.96,
+   1451.68,
+   "We hear that. If you grew up in church, you've heard these kind of things over and over."
+  ],
+  [
+   1451.88,
+   1457.88,
+   "But, you know, if you really sit down and think about it, that's astonishing to think about that God would choose Israel."
+  ],
+  [
+   1457.88,
+   1464.82,
+   "He would choose us. So then in verse 17, he gives us the third reason."
+  ],
+  [
+   1465.0,
+   1468.83,
+   "So we've seen he owns all things. He chose Israel to be in a covenant relationship."
+  ],
+  [
+   1469.13,
+   1471.85,
+   "And now we're going to see in verse 17 that He is Lord of all."
+  ],
+  [
+   1476.38,
+   1485.0,
+   "For the Lord your God is God of gods and Lord of lords, the great, the mighty, and the awesome God, who is not partial and takes no bribe."
+  ],
+  [
+   1487.46,
+   1492.24,
+   "So God didn't create all things and then say, okay, have at it, take His hands off."
+  ],
+  [
+   1494.17,
+   1496.99,
+   "God created everything, but He's still involved in His creation."
+  ],
+  [
+   1497.41,
+   1502.27,
+   "And so He's still God of gods and Lord of lords."
+  ],
+  [
+   1505.68,
+   1511.17,
+   "You know, contrast to the gods in Canaan."
+  ],
+  [
+   1511.39,
+   1513.35,
+   "They couldn't create anything. They weren't real."
+  ],
+  [
+   1514.48,
+   1519.38,
+   "But their God, your God, is the creator of all things, and He's the Lord of all things."
+  ],
+  [
+   1520.1,
+   1524.19,
+   "And so what kind of Lord is He? It says He's great."
+  ],
+  [
+   1530.52,
+   1534.12,
+   "He's the greatest of all gods, of course."
+  ],
+  [
+   1534.3,
+   1542.77,
+   "He's the only God. There are no really other gods, but we say God of gods, but other gods are mute, blind, deaf."
+  ],
+  [
+   1543.11,
+   1547.3,
+   "They don't exist. And so he's the greatest, so he's remarkable."
+  ],
+  [
+   1548.6,
+   1552.2,
+   "He's worthy of attention. He's awe-inspiring."
+  ],
+  [
+   1553.63,
+   1559.03,
+   "It says he's the mighty, he's the mightiest, which we refer to as strength and his capabilities."
+  ],
+  [
+   1560.52,
+   1565.62,
+   "Then it says he is awesome, and this word awesome is the same word used for fear in verse 12."
+  ],
+  [
+   1565.98,
+   1569.84,
+   "So again, it speaks to the highest reverence we should have for him."
+  ],
+  [
+   1572.53,
+   1575.59,
+   "Then it says that he's not partial and he takes no bribes."
+  ],
+  [
+   1575.73,
+   1579.85,
+   "So the great And the mighty and the awesome God is also just."
+  ],
+  [
+   1581.62,
+   1586.64,
+   "He rules according to his moral law and cuts no corners for anyone, and that would include his chosen people."
+  ],
+  [
+   1587.08,
+   1591.42,
+   "So just because Israel is God's chosen people doesn't mean that they get a free pass on obedience."
+  ],
+  [
+   1591.8,
+   1598.57,
+   "God is just, and it says he would judge them without partiality, because he alone can judge based on true facts."
+  ],
+  [
+   1598.97,
+   1601.09,
+   "You know, sometimes we want to spin the facts."
+  ],
+  [
+   1601.37,
+   1605.57,
+   "You know, when you go to court, you might want to tell half the truth until they drag it out of you."
+  ],
+  [
+   1605.79,
+   1612.28,
+   "And so the judge might be fooled. God as judge is never fooled, because He knows all true facts."
+  ],
+  [
+   1614.02,
+   1622.44,
+   "So if you think you're getting away with something, you're not really getting away with something, because God knows, and He will rule in justice."
+  ],
+  [
+   1624.29,
+   1628.63,
+   "And then in verse 18, He talks about three specific groups of people."
+  ],
+  [
+   1628.75,
+   1636.06,
+   "It says, He executes justice for the fatherless and the widow, and loves the sojourner, giving him food and clothing."
+  ],
+  [
+   1638.82,
+   1644.94,
+   "The fatherless, the widow, and the sojourner were kind of the downtrodden or the defenseless peoples of that day."
+  ],
+  [
+   1645.6,
+   1652.02,
+   "The sojourner, moving around, you know, so they were often owned no land."
+  ],
+  [
+   1652.56,
+   1657.96,
+   "Sojourner wouldn't own any land. A lot of the laws about land was from the husband, the man."
+  ],
+  [
+   1658.16,
+   1665.78,
+   "So if you were widowed or fatherless, you know, often didn't own land."
+  ],
+  [
+   1665.92,
+   1674.94,
+   "So these people were often mistreated. And it's interesting that God, Moses says here that he calls them out specifically, that God will show them justice."
+  ],
+  [
+   1675.84,
+   1678.12,
+   "And in fact, he has some pretty strong words to say."
+  ],
+  [
+   1679.42,
+   1687.24,
+   "Exodus 22, 21 through 24. You shall not wrong a sojourner or oppress him, for you were sojourners in the land of Egypt."
+  ],
+  [
+   1687.44,
+   1690.52,
+   "You shall not mistreat any widow or fatherless child."
+  ],
+  [
+   1691.1,
+   1697.28,
+   "If you do mistreat them and they cry out to me, I will surely hear their cry and my wrath will burn and I will kill you with a sword."
+  ],
+  [
+   1697.56,
+   1700.46,
+   "And your wives shall become widows, and your children fatherless."
+  ],
+  [
+   1700.78,
+   1706.22,
+   "So you mistreat the fatherless and the widow, there's a good chance your family may become fatherless and widowed."
+  ],
+  [
+   1707.6,
+   1713.54,
+   "So I think these verses reflect God's love for these people, and it says he cares for them, giving them food and clothing."
+  ],
+  [
+   1713.8,
+   1718.88,
+   "So God deals injustice, and he gives justice to those who might be downtrodden."
+  ],
+  [
+   1720.71,
+   1725.87,
+   "So these are a few reasons that Moses gave for why God has the right to make requirements of his chosen people."
+  ],
+  [
+   1726.29,
+   1731.76,
+   "All things belong to him. He chose Israel to be in a covenant relationship, and He is Lord of all."
+  ],
+  [
+   1733.1,
+   1741.26,
+   "In fact, as we look at Scripture, God has always had requirements for humanity to be in a right relationship with Him, and He alone defines what those are."
+  ],
+  [
+   1742.33,
+   1746.75,
+   "Think about Adam and Eve. They could enjoy the garden, but they couldn't eat of the tree of knowledge and good and evil."
+  ],
+  [
+   1748.51,
+   1753.83,
+   "And, of course, they failed. Moses here and in other places in Scripture has laid out God's covenant requirements."
+  ],
+  [
+   1754.05,
+   1757.61,
+   "So there were requirements for Israel to be in a right relationship with God."
+  ],
+  [
+   1759.27,
+   1761.35,
+   "And there's also requirements for believers today."
+  ],
+  [
+   1765.99,
+   1769.19,
+   "We can only be in a right relationship with God if we are in Christ."
+  ],
+  [
+   1770.89,
+   1777.83,
+   "Jesus said it plainly in John 14, 6. Jesus said to him, I am the way and the truth and the life."
+  ],
+  [
+   1778.25,
+   1780.29,
+   "No one comes to the Father except through me."
+  ],
+  [
+   1781.35,
+   1787.25,
+   "That seems pretty clear, right? The only way to have a right relationship with God the Father is through the Son."
+  ],
+  [
+   1788.96,
+   1795.4,
+   "And so some today might want to say, well, God really has no requirements or they want to bend what are his requirements to suit them."
+  ],
+  [
+   1796.67,
+   1802.5,
+   "They want to think they can approach Him any way they please, but that has never been true in the entirety of God's Word."
+  ],
+  [
+   1803.79,
+   1810.85,
+   "God has always made requirements for people to be in a right relationship with Him, and He has the right to make those requirements because He is worthy."
+  ],
+  [
+   1814.29,
+   1820.63,
+   "So we've seen the requirements laid out by Moses, and we've talked about God having the right to make those requirements."
+  ],
+  [
+   1821.07,
+   1823.15,
+   "Now what is the response of God's people?"
+  ],
+  [
+   1824.01,
+   1830.76,
+   "And I think Moses gives us two possible responses to God's requirements, really two kind of hearts."
+  ],
+  [
+   1831.25,
+   1834.95,
+   "We've already talked about one heart, and I've called that the devoted heart."
+  ],
+  [
+   1835.81,
+   1839.33,
+   "And Moses had a few more things to say about a devoted heart in verse 19."
+  ],
+  [
+   1840.34,
+   1851.58,
+   "And we'll notice here as we go through this, some of the things he said in verses 12 and 13 in kind of a rhetorical question, he's now saying it's like a command, you shall, you do this."
+  ],
+  [
+   1851.84,
+   1858.56,
+   "So starting in verse 19, Love the sojourner, therefore for you are sojourners in the land of Egypt."
+  ],
+  [
+   1862.56,
+   1870.66,
+   "So in verse 18, The verses I read, God really loves a sojourner, and they were sojourners themselves in Egypt."
+  ],
+  [
+   1872.16,
+   1876.9,
+   "But God chose to love them and bring them out of that bondage."
+  ],
+  [
+   1877.0,
+   1880.28,
+   "So they should have a heart that is compassionate to sojourners, right?"
+  ],
+  [
+   1880.36,
+   1886.1,
+   "I mean, that should be natural. If you've been through something, a lot of times you have compassion for those who are going through the same thing."
+  ],
+  [
+   1886.62,
+   1890.9,
+   "And it should be true here, because they had experienced what it was like to be a sojourner."
+  ],
+  [
+   1891.55,
+   1897.42,
+   "And I think also here is kind of a picture of... What Jesus said is the second greatest commandment."
+  ],
+  [
+   1897.52,
+   1900.58,
+   "The first being, love the Lord your God with all your heart, soul, mind, strength."
+  ],
+  [
+   1901.42,
+   1905.48,
+   "He says the second one in Mark 12, 31, you shall love your neighbor as yourself."
+  ],
+  [
+   1906.84,
+   1909.8,
+   "So I think this is part of showing love to your neighbor."
+  ],
+  [
+   1910.02,
+   1912.02,
+   "It was taking care of the sojourner in their day."
+  ],
+  [
+   1914.11,
+   1916.57,
+   "And then in verse 20, he says, you shall fear the Lord your God."
+  ],
+  [
+   1916.75,
+   1920.69,
+   "You shall serve him and hold fast to him, and by his name you shall swear."
+  ],
+  [
+   1922.21,
+   1924.05,
+   "So we talked about the fear of the Lord earlier."
+  ],
+  [
+   1924.17,
+   1926.55,
+   "Now it's a command. You shall fear the Lord your God."
+  ],
+  [
+   1926.9,
+   1934.31,
+   "I can just hear the exhortation, you know, I've said this before and now I'm telling you, fear the Lord your God, serve Him."
+  ],
+  [
+   1937.08,
+   1940.34,
+   "It's not enough to know the right thing to do, you got to do it, right?"
+  ],
+  [
+   1940.54,
+   1943.28,
+   "And so you got to do what God requires."
+  ],
+  [
+   1943.76,
+   1946.84,
+   "And then it says, hold fast to Him and by His name you shall swear."
+  ],
+  [
+   1948.61,
+   1953.19,
+   "And these two phrases are covenant language and they speak to the faithfulness or covenant loyalty."
+  ],
+  [
+   1953.55,
+   1958.57,
+   "So it's what the people must do to honor the covenant that God made with Abraham."
+  ],
+  [
+   1969.33,
+   1986.38,
+   "So this speaks to God's faithfulness and all that he had done to deliver them out of Egypt, bringing them through to the Promised Land, through the wilderness time."
+  ],
+  [
+   1987.55,
+   1990.33,
+   "And so the heart of response to that should be a praise."
+  ],
+  [
+   1990.63,
+   1998.01,
+   "He is your praise. It should be something you would want to do is praise him for his faithfulness to you when you've been disobedient to him."
+  ],
+  [
+   2000.48,
+   2005.2,
+   "So as we think about a devoted heart, that is one possible response."
+  ],
+  [
+   2006.51,
+   2012.21,
+   "And I want to kind of sum up what Moses has said and what we've talked about to this point in kind of one sentence."
+  ],
+  [
+   2013.34,
+   2019.34,
+   "The person devoted to God desires to willingly and eagerly love and obey him."
+  ],
+  [
+   2023.41,
+   2027.02,
+   "That's the picture of a devoted heart. I want to."
+  ],
+  [
+   2027.14,
+   2031.36,
+   "That's my will. And not only do I want to do what you want me to do, I eagerly want to do it."
+  ],
+  [
+   2031.84,
+   2035.68,
+   "I want to be obedient to you, and I want to love you with everything that is in me."
+  ],
+  [
+   2036.86,
+   2039.74,
+   "That's the heart that I think Moses has described at this point."
+  ],
+  [
+   2043.31,
+   2051.74,
+   "But in verse 16, he paints a different picture, and it's what I think we would call a stubborn heart."
+  ],
+  [
+   2054.34,
+   2064.22,
+   "He says, And be no longer stubborn. Are you a stubborn person?"
+  ],
+  [
+   2064.6,
+   2069.73,
+   "Most of us say, no, I'm not stubborn. But we ask your family, they're probably going to tell us a different story."
+  ],
+  [
+   2070.03,
+   2071.95,
+   "I think we're all stubborn to some degree."
+  ],
+  [
+   2073.5,
+   2076.72,
+   "So Moses here is not saying that circumcision was not important."
+  ],
+  [
+   2078.1,
+   2084.22,
+   "Certainly circumcision was important. It was the sign given by God to Abraham and his descendants to seal the covenant."
+  ],
+  [
+   2084.4,
+   2088.56,
+   "It was a way to mark them as his treasured people, his treasured possession, as we talked about earlier."
+  ],
+  [
+   2089.77,
+   2095.79,
+   "So here Moses is speaking not of circumcision in the physical sense, but of the heart."
+  ],
+  [
+   2095.99,
+   2098.17,
+   "He says, circumcise the foreskin of your heart."
+  ],
+  [
+   2099.16,
+   2103.1,
+   "So it was never just about the physical act of circumcision that God wanted."
+  ],
+  [
+   2103.36,
+   2109.1,
+   "He wanted their hearts as well. And Paul put it this way in Romans 2, 28 and 29."
+  ],
+  [
+   2122.11,
+   2124.05,
+   "His praise is not from man, but from God."
+  ],
+  [
+   2125.27,
+   2130.37,
+   "So Paul kind of puts in, you know, this couple of verses here kind of what I said."
+  ],
+  [
+   2130.37,
+   2137.63,
+   "It was always about the heart. It was not just about the outward physical act, but it was about the matter of the heart."
+  ],
+  [
+   2138.01,
+   2139.75,
+   "God was always interested in their heart."
+  ],
+  [
+   2141.0,
+   2146.16,
+   "And so as I thought about a stubborn heart, I thought of this analogy, and it works for me, so we'll see if it works for you."
+  ],
+  [
+   2146.3,
+   2150.4,
+   "So my grandparents had a farm, and I was there a lot as a kid."
+  ],
+  [
+   2151.29,
+   2153.39,
+   "They didn't raise horses, but they had horses."
+  ],
+  [
+   2153.69,
+   2156.89,
+   "And I remember as a kid watching a guy try to break a wild horse."
+  ],
+  [
+   2157.66,
+   2166.34,
+   "And so it's just like you see in a rodeo, except in a rodeo, they get on the animal, it goes crazy, it's trying to get you off, you're trying to hang on."
+  ],
+  [
+   2166.48,
+   2169.08,
+   "And then after a certain amount of time, you either get thrown off or you get off."
+  ],
+  [
+   2169.58,
+   2173.16,
+   "But when you're trying to break a wild animal, it's a battle of wills."
+  ],
+  [
+   2173.74,
+   2179.16,
+   "And so the guy gets on this horse, and he hangs on, and the horse is doing everything it can to get him off."
+  ],
+  [
+   2179.91,
+   2185.71,
+   "And if he gets thrown off, he has to get back on because ultimately his will has to win out over the horse's will."
+  ],
+  [
+   2186.87,
+   2190.39,
+   "And so presumably, you know, the animal becomes tame."
+  ],
+  [
+   2191.35,
+   2193.71,
+   "So let's say it lets you put a saddle on it."
+  ],
+  [
+   2194.52,
+   2197.02,
+   "It lets you put a bridle in its mouth with the reins."
+  ],
+  [
+   2197.5,
+   2201.21,
+   "It lets you get on. And then you start riding this horse."
+  ],
+  [
+   2201.57,
+   2205.87,
+   "But then you go to pull on that rein and you see the horse, you know, stiffen."
+  ],
+  [
+   2205.95,
+   2207.61,
+   "You know, the horse, the neck goes the other way."
+  ],
+  [
+   2208.33,
+   2210.35,
+   "You pull this way, the neck goes this way."
+  ],
+  [
+   2210.51,
+   2211.97,
+   "You pull this way, the neck goes that way."
+  ],
+  [
+   2212.59,
+   2217.51,
+   "And that's a scary feeling if you've never had that, because you know you're not in control."
+  ],
+  [
+   2218.41,
+   2220.03,
+   "You're along for the ride at that point."
+  ],
+  [
+   2222.6,
+   2233.6,
+   "But I think we would say about the horse in this example, it hourly appears to be compliant or obedient, but when it comes time to fully submit, it becomes stiff-necked or stubborn."
+  ],
+  [
+   2234.12,
+   2236.76,
+   "It still wants its way over the rider's way."
+  ],
+  [
+   2239.83,
+   2241.93,
+   "And I think that's what Moses is saying about Israel."
+  ],
+  [
+   2242.03,
+   2243.55,
+   "This describes their hearts many times."
+  ],
+  [
+   2244.13,
+   2246.87,
+   "So they could go through the physical, the outward things."
+  ],
+  [
+   2246.95,
+   2253.25,
+   "They could go through circumcision, and they could even do sacrifices and feasts and festivals, and still have a willful and stubborn heart."
+  ],
+  [
+   2254.92,
+   2259.85,
+   "Outwardly, they may appear obedient, but inwardly, they were stubborn, and they still wanted their own way."
+  ],
+  [
+   2261.82,
+   2268.98,
+   "I think this is a picture of the Pharisees in Jesus' day, because to look at the Pharisees, it's like, hey, that's what devotion looks like."
+  ],
+  [
+   2269.1,
+   2281.09,
+   "They've got it all together. But Jesus had the harshest things to say to the Pharisees of any people group, I think, because they may have been fooling the people, but they were not fooling Jesus."
+  ],
+  [
+   2282.8,
+   2285.24,
+   "Outwardly, they were appearing to be something they were not inwardly."
+  ],
+  [
+   2286.33,
+   2291.71,
+   "And we can be guilty of this as well. We can go through the motions of what we call the Christian life."
+  ],
+  [
+   2292.19,
+   2294.65,
+   "We can come to church because we know we're supposed to."
+  ],
+  [
+   2295.61,
+   2298.07,
+   "Or for kids, maybe it's because your parents make you."
+  ],
+  [
+   2299.24,
+   2308.3,
+   "You may come just to see your friends. And we can go through the We can sing the words of the songs, not really listen to them, not really mean them."
+  ],
+  [
+   2309.18,
+   2320.58,
+   "We can listen to the preaching. We may even shake our heads and affirm, yeah, yeah, but we don't have the intention or the mindset of hearing from God and letting the Spirit work change in our life."
+  ],
+  [
+   2321.43,
+   2326.94,
+   "It's not enough just to know truth. It has to affect your life."
+  ],
+  [
+   2327.89,
+   2330.49,
+   "And I think that's kind of a picture of a stubborn heart."
+  ],
+  [
+   2331.18,
+   2333.84,
+   "It's like, I hear what you're saying, but I'm not gonna do it."
+  ],
+  [
+   2335.6,
+   2340.06,
+   "Other examples is we may read our Bibles, but sometimes more just to be able to check it off a list."
+  ],
+  [
+   2340.16,
+   2341.74,
+   "Oh, I did my daily Bible reading this morning."
+  ],
+  [
+   2341.8,
+   2345.16,
+   "So if somebody asked me, yep, I did it, but I'm not meditating upon it."
+  ],
+  [
+   2345.22,
+   2347.32,
+   "I'm not thinking about how it might apply to my life."
+  ],
+  [
+   2348.75,
+   2350.37,
+   "We may do something similar with prayer."
+  ],
+  [
+   2350.71,
+   2356.59,
+   "We pray for a few minutes in the morning or maybe in the evening, but throughout the day, we're not praying without ceasing as scripture encourages us to do."
+  ],
+  [
+   2356.87,
+   2360.05,
+   "Our minds are elsewhere. It's on our job and what we got to do."
+  ],
+  [
+   2360.59,
+   2366.77,
+   "But we're not really, you know, in communication with our Heavenly Father during that time."
+  ],
+  [
+   2367.44,
+   2370.4,
+   "And so just like the Pharisees, we can fool the people around us."
+  ],
+  [
+   2370.64,
+   2374.3,
+   "And we can even fool ourselves because we're good at lying to ourselves."
+  ],
+  [
+   2374.42,
+   2384.81,
+   "We're good at justifying ourselves. So what I may believe about myself and what I think, you know, I got a handle on, my wife may say, nope, you're fooling yourself."
+  ],
+  [
+   2387.89,
+   2396.15,
+   "So again, just like the Pharisees, We can fool the people around us or even fool ourselves, but we do not fool our all-knowing God."
+  ],
+  [
+   2397.02,
+   2399.26,
+   "He's not interested just in our outward signs of obedience."
+  ],
+  [
+   2399.38,
+   2404.91,
+   "He's interested in our hearts, too. I wish it were true that this was a one-time decision."
+  ],
+  [
+   2404.91,
+   2410.67,
+   "I could just decide, once and for all, I'm going to have a devoted heart, and then I'm just going to follow God from that point on."
+  ],
+  [
+   2411.6,
+   2415.84,
+   "But the reality is, the life of a disciple doesn't work that way, does it?"
+  ],
+  [
+   2416.45,
+   2421.29,
+   "It's not a one-time decision. It's a day-by-day, moment-by-moment decision."
+  ],
+  [
+   2421.96,
+   2425.18,
+   "Do we choose the devoted heart, or do we choose the stubborn heart?"
+  ],
+  [
+   2427.68,
+   2434.24,
+   "And, you know, sometimes we think, okay, I'm devoted to you, Lord, and we can get frustrated because I'm all in."
+  ],
+  [
+   2434.34,
+   2437.58,
+   "I'm doing what you want, and the next thing you find, you're off the narrow way in the ditch."
+  ],
+  [
+   2439.74,
+   2446.08,
+   "And we all have those experiences. And take heart, because in Jesus, there's much grace and mercy when we fail."
+  ],
+  [
+   2447.32,
+   2451.16,
+   "So we want to recognize that, we want to confess it, and we want to repent of it."
+  ],
+  [
+   2451.18,
+   2454.26,
+   "We want to turn from that. We want to learn from that experience."
+  ],
+  [
+   2458.43,
+   2466.82,
+   "Jesus said in Luke 9, 23, if anyone would come after me, let him deny himself and take up his cross daily and follow me."
+  ],
+  [
+   2468.87,
+   2472.55,
+   "And notice it doesn't say, let him deny himself and take up his cross and follow me."
+  ],
+  [
+   2473.67,
+   2475.77,
+   "Because that implies it might be a one-time decision."
+  ],
+  [
+   2476.74,
+   2478.9,
+   "Jesus himself said it's a daily decision."
+  ],
+  [
+   2479.76,
+   2484.34,
+   "So it's in the day by day, moment by moment, that we really reveal our true heart."
+  ],
+  [
+   2486.87,
+   2491.33,
+   "And so as we grow as disciples in Christ, I think one indicator that we're maturing from milk to solid food."
+  ],
+  [
+   2491.85,
+   2496.81,
+   "It's that we choose the devoted heart more and more over the stubborn heart in our daily living."
+  ],
+  [
+   2497.94,
+   2500.9,
+   "So in other words, we might say we get it right more of the times when we were younger."
+  ],
+  [
+   2501.67,
+   2504.23,
+   "We're choosing to go God's way instead of our own way."
+  ],
+  [
+   2507.46,
+   2509.52,
+   "Excuse me. My allergies are kicking up."
+  ],
+  [
+   2511.39,
+   2520.95,
+   "So to have this kind of growth, I think there's a few things we must do if we're going to grow as, you know, as we're going to grow in Christ and become more devoted than we are stubborn."
+  ],
+  [
+   2522.28,
+   2525.04,
+   "And we talked about this last Wednesday night with the guys."
+  ],
+  [
+   2525.04,
+   2529.31,
+   "We need to be a student of God's Word. Not just a casual reader."
+  ],
+  [
+   2530.68,
+   2534.32,
+   "God's Word is the spiritual food which the Holy Spirit uses to grow us."
+  ],
+  [
+   2535.0,
+   2538.28,
+   "So if you're going to diet somewhere in your life, this is not the place to diet."
+  ],
+  [
+   2539.17,
+   2547.06,
+   "God's Word is where you want to eat as much as you can because it's God's Word that the Spirit used to work real change in our life."
+  ],
+  [
+   2550.89,
+   2555.01,
+   "Our church values, we use the word, we define this as word saturation."
+  ],
+  [
+   2555.01,
+   2558.73,
+   "I love that word saturation because I picture a waterfall."
+  ],
+  [
+   2559.02,
+   2568.12,
+   "And you think about the power of a waterfall, and you're standing on that waterfall and using God's Word, the power of God's Word is just pouring over you and drenching you and completely enveloping you."
+  ],
+  [
+   2568.32,
+   2570.56,
+   "I just think it's a beautiful picture of what God wants."
+  ],
+  [
+   2570.64,
+   2573.46,
+   "He wants us to love and know and study His Word."
+  ],
+  [
+   2574.85,
+   2578.97,
+   "So another thing we must do to grow is have a life that prays often."
+  ],
+  [
+   2580.91,
+   2583.51,
+   "Not only pouring out our hearts, but listening to God's response."
+  ],
+  [
+   2583.85,
+   2588.15,
+   "So I have a bad habit. Sometimes you want to pray, and then, okay, I'm off."
+  ],
+  [
+   2589.0,
+   2590.96,
+   "And you need to build in time to listen."
+  ],
+  [
+   2592.24,
+   2602.22,
+   "And I got to confess, I'm not a sitter, and so even while I'm praying, sometimes I find myself walking around, and I don't even realize it because that's just my natural thing."
+  ],
+  [
+   2602.32,
+   2604.56,
+   "When I'm thinking about something, I get up and walk."
+  ],
+  [
+   2604.9,
+   2607.66,
+   "And so being still before God is a hard thing for me."
+  ],
+  [
+   2609.85,
+   2614.91,
+   "We also must be in community with each other where we support and help and encourage each other as we walk with God."
+  ],
+  [
+   2615.98,
+   2618.1,
+   "We talk about Christ-centered community all the time."
+  ],
+  [
+   2618.6,
+   2626.68,
+   "So we need to be in God's Word. Individually, we need to be in God's Word ourselves and with each other."
+  ],
+  [
+   2626.92,
+   2631.7,
+   "We need to pray, have a good prayer life ourselves, and be in prayer with each other."
+  ],
+  [
+   2631.78,
+   2637.15,
+   "I think those are important times. We always dedicate the last Wednesday of the month to prayer."
+  ],
+  [
+   2637.67,
+   2640.21,
+   "That's a good time to come and just pray with each other."
+  ],
+  [
+   2643.46,
+   2660.86,
+   "I'm sorry. So as we think about all that Moses has told us, so in closing, I want to say, let me summarize what I think he said in this passage this way."
+  ],
+  [
+   2662.0,
+   2672.2,
+   "As followers of Christ, we must desire to have a devoted heart, and we must practice the spiritual disciplines that lead us away from a stubborn heart."
+  ],
+  [
+   2672.76,
+   2688.97,
+   "We have to have both. We have to choose, we have to desire a devoted heart, but then we have to do the day-to-day, daily things that is required to lead us away from a stubborn heart where we want to choose our own will to choosing what God wants."
+  ],
+  [
+   2690.74,
+   2692.84,
+   "Again, as I said earlier, it's not a one-time decision."
+  ],
+  [
+   2693.04,
+   2694.96,
+   "It's something we have to decide to do day by day."
+  ],
+  [
+   2695.26,
+   2703.72,
+   "But the desire of our heart should be to have a devoted heart, and then we must practice the spiritual disciplines that lead us away from a stubborn heart."
+  ],
+  [
+   2704.46,
+   2707.66,
+   "And so, church, that's my encouragement for myself and for you today."
+  ],
+  [
+   2708.68,
+   2723.57,
+   "Let's pray. Father, we thank you for this day that you've given us."
+  ],
+  [
+   2723.71,
+   2727.05,
+   "We thank you for your word. We just thank you for the truths that we find there."
+  ],
+  [
+   2728.38,
+   2731.22,
+   "Father, you've made it plain in this passage what you require of us."
+  ],
+  [
+   2731.53,
+   2739.19,
+   "You want us to fear you, walk in your ways, love you, serve you, keep your commandments."
+  ],
+  [
+   2740.63,
+   2746.45,
+   "This is what the picture of a devoted heart looks like, is someone that loves you with everything that's within them."
+  ],
+  [
+   2747.29,
+   2752.61,
+   "And Lord, we confess to you, we have a stubborn heart so many times."
+  ],
+  [
+   2753.4,
+   2759.59,
+   "We desire to do your will, we desire to go your way, but many times the stubborn heart takes over."
+  ],
+  [
+   2760.9,
+   2765.46,
+   "I pray that you would reveal those times to us and that we'd confess them to you and repent."
+  ],
+  [
+   2766.54,
+   2770.88,
+   "Lord, that your Spirit could work in us a changed heart that leads us to a more devoted life."
+  ],
+  [
+   2771.26,
+   2781.22,
+   "I just pray that you would just reveal who we truly are to ourselves."
+  ],
+  [
+   2781.6,
+   2785.74,
+   "Father, sometimes we fool our own selves about who we are and where we are with you."
+  ],
+  [
+   2785.9,
+   2797.74,
+   "And I just pray, Lord, that your Spirit would work in us these truths that we could, Father, choose or desire a devoted heart and do those things that Allow us to walk away from that stubborn heart."
+  ],
+  [
+   2799.05,
+   2800.71,
+   "Lord, I pray these things in Jesus' name."
+  ],
+  [
+   2801.15,
+   2803.09,
+   "Amen. Would you stand as we sing?"
+  ]
+ ]
+}

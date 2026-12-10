@@ -1,0 +1,1971 @@
+{
+ "model": "large-v3-turbo",
+ "duration": 2679.73,
+ "segments": [
+  [
+   15.38,
+   18.14,
+   "Well, good afternoon, church family. It's good to see everyone here today."
+  ],
+  [
+   19.32,
+   22.6,
+   "We're going to be in 1 Kings chapter 19 today."
+  ],
+  [
+   23.76,
+   26.7,
+   "1 Kings chapter 19 will be our focal passage."
+  ],
+  [
+   29.43,
+   38.83,
+   "But before we get into that, I want to review some of the events in the life of Elijah that happened in chapter 17 and 18 because they'll apply to our passage today."
+  ],
+  [
+   40.26,
+   48.02,
+   "So in 1 Kings chapter 17 in verse 1, we see Elijah coming to Ahab at the direction of the Lord."
+  ],
+  [
+   48.7,
+   50.38,
+   "And predicting that there will be a drought."
+  ],
+  [
+   51.82,
+   57.38,
+   "And then after that we see the word of the Lord coming to Elijah again, and he's sent to go hang out by the brook Cherith."
+  ],
+  [
+   58.16,
+   64.18,
+   "And there the Lord sustains him with the water from the brook, and he has the ravens that come and bring him bread and meat."
+  ],
+  [
+   65.8,
+   68.78,
+   "But because there's a drought, the brook dries up."
+  ],
+  [
+   70.54,
+   75.8,
+   "So in verse 8 we see the word of the Lord coming to Elijah again, and he went to live with the widow and her son."
+  ],
+  [
+   77.77,
+   82.79,
+   "And then when we get to chapter 18, we see the word of the Lord coming to him again."
+  ],
+  [
+   83.15,
+   90.79,
+   "In the third year of the drought, and he sent to King Ahab once again to say that he, the Lord, will send rain upon the earth once again."
+  ],
+  [
+   92.92,
+   105.92,
+   "Elijah then instructs Ahab to gather all of Israel, gather all the people on Mount Carmel, along with the 450 prophets of Baal and the 400 prophets of Asherah, who eat at Jezebel's table."
+  ],
+  [
+   106.32,
+   115.28,
+   "And Ahab does that. And when the people gather, Elijah says to them, How long will you go limping between two different opinions?"
+  ],
+  [
+   115.98,
+   121.6,
+   "If the Lord is God, follow him. But if Baal, follow him."
+  ],
+  [
+   121.94,
+   123.98,
+   "And the people did not answer him a word."
+  ],
+  [
+   124.42,
+   128.44,
+   "So then Elijah issues a challenge. Everyone's heard this before."
+  ],
+  [
+   128.64,
+   130.3,
+   "All the kids in Sunday school have heard this before."
+  ],
+  [
+   130.82,
+   135.71,
+   "Elijah on the Mount Carmel, each side was going to prepare a sacrifice to their guides."
+  ],
+  [
+   136.73,
+   139.93,
+   "The prophets of Baal went first. They prepared their sacrifice."
+  ],
+  [
+   140.27,
+   146.57,
+   "And the scripture tells us from morning to noon, They cried out to their God and nothing happened."
+  ],
+  [
+   147.52,
+   158.26,
+   "They were passionate, they were cutting themselves, crying out with all their might, but their God could not answer them because their God cannot see and cannot hear."
+  ],
+  [
+   159.59,
+   166.24,
+   "So then it was Elijah's turn. Elijah has to repair his altar because they'd broken it down throughout the course of the morning."
+  ],
+  [
+   167.08,
+   170.34,
+   "He gathers 12 stones to represent the 12 tribes of Israel."
+  ],
+  [
+   171.23,
+   174.49,
+   "And then he has four water jars filled to the brim."
+  ],
+  [
+   175.17,
+   178.95,
+   "And he has the four water jars dumped on the altar three different times."
+  ],
+  [
+   179.64,
+   197.32,
+   "So the sacrifice was fully drenched. And then Elijah has this simple prayer, O Lord, God of Abraham, Isaac, and Israel, let it be known this day that you are God in Israel, and that I am your servant, and that I have done all these things at your word."
+  ],
+  [
+   197.88,
+   204.82,
+   "Answer me, O Lord, answer me, that this people may know that you, O Lord, are God, and that you have turned their hearts back."
+  ],
+  [
+   205.35,
+   208.73,
+   "And immediately fire falls from heaven, consumes the entire sacrifice."
+  ],
+  [
+   209.15,
+   213.73,
+   "And when all the people see it, they fall on their face and say, The Lord, He is God."
+  ],
+  [
+   213.89,
+   218.08,
+   "The Lord, He is God. And then Elijah has all the false prophets killed."
+  ],
+  [
+   218.18,
+   222.36,
+   "And then he prays to the Lord, and the Lord does send rain to end the drought."
+  ],
+  [
+   227.84,
+   230.62,
+   "So these are the events that lead up to our passage today."
+  ],
+  [
+   232.27,
+   235.17,
+   "And we're going to walk through the first 18 verses of this chapter."
+  ],
+  [
+   235.39,
+   243.44,
+   "We're going to start in verse 1. Ahab told Jezebel all that Elijah had done, and how he had killed all the prophets with a sword."
+  ],
+  [
+   243.68,
+   252.86,
+   "Then Jezebel sent a messenger to Elijah, saying, So may the gods do to me, and more also, if I do not make your life as a life of one of them by this time tomorrow."
+  ],
+  [
+   253.46,
+   260.84,
+   "Then he was afraid, and he arose, and he ran for his life, and came to Beersheba, which belongs to Judah, and left his servant there."
+  ],
+  [
+   261.57,
+   270.48,
+   "But he himself went a day's journey into the wilderness, and came and sat down under a broom tree, and he asked that he might die, saying, It is enough now, O Lord."
+  ],
+  [
+   270.78,
+   273.9,
+   "Take away my life, for I am no better than my father's."
+  ],
+  [
+   275.42,
+   277.9,
+   "So we're going to first see that Elijah flees in fear."
+  ],
+  [
+   279.42,
+   282.24,
+   "Jezebel did not witness the events on the mountain."
+  ],
+  [
+   282.7,
+   286.48,
+   "So Ahab tells her all that had happened."
+  ],
+  [
+   287.1,
+   291.79,
+   "And notice something. He says, Elijah's killed the prophets."
+  ],
+  [
+   291.91,
+   295.73,
+   "Elijah's done this. There's no mention of the Lord in Ahab's recounting of what happened."
+  ],
+  [
+   296.03,
+   300.01,
+   "It's as if he said, okay, all of this happened, and it's his fault."
+  ],
+  [
+   300.38,
+   302.34,
+   "The fingers pointed squarely at Elijah."
+  ],
+  [
+   303.68,
+   306.26,
+   "So then Jezebel sends her own message in verse 2."
+  ],
+  [
+   306.62,
+   313.28,
+   "She says, So may the gods do to me and more also, if I don't make your life as the life of one of them today, by this time tomorrow."
+  ],
+  [
+   314.18,
+   317.92,
+   "So she said, You've taken the life of my prophets, now I'm going to take yours."
+  ],
+  [
+   320.27,
+   323.33,
+   "And Jezebel had a history of killing prophets."
+  ],
+  [
+   323.65,
+   347.71,
+   "In 1 Kings 18.13, we see this discussion between Obadiah, who is the master of Ahab's house, And Obadiah says to Elijah, So in this verse we learn two things."
+  ],
+  [
+   348.39,
+   354.05,
+   "Jezebel had a history of killing prophets, so she was going to be a fierce opponent."
+  ],
+  [
+   354.65,
+   359.11,
+   "She's perhaps as devoted to Baal as Elijah was to the Lord, to Yahweh."
+  ],
+  [
+   360.84,
+   365.26,
+   "So Elijah was taking this threat seriously."
+  ],
+  [
+   366.49,
+   377.5,
+   "And the other thing we see is that Obadiah, in obedience to the Lord, had preserved a hundred of the prophets who had not been killed."
+  ],
+  [
+   378.88,
+   382.68,
+   "So in verse 3 we see, what is Elijah's response to this?"
+  ],
+  [
+   383.39,
+   392.22,
+   "He was afraid. And he arose and he ran for his life and came to Beersheba, which belongs to Judah, and left his servant there."
+  ],
+  [
+   393.71,
+   397.21,
+   "Elijah responded with fear, and he ran to Beersheba."
+  ],
+  [
+   398.13,
+   404.51,
+   "Beersheba was about as far south in the Promised Land as you could go, so he was going about as far away from Jezebel as he could."
+  ],
+  [
+   406.23,
+   412.17,
+   "But note something that we don't see here in these verses that we saw in chapters 17 and 18."
+  ],
+  [
+   412.17,
+   415.45,
+   "We don't see the word of the Lord coming to him, telling him to move."
+  ],
+  [
+   415.98,
+   422.36,
+   "In chapters 17 and 18, it seems that every time Elijah moved, it was because it was the Lord's command."
+  ],
+  [
+   422.68,
+   426.71,
+   "Go to Ahab. Go to the brook Kareth. Go to the widow's son."
+  ],
+  [
+   426.89,
+   429.47,
+   "Go back to Ahab. It was the direction of the Lord."
+  ],
+  [
+   431.31,
+   443.45,
+   "But now Elijah is moving out of fear. And we have to imagine, this is probably shortly after the events on Mount Carmel, so he's probably mentally, physically, emotionally, spiritually drained."
+  ],
+  [
+   443.45,
+   447.82,
+   "He's fatigued after all his experiences."
+  ],
+  [
+   447.82,
+   453.29,
+   "So he's probably at a low point in his life just because he's physically drained."
+  ],
+  [
+   453.43,
+   458.73,
+   "Sometimes when we get tired or we're mentally tired, You know, we may feel that we're spiritually drained."
+  ],
+  [
+   459.01,
+   462.23,
+   "You know, we struggle with things more, and it can put us in a low point."
+  ],
+  [
+   466.8,
+   475.89,
+   "The enemy of our soul never gives up. It's often at the low points in life when he seems to attack, when he seems to come and he seems to threaten us."
+  ],
+  [
+   477.25,
+   479.25,
+   "It was true in Elijah's life here as well."
+  ],
+  [
+   480.61,
+   485.77,
+   "And notice it says he traveled to Beersheba with his servant, and he left his servant there."
+  ],
+  [
+   487.43,
+   491.99,
+   "So that may indicate he thought his ministry was over."
+  ],
+  [
+   493.07,
+   495.41,
+   "This is how it ends for me at the hands of Jezebel."
+  ],
+  [
+   496.43,
+   500.31,
+   "It seems that his fear is now turning into discouragement."
+  ],
+  [
+   506.05,
+   510.87,
+   "And then it says in verse 4, he travels himself another day's journey."
+  ],
+  [
+   510.87,
+   517.69,
+   "So he leaves his servant in Beersheba. He travels another day's journey, which could be anywhere from 18 to 30 miles."
+  ],
+  [
+   517.93,
+   519.89,
+   "A day's journey was not an exact number."
+  ],
+  [
+   520.94,
+   524.32,
+   "It really depended on the terrain and the difficulty of traveling."
+  ],
+  [
+   525.65,
+   546.31,
+   "And then what do we see here? So it seems that he's gone from fear to being discouraged by leaving his servant."
+  ],
+  [
+   546.95,
+   550.61,
+   "And now he's traveled himself alone another day's journey into the wilderness."
+  ],
+  [
+   551.09,
+   553.35,
+   "And now he says, Lord, I'm just ready to die."
+  ],
+  [
+   553.61,
+   561.16,
+   "Just take me home now. Which is a bit ironic if you think about it."
+  ],
+  [
+   561.28,
+   564.44,
+   "Why was he fleeing in the first place? Jezebel was going to kill him."
+  ],
+  [
+   565.19,
+   570.81,
+   "So he was fleeing from her, but now he's at such a low place in his life that he's ready for the Lord just to take him on home."
+  ],
+  [
+   572.2,
+   574.14,
+   "And he says, I'm no better than my fathers."
+  ],
+  [
+   575.01,
+   582.91,
+   "Which may suggest, he's in essence saying, I've been no more successful than my ancestors in ousting Baal worship from Israel."
+  ],
+  [
+   583.91,
+   586.97,
+   "Yes, on that mountain you were shown to be the one true God."
+  ],
+  [
+   587.95,
+   593.71,
+   "But in spite of that, Baal worship still continues, and it continues in the person of Jezebel."
+  ],
+  [
+   597.42,
+   600.6,
+   "So it may be that he feels that he's failed in his ministry."
+  ],
+  [
+   604.12,
+   612.54,
+   "So it says Elijah's in the wilderness, which I think we can think of that in terms of both physically in the wilderness and spiritually as well."
+  ],
+  [
+   616.53,
+   621.77,
+   "He's moved physically to a strange place, and he's spiritually in a strange place too."
+  ],
+  [
+   622.97,
+   626.55,
+   "He's moved apart from the Lord's command to a strange place."
+  ],
+  [
+   627.96,
+   631.3,
+   "So we have to stop and think, how did Elijah get to this point?"
+  ],
+  [
+   632.2,
+   635.46,
+   "We saw the events of chapter 18 with this great victory of the Lord."
+  ],
+  [
+   637.17,
+   638.93,
+   "Elijah had used him in such a mighty way."
+  ],
+  [
+   639.49,
+   642.37,
+   "He was standing against 850 false prophets."
+  ],
+  [
+   642.51,
+   645.95,
+   "He was the lone one. But now he's at a low point in his life."
+  ],
+  [
+   648.25,
+   653.87,
+   "So as I thought about that, I was reminded of what the Apostle Paul tells us in 2 Corinthians 5, verses 6 and 7."
+  ],
+  [
+   656.14,
+   658.1,
+   "It says, So we are always of good courage."
+  ],
+  [
+   658.66,
+   662.6,
+   "We know that while we are at home in the body, we are away from the Lord."
+  ],
+  [
+   663.13,
+   674.76,
+   "For we walk by faith and not by sight. So as believers here today, as those who've been born again, who've been regenerated in Christ, we're at home in the body."
+  ],
+  [
+   675.57,
+   678.47,
+   "We've never seen our Savior with our own eyes."
+  ],
+  [
+   678.47,
+   683.47,
+   "We've never seen Him with any physical sense of our physical senses."
+  ],
+  [
+   683.81,
+   687.03,
+   "So we see Him through the testimony of the Scripture."
+  ],
+  [
+   687.54,
+   690.26,
+   "And the Spirit has awakened our dead spirit to do so."
+  ],
+  [
+   690.4,
+   692.86,
+   "We can see our Jesus in the words of Scripture."
+  ],
+  [
+   692.86,
+   694.7,
+   "We've never physically seen Him with His eyes."
+  ],
+  [
+   696.47,
+   702.37,
+   "And so as believers, our goal is to always walk by faith, to always keep our eyes on Him, to walk in the way He leads."
+  ],
+  [
+   704.57,
+   706.35,
+   "But we live in a physical world, don't we?"
+  ],
+  [
+   707.67,
+   714.21,
+   "And sometimes we want to believe more of what we see with our eyes than what we see with our spiritual eyes."
+  ],
+  [
+   714.41,
+   718.47,
+   "We want to get caught up in looking at our circumstances instead of our guide."
+  ],
+  [
+   720.17,
+   722.05,
+   "Think about these examples from Scripture."
+  ],
+  [
+   724.35,
+   727.83,
+   "David, a shepherd boy, standing before Goliath."
+  ],
+  [
+   728.74,
+   733.49,
+   "Goliath's over nine feet tall. Was David standing by faith?"
+  ],
+  [
+   734.41,
+   737.99,
+   "Was he standing by sight? Was he walking by faith or walking by sight?"
+  ],
+  [
+   738.93,
+   745.65,
+   "David saw that his God was bigger than Goliath, and he was not going to let this uncircumcised Philistine win the battle."
+  ],
+  [
+   746.77,
+   752.75,
+   "On the other hand, what about David's brothers and King Saul and the rest of the armies of Israel?"
+  ],
+  [
+   753.8,
+   757.14,
+   "What were they seeing? They only saw the situation."
+  ],
+  [
+   757.14,
+   759.18,
+   "They only saw the circumstances they were in."
+  ],
+  [
+   759.58,
+   762.5,
+   "And in their mind, they said, we can't win this battle."
+  ],
+  [
+   763.26,
+   773.12,
+   "There's no way. Think also of the children of Israel standing at the edge of the Promised Land, listening to the report of the twelve spies."
+  ],
+  [
+   773.99,
+   779.0,
+   "Ten spies come back and say, the land is everything the Lord said it would be."
+  ],
+  [
+   779.14,
+   783.04,
+   "It's wonderful, flowing with milk and honey."
+  ],
+  [
+   784.28,
+   788.46,
+   "But the people are big. And they're numerous."
+  ],
+  [
+   789.27,
+   792.89,
+   "And we can't win this battle. That was the testimony of ten of the spies."
+  ],
+  [
+   794.58,
+   796.96,
+   "And the children of Israel listened to the ten spies."
+  ],
+  [
+   796.98,
+   803.94,
+   "They listened to the majority report. And they chose to walk by sight and not by faith in their God."
+  ],
+  [
+   804.85,
+   810.17,
+   "Caleb and Joshua, on the other hand, said, I see all this too, but our God is bigger than that."
+  ],
+  [
+   810.83,
+   814.25,
+   "And so they were encouraging the people to walk in faith."
+  ],
+  [
+   815.74,
+   818.88,
+   "And because they didn't, they wandered in the wilderness."
+  ],
+  [
+   823.61,
+   828.95,
+   "When Elijah stood on Mount Carmel against all those false prophets, was he walking by faith or by sight?"
+  ],
+  [
+   829.68,
+   847.41,
+   "It was by faith, because at that point in his life he saw that his God was bigger, that his God would win the victory, that his God would show up and show himself stronger and bigger than any so-called God called Bel."
+  ],
+  [
+   850.53,
+   855.97,
+   "So why is he afraid now? It seems like there's not a whole lot of time between these two events."
+  ],
+  [
+   858.83,
+   864.73,
+   "And God has already shown clearly on the mountain Baal is nothing."
+  ],
+  [
+   864.91,
+   867.41,
+   "He's worthless. He can't listen. He can't hear."
+  ],
+  [
+   868.84,
+   874.5,
+   "Jezebel's God has no power. Yet, at the threat of Jezebel, he runs."
+  ],
+  [
+   876.77,
+   885.88,
+   "And I think when we think about fear, sometimes fear wants to tell us things that we think irrationally, don't we?"
+  ],
+  [
+   886.24,
+   891.06,
+   "We know this is true, but fear tells us think this way or act this way."
+  ],
+  [
+   891.69,
+   900.08,
+   "And so fear makes us even doubt those things that we know are true, just like us, right?"
+  ],
+  [
+   901.76,
+   905.92,
+   "We get fearful, we get discouraged, we get depressed."
+  ],
+  [
+   908.08,
+   927.04,
+   "But I love the fact that God in His Word shows us that even Elijah, a great man of faith, a faithful prophet who stood with our Lord on the Mount of Transfiguration with Moses, even he struggled with his emotions and he struggled with responding correctly to those emotions."
+  ],
+  [
+   929.1,
+   932.96,
+   "So now let's see God's faithfulness despite Elijah's flight."
+  ],
+  [
+   933.73,
+   936.33,
+   "Elijah ran, but we're going to see that God is still faithful."
+  ],
+  [
+   936.57,
+   944.11,
+   "Verse 5, And he lay down and slept under a broom tree."
+  ],
+  [
+   944.15,
+   947.05,
+   "And behold, an angel touched him and said to him, Arise and eat."
+  ],
+  [
+   947.29,
+   952.67,
+   "And he looked, and behold, there was at his head a cake baked on hot stones and a jar of water."
+  ],
+  [
+   953.25,
+   955.27,
+   "And he ate and drank and lay down again."
+  ],
+  [
+   955.49,
+   976.44,
+   "And the angel of the Lord came again a second time and touched him and said, So in verse 4, we see this desperate cry, Lord, take my life."
+  ],
+  [
+   977.61,
+   982.41,
+   "And what we see in verse 5 is we don't see a verbal response from the Lord, but we see the Lord acting."
+  ],
+  [
+   983.23,
+   988.69,
+   "So Elijah clearly is exhausted, I'm sure, after this long journey, so he's like, I just want to sleep."
+  ],
+  [
+   988.93,
+   990.89,
+   "You ever been that way? I just want to sleep."
+  ],
+  [
+   990.95,
+   1000.79,
+   "I got to sleep. So he falls asleep. And then we see God sending an angel to miraculously feed him."
+  ],
+  [
+   1001.58,
+   1006.95,
+   "He had been miraculously fed at Brook Kareth, right, when he was walking in faithfulness."
+  ],
+  [
+   1007.13,
+   1010.53,
+   "Now he's on the run in a place of unfaithfulness."
+  ],
+  [
+   1010.69,
+   1014.85,
+   "And we see God still coming to miraculously feed him."
+  ],
+  [
+   1014.91,
+   1018.03,
+   "And he does it this time by using an angel."
+  ],
+  [
+   1018.23,
+   1021.62,
+   "The angel says, Wake up, Elijah. Arise and eat."
+  ],
+  [
+   1022.1,
+   1028.66,
+   "So in verse 6, Elijah wakes up. He finds a cake, or hot bread, and a jar of water."
+  ],
+  [
+   1029.47,
+   1034.25,
+   "And so he eats, and he drinks, and then he's still tired, and he falls asleep again."
+  ],
+  [
+   1035.52,
+   1042.94,
+   "And then in verse 7, we see the angel coming again, saying, Arise and eat, for the journey is too great for you."
+  ],
+  [
+   1044.35,
+   1046.73,
+   "Interesting. This time, the angel now speaks of a journey."
+  ],
+  [
+   1050.9,
+   1053.76,
+   "So Elijah must have been thinking, okay, journey what journey?"
+  ],
+  [
+   1056.49,
+   1060.11,
+   "Elijah's been on the run, and he's apparently thinking he's at the end of his journey."
+  ],
+  [
+   1060.21,
+   1063.29,
+   "He's at the end of his ministry. He wants to be at the end of his life."
+  ],
+  [
+   1064.18,
+   1068.46,
+   "He's journeyed to this place, and now God speaks of a different journey."
+  ],
+  [
+   1071.96,
+   1074.78,
+   "The angel begins to reveal that God has another plan for him."
+  ],
+  [
+   1076.1,
+   1081.54,
+   "So even though fear, discouragement, and despair has brought him to this place, God is not finished with him yet."
+  ],
+  [
+   1082.68,
+   1084.48,
+   "The angel speaks of this other journey."
+  ],
+  [
+   1086.06,
+   1092.27,
+   "And so then in verse 8, we see... Elijah arising and eating again."
+  ],
+  [
+   1092.77,
+   1101.13,
+   "And Scripture tells us that he goes for 40 days and 40 nights to Mount Horeb in the strength of that food alone."
+  ],
+  [
+   1101.65,
+   1106.03,
+   "Amazing. 40 days and 40 nights for meeting basically two meals."
+  ],
+  [
+   1110.12,
+   1114.96,
+   "He's to journey to Horeb, which is another name for Mount Sinai."
+  ],
+  [
+   1115.7,
+   1120.04,
+   "It's known as the Mount of God. What do we know about Mount Sinai?"
+  ],
+  [
+   1120.34,
+   1122.34,
+   "That's where God revealed himself to Moses."
+  ],
+  [
+   1124.2,
+   1126.2,
+   "And he gave the Ten Commandments to Israel."
+  ],
+  [
+   1127.42,
+   1130.7,
+   "It's a place where God established his covenant with his chosen people."
+  ],
+  [
+   1137.16,
+   1143.72,
+   "God went to where Elijah was and began bringing him back to a place that he needed to be."
+  ],
+  [
+   1144.52,
+   1152.18,
+   "Reminded me of the parable of lost sheep with our Savior, our Lord, leaving the 99 to find that one that's gone astray to lovingly bring them back."
+  ],
+  [
+   1152.76,
+   1154.76,
+   "And that's what we see here in Elijah's life."
+  ],
+  [
+   1160.62,
+   1174.42,
+   "When we find ourselves in the wilderness, so to speak, we find ourselves on our own wilderness journey, we find ourselves in a strange place, and we've perhaps gotten there because we've been walking by sight or by emotion and not by faith."
+  ],
+  [
+   1176.43,
+   1181.1,
+   "We can take heart because God can still use us."
+  ],
+  [
+   1181.72,
+   1187.3,
+   "God is still faithful to His children. He can still lead us back to a place that He wants us to be."
+  ],
+  [
+   1188.34,
+   1191.2,
+   "When we're unfaithful, our God is still faithful."
+  ],
+  [
+   1195.91,
+   1200.21,
+   "So God has instructed Elijah, Via the angel to start a new journey."
+  ],
+  [
+   1201.71,
+   1205.71,
+   "And it's on this journey, at the end of this journey, it's where the Lord will speak to him."
+  ],
+  [
+   1206.99,
+   1233.79,
+   "Verse 9. And they seek my life to take it away."
+  ],
+  [
+   1234.63,
+   1238.05,
+   "And he said, Go out and stand on the mount before the Lord."
+  ],
+  [
+   1238.76,
+   1248.28,
+   "And behold, the Lord passed by, and a great and strong wind tore the mountains and broke in pieces the rocks before the Lord, but the Lord was not in the wind."
+  ],
+  [
+   1249.21,
+   1253.13,
+   "And after the wind, an earthquake, but the Lord was not in the earthquake."
+  ],
+  [
+   1254.1,
+   1258.22,
+   "And after the earthquake, a fire, but the Lord was not in the fire."
+  ],
+  [
+   1258.76,
+   1261.0,
+   "And after the fire, the sound of a low whisper."
+  ],
+  [
+   1262.45,
+   1267.83,
+   "And when Elijah heard it, he wrapped his face in a cloak and went out and stood at the entrance of the cave."
+  ],
+  [
+   1268.07,
+   1273.67,
+   "And behold, there came a voice to him and said, What are you doing here, Elijah?"
+  ],
+  [
+   1274.07,
+   1282.41,
+   "He said, I've been very jealous for the Lord, the God of hosts, for the people of Israel have forsaken your covenant, thrown down your altars, and killed your prophets with a sword."
+  ],
+  [
+   1282.63,
+   1287.09,
+   "And I, even I, only am left, and they seek my life to take it away."
+  ],
+  [
+   1287.94,
+   1308.17,
+   "And the Lord said to him, Go. Return on your way to the wilderness of Damascus, and when you arrive, you shall anoint Hazael to be king over Syria, and Jehu the son of Nimshi, you shall anoint to be king over Israel, and Elisha the son of Shapheth of Abel Meholah, you shall anoint to be prophet in your place."
+  ],
+  [
+   1308.81,
+   1316.23,
+   "And the one who escapes from the sword of Hazael shall Jehu put to death, and the one who escapes from the sword of Jehu shall Elijah put to death."
+  ],
+  [
+   1316.67,
+   1336.38,
+   "Yet I will leave seven thousand in Israel, So in verse 9, we see Elijah coming to Mount Oreb, lodging in a cave."
+  ],
+  [
+   1337.2,
+   1340.1,
+   "And it's here that we see the word of the Lord coming to him again."
+  ],
+  [
+   1341.18,
+   1343.12,
+   "Something we didn't see in the first eight verses."
+  ],
+  [
+   1344.91,
+   1352.12,
+   "The Lord is directing him again. And he asks a question."
+  ],
+  [
+   1352.84,
+   1360.91,
+   "What are you doing here, Elijah? What are you doing here, Elijah?"
+  ],
+  [
+   1362.77,
+   1372.47,
+   "Yes, it is true. The angel had sent him there, had strengthened him and enabled him to make that long journey, 40 days and 40 nights in the strength of two meals."
+  ],
+  [
+   1374.14,
+   1379.66,
+   "But I think there's an implication in the question from the Lord that indicates Elijah really should not have been there."
+  ],
+  [
+   1383.2,
+   1391.32,
+   "The journey to Mount Oreb was necessary because he had journeyed away from what God wanted him to be, down into the wilderness."
+  ],
+  [
+   1394.59,
+   1397.79,
+   "So this journey was necessary because of the original journey that he took."
+  ],
+  [
+   1398.87,
+   1402.17,
+   "And I think Elijah understood that by the response he gave in verse 10."
+  ],
+  [
+   1402.85,
+   1406.45,
+   "Notice he returns to the reason for his despair."
+  ],
+  [
+   1407.56,
+   1413.51,
+   "What is he focused on? He said, I've been very jealous for the Lord."
+  ],
+  [
+   1413.91,
+   1416.17,
+   "I'm zealous for you. I'm passionate for you, Lord."
+  ],
+  [
+   1416.45,
+   1421.19,
+   "You, the one true Lord, the one that's shown to be the only God on Mount Carmel."
+  ],
+  [
+   1422.28,
+   1427.05,
+   "But the people, the people have forsaken you."
+  ],
+  [
+   1428.63,
+   1433.01,
+   "Basically saying that they're apostate, that they've rejected the covenant that God had made with them."
+  ],
+  [
+   1433.18,
+   1435.38,
+   "They've thrown down altars and killed prophets."
+  ],
+  [
+   1436.38,
+   1444.83,
+   "And he says, I, only I am left. I alone stand faithful to you, and they seek to kill me."
+  ],
+  [
+   1448.82,
+   1455.31,
+   "So I think the answer Elijah gives here completely devalues what happened on Mount Carmel."
+  ],
+  [
+   1456.38,
+   1459.16,
+   "Because it seems that in his mind it had achieved nothing."
+  ],
+  [
+   1460.4,
+   1466.74,
+   "Because in his estimation of the facts, the people were still faithless, and bell worship would still continue."
+  ],
+  [
+   1469.16,
+   1472.7,
+   "He says this despite the fact that what did the people do on Mount Carmel?"
+  ],
+  [
+   1472.86,
+   1476.54,
+   "They fell on their faces and said, the Lord, he is God, the Lord, he is God."
+  ],
+  [
+   1477.44,
+   1482.52,
+   "And he's also discounting the fact that we talked about earlier with Obadiah, that he had hit a hundred who were faithful to him."
+  ],
+  [
+   1484.76,
+   1491.09,
+   "So, okay, Elijah, you're not correctly relating the facts here."
+  ],
+  [
+   1495.0,
+   1501.87,
+   "So again, I think when we're in that state of being fearful or discouraged or despairing, we don't think clearly."
+  ],
+  [
+   1501.89,
+   1505.49,
+   "We think irrationally. Fear is irrational."
+  ],
+  [
+   1506.6,
+   1511.19,
+   "Fear is irrational for the believer. How many times does the word say, don't fear?"
+  ],
+  [
+   1512.06,
+   1522.32,
+   "Don't fear. Don't fear. But we're in that state of mind, we're at such a low point, it can be hard for our minds to accept what we really know to be true."
+  ],
+  [
+   1524.29,
+   1527.89,
+   "We can be tempted to walk by emotion and not by what is actually true."
+  ],
+  [
+   1529.19,
+   1535.05,
+   "Here Elijah is focusing on himself. So in verse 11, we see God's response to that."
+  ],
+  [
+   1537.0,
+   1540.44,
+   "God's response is, go out and stand on the mount before the Lord."
+  ],
+  [
+   1543.19,
+   1553.66,
+   "And then we see the Lord passing by. First is a strong wind that tore up the mountains and broke the rocks in pieces, but the Lord was not in the wind."
+  ],
+  [
+   1554.76,
+   1560.42,
+   "The Lord was in the wind on the day of Pentecost, but He wasn't in the wind on this day."
+  ],
+  [
+   1561.46,
+   1564.89,
+   "Then there was an earthquake, but the Lord was not in the earthquake."
+  ],
+  [
+   1565.15,
+   1568.57,
+   "He was in the earthquake when Paul and Silas prayed in jail and the place shook."
+  ],
+  [
+   1571.46,
+   1575.58,
+   "Then in verse 12, there's a fire, but the Lord is not in the fire."
+  ],
+  [
+   1576.07,
+   1580.93,
+   "He was in the fire with Shadrach, Meshach, and Abednego in the fiery furnace because they were being faithful."
+  ],
+  [
+   1582.11,
+   1584.55,
+   "But on this day, God was not in any of those."
+  ],
+  [
+   1585.39,
+   1589.51,
+   "We see finally the Lord speaking, and it's in a low whisper."
+  ],
+  [
+   1590.57,
+   1593.13,
+   "Other translations say a still small voice."
+  ],
+  [
+   1593.37,
+   1596.31,
+   "We sometimes talk about that still small voice or a gentle blowing."
+  ],
+  [
+   1596.87,
+   1599.77,
+   "It's literally a quiet, soothing, and calm voice."
+  ],
+  [
+   1603.85,
+   1607.75,
+   "God speaks in a quiet voice to a prophet who's drained of strength."
+  ],
+  [
+   1609.79,
+   1613.44,
+   "So what is the lesson here? What do you think the Lord's trying to get across to him?"
+  ],
+  [
+   1624.67,
+   1632.54,
+   "Elijah had seen him move in a mighty way on Mount Carmel in a way that could be related to strong wind and earthquakes and fire."
+  ],
+  [
+   1633.8,
+   1636.52,
+   "But God doesn't always choose to work that way."
+  ],
+  [
+   1637.14,
+   1639.66,
+   "Sometimes He works quietly. He's present quietly."
+  ],
+  [
+   1639.78,
+   1643.36,
+   "He works quietly. He speaks quietly to us in that still, small voice."
+  ],
+  [
+   1645.11,
+   1650.52,
+   "He wants to work quietly through the hearts and minds of His people and their faithfulness to Him."
+  ],
+  [
+   1651.04,
+   1655.23,
+   "When we're being faithful, We more clearly hear that voice, don't we?"
+  ],
+  [
+   1656.02,
+   1665.04,
+   "When we're afraid and we're running and we're walking by sight, we sometimes don't hear that voice because our minds, again, are irrational."
+  ],
+  [
+   1665.04,
+   1676.33,
+   "We're not thinking clearly. On this day, the dramatic events that Elijah saw were not God's instruments of self-revelation to himself."
+  ],
+  [
+   1678.1,
+   1687.23,
+   "And then in verse 13, we see Elijah's response, and we see him cover his face."
+  ],
+  [
+   1688.2,
+   1691.42,
+   "When Moses stood before God at the burning bush, he covered his face."
+  ],
+  [
+   1691.8,
+   1698.98,
+   "In Isaiah 6, with Isaiah's vision of the Lord high and lifted up, we see the seraphim, and they covered their face with two of their wings."
+  ],
+  [
+   1699.95,
+   1703.69,
+   "Covering one's face is a sign of reverence and fear in the presence of Holy God."
+  ],
+  [
+   1704.69,
+   1707.87,
+   "And so I think at that point Elijah knew he was in the presence of God."
+  ],
+  [
+   1711.6,
+   1715.16,
+   "Then what happens next? We see the Lord asking the same question."
+  ],
+  [
+   1717.14,
+   1722.97,
+   "What are you doing here, Elijah? And notice Elijah gives the exact same answer."
+  ],
+  [
+   1723.72,
+   1733.12,
+   "I've been very jealous for the Lord. The people of Israel forsaken your covenant, thrown down your altars, killed your prophets, and I, even I, only am left, and they seek my life to take it away."
+  ],
+  [
+   1736.8,
+   1739.9,
+   "So why the repeated question? Why the repeated same answer?"
+  ],
+  [
+   1742.97,
+   1747.6,
+   "Scripture doesn't really tell us. There's different opinions on that."
+  ],
+  [
+   1751.26,
+   1758.5,
+   "But for me, I think it may be that God is giving Elijah another chance to answer truthfully."
+  ],
+  [
+   1758.62,
+   1760.58,
+   "He's not answered truthfully the questions of our."
+  ],
+  [
+   1761.58,
+   1764.6,
+   "He's been focused on himself and this misery that he's in."
+  ],
+  [
+   1764.7,
+   1769.09,
+   "He feels like he's in. And in some ways, it doesn't seem he really wants to snap out of it."
+  ],
+  [
+   1769.66,
+   1775.02,
+   "So he gives the same answer. He still wants to focus on what his perception of his circumstances are."
+  ],
+  [
+   1777.99,
+   1785.31,
+   "Do you ever get like that? Do you ever get in this funk that's just like, yeah, I know I shouldn't be here, I shouldn't be thinking this way, but I just want to wallow in it."
+  ],
+  [
+   1785.96,
+   1789.26,
+   "You know, I just want to be miserable. You may know people like that."
+  ],
+  [
+   1789.42,
+   1791.22,
+   "You know, sometimes we want to wallow in our misery."
+  ],
+  [
+   1792.97,
+   1795.43,
+   "And I think that's a little bit of what Elijah may be doing here."
+  ],
+  [
+   1798.36,
+   1801.54,
+   "But then in verse 15, we see God's response to that."
+  ],
+  [
+   1803.32,
+   1807.67,
+   "And notice he doesn't really say anything about his answer."
+  ],
+  [
+   1808.7,
+   1812.38,
+   "He says, go, return on your way to the wilderness of Damascus."
+  ],
+  [
+   1813.53,
+   1815.91,
+   "So in my mind, I read that with emphasis."
+  ],
+  [
+   1816.19,
+   1824.02,
+   "Go, return, enough. It's interesting in verse 4, Elijah says, it's enough now, O Lord."
+  ],
+  [
+   1824.58,
+   1827.32,
+   "Now it's almost like the Lord is saying, okay, I've had enough of that."
+  ],
+  [
+   1827.48,
+   1832.31,
+   "I've had enough of your pity party. I need you to get back to where I need you to be."
+  ],
+  [
+   1832.47,
+   1834.33,
+   "I need you back in a place of faithfulness."
+  ],
+  [
+   1835.1,
+   1837.26,
+   "And the place I need you now is Damascus."
+  ],
+  [
+   1840.05,
+   1852.64,
+   "So he sends him there to anoint Hazael king over Syria, which tells us God is sovereign over all nations because he's choosing the king for a pagan nation."
+  ],
+  [
+   1853.7,
+   1859.68,
+   "Verse 16, he's sent to anoint Jehu king over Israel and to anoint Elijah to be the prophet."
+  ],
+  [
+   1860.0,
+   1864.04,
+   "To be prophet in this place, to succeed him in that office."
+  ],
+  [
+   1866.0,
+   1869.1,
+   "And the testimony of Scripture tells us he only really did the last one."
+  ],
+  [
+   1869.18,
+   1874.62,
+   "He only really called Elijah. And so he indirectly did these two other things through Elijah."
+  ],
+  [
+   1877.3,
+   1885.07,
+   "So in verse 17, God speaks of new political and religious leaders."
+  ],
+  [
+   1886.58,
+   1893.46,
+   "And he says, those bell worshipers, they're not going to escape Hazael."
+  ],
+  [
+   1894.76,
+   1897.46,
+   "But if they do, Jehu's waiting for them."
+  ],
+  [
+   1898.35,
+   1903.23,
+   "But if he doesn't get them, those who escape from Jehu, Elisha is going to put to death."
+  ],
+  [
+   1906.28,
+   1914.2,
+   "So Elijah's role now seems to be to prepare others who ultimately God is going to use to destroy Baal worship once and for all."
+  ],
+  [
+   1916.29,
+   1925.09,
+   "And then in verse 18, it says, I will leave 7,000 in Israel, all the knees that have not bowed to Baal, and every mouth that has not kissed him."
+  ],
+  [
+   1925.85,
+   1930.33,
+   "Elijah, it's just me. I'm alone. Okay, Obadiah's got a hundred."
+  ],
+  [
+   1930.73,
+   1934.28,
+   "The Lord says there's 7,000. God always has His remnant."
+  ],
+  [
+   1939.89,
+   1950.06,
+   "So as we think about this passage, we think about these events in the life of Elijah, I think in many ways Elijah's experience mirrors our own, doesn't it?"
+  ],
+  [
+   1950.9,
+   1968.87,
+   "We can go seemingly from that mountaintop where we seem to be faithful to the Lord, where we seem to be in alignment with His will, and we go from that place seemingly quickly to another place where we're focused on circumstances."
+  ],
+  [
+   1969.73,
+   1974.67,
+   "Things that happen to us, things going on in the world, things going on in our nation, we have no control over."
+  ],
+  [
+   1974.95,
+   1977.53,
+   "Those things can breed fear in us seemingly overnight."
+  ],
+  [
+   1980.43,
+   1984.27,
+   "In the face of a threat from Jezebel, Elijah's fate seems to quickly wane."
+  ],
+  [
+   1985.14,
+   1993.42,
+   "It seemed to quickly be gone. And he went from trusting in what he knew to be true to trusting in what his eyes and emotions told him was true."
+  ],
+  [
+   1995.18,
+   2001.57,
+   "So instead of responding to Jezebel, responding is different than reacting."
+  ],
+  [
+   2001.87,
+   2006.36,
+   "He reacted. Reaction is, this happens, then this happens."
+  ],
+  [
+   2007.58,
+   2017.04,
+   "Responding is being thoughtful. It's looking at the situation, trying to understand it better, trying to get the Lord's perspective on it."
+  ],
+  [
+   2019.42,
+   2025.02,
+   "And when we don't take the time to respond, we can be like Elijah and let our emotions and our fear dictate our response."
+  ],
+  [
+   2029.06,
+   2043.52,
+   "Even as believers today who have the gift of the Holy Spirit indwelling us, teaching us, sanctifying us, guiding us in our daily life, We're not immune to the temptation to take our eyes off our Lord and put them on our circumstances."
+  ],
+  [
+   2045.09,
+   2048.35,
+   "That's what got Elijah into trouble. That's what gets us into trouble."
+  ],
+  [
+   2048.73,
+   2050.53,
+   "Our eyes are not where they need to be."
+  ],
+  [
+   2050.55,
+   2052.95,
+   "We're not walking in faith. We're walking by sight."
+  ],
+  [
+   2054.88,
+   2062.11,
+   "So when we're afraid, when we allow circumstances to breed fear in us, what should we do?"
+  ],
+  [
+   2068.56,
+   2082.5,
+   "Psalm 56 verses 3 and 4. In God I trust, I shall not be afraid."
+  ],
+  [
+   2082.96,
+   2088.79,
+   "What can flesh do to me? The psalmist tells us when I'm afraid, what do I do?"
+  ],
+  [
+   2088.91,
+   2096.58,
+   "I trust. I trust in you. I'll not be afraid because I'm trusting in you."
+  ],
+  [
+   2096.82,
+   2099.32,
+   "Why should I fear flesh if I'm trusting in you?"
+  ],
+  [
+   2099.64,
+   2101.54,
+   "Why should I fear what flesh can do to me?"
+  ],
+  [
+   2102.61,
+   2112.25,
+   "And if we think about that verse in light of Proverbs 3, 5, and 6, which is well known, trust in the Lord with all your heart and do not lean on your own understanding."
+  ],
+  [
+   2115.74,
+   2120.85,
+   "So when I think about those two verses together, when I'm afraid, I put my trust in you."
+  ],
+  [
+   2120.97,
+   2124.43,
+   "I trust in you with my whole heart. I'm not leaning on my own understanding."
+  ],
+  [
+   2125.46,
+   2127.76,
+   "I'll not be afraid. I'll acknowledge you."
+  ],
+  [
+   2128.38,
+   2134.62,
+   "You will make my path straight. And if I'm doing that, why should I fear what man can do to me?"
+  ],
+  [
+   2137.87,
+   2143.59,
+   "Elijah seems to have forgotten that. Trust is acting on your faith in a way that is pleasing to God."
+  ],
+  [
+   2144.54,
+   2153.32,
+   "If we're walking in faith, it will exhibit itself as trust, and trust will dictate, it will reveal who or what we're trusting in."
+  ],
+  [
+   2154.81,
+   2158.35,
+   "Our actions will dictate, do we really trust what the Bible says?"
+  ],
+  [
+   2158.45,
+   2161.69,
+   "Do we really trust what the Lord says? Are we going to trust what someone on TV says?"
+  ],
+  [
+   2161.79,
+   2165.49,
+   "Are we going to trust what this person says or what this person believes?"
+  ],
+  [
+   2167.45,
+   2169.91,
+   "So how do we build more faith and trust in our lives?"
+  ],
+  [
+   2171.76,
+   2175.4,
+   "It's the work of the Spirit, right? It's the work of the Holy Spirit in us."
+  ],
+  [
+   2176.36,
+   2184.35,
+   "Because we're prone, we're still drug down by the flesh, and we're still prone to walk and live by the flesh sometimes."
+  ],
+  [
+   2184.89,
+   2189.23,
+   "And it's the Spirit who's sanctifying us, who's working in us."
+  ],
+  [
+   2189.55,
+   2197.13,
+   "He's teaching us to take our focus off ourself and put it on our Lord, where it should always be, so that we can walk in a way that's pleasing to Him."
+  ],
+  [
+   2197.92,
+   2200.24,
+   "And what does the Spirit use to build our faith?"
+  ],
+  [
+   2201.73,
+   2205.06,
+   "It's meaningful. Meaningful time in the Word."
+  ],
+  [
+   2205.38,
+   2208.4,
+   "Meaningful time in prayer. Meaningful time in community."
+  ],
+  [
+   2210.68,
+   2212.66,
+   "Yes, we read scripture quickly sometimes."
+  ],
+  [
+   2212.7,
+   2216.06,
+   "We read a verse. We start our day. Sometimes we pray quickly."
+  ],
+  [
+   2216.72,
+   2221.18,
+   "You know, sometimes we're here in community with each other and we don't really, you know, engage."
+  ],
+  [
+   2222.62,
+   2233.31,
+   "And that's true for all of us. But we should not neglect meaningful time in the Word, in prayer, and in community."
+  ],
+  [
+   2235.45,
+   2240.63,
+   "Because if we do that, we'll be able to respond instead of react."
+  ],
+  [
+   2241.11,
+   2247.89,
+   "We can walk in faith and be able to handle our fear correctly when we're tempted to succumb to it."
+  ],
+  [
+   2249.51,
+   2254.14,
+   "So that's what we should do. What about when we don't?"
+  ],
+  [
+   2258.12,
+   2263.52,
+   "What about when we give in and we don't handle our circumstances in life in a fateful way?"
+  ],
+  [
+   2264.18,
+   2267.62,
+   "We find ourselves in a wilderness situation, so to speak."
+  ],
+  [
+   2267.78,
+   2283.55,
+   "We find ourselves in a strange place. We can be there by... Things that we've caused ourselves, we can be there because of situations in our family or situations in our nation or situations in our world."
+  ],
+  [
+   2285.5,
+   2288.76,
+   "Those things can put us in a strange place, spiritually speaking."
+  ],
+  [
+   2291.12,
+   2296.62,
+   "And then sometimes we have to listen for that still small voice of God that asks, what are you doing here?"
+  ],
+  [
+   2298.38,
+   2302.72,
+   "What are you doing here? You ever since the Lord saying that to you?"
+  ],
+  [
+   2303.9,
+   2306.66,
+   "I think we all have if you've walked with the Lord for any amount of time."
+  ],
+  [
+   2307.14,
+   2309.2,
+   "We find ourselves in strange places sometimes."
+  ],
+  [
+   2315.41,
+   2325.71,
+   "So we need to remember that God sustains His children, as we saw with Elijah, even when they're in strange places, even when they're in places of unfaithfulness."
+  ],
+  [
+   2326.03,
+   2328.99,
+   "God is not aware of our situation. He's not unconcerned."
+  ],
+  [
+   2332.16,
+   2340.6,
+   "Psalm 34, verse 15. The eyes of the Lord are toward the righteous and His ears toward their cry."
+  ],
+  [
+   2341.87,
+   2347.84,
+   "Who are the righteous? It's us. If we're in Christ, we are the righteous."
+  ],
+  [
+   2348.62,
+   2357.26,
+   "Because we stand before our Heavenly Father, not in our own righteousness, which is filthy rags, but we stand before our Father in the righteousness of Christ, which is perfect."
+  ],
+  [
+   2358.79,
+   2365.61,
+   "And this verse reminds us the eyes of the Lord are toward the righteous, even when we're unfaithful, when we're not in those places of faithfulness."
+  ],
+  [
+   2367.43,
+   2372.33,
+   "And it says, his eyes are toward us, and his ears are as well."
+  ],
+  [
+   2372.53,
+   2376.19,
+   "What about Baal? Eyes that couldn't see, ears that couldn't hear."
+  ],
+  [
+   2376.33,
+   2392.52,
+   "That's not our God. He's listening. Yeah, he's listening for us to respond to his still small voice that is calling us to repentance, that is calling us to turn back to him, to get back to that place of faithfulness, to leave that strange place that we find ourselves in."
+  ],
+  [
+   2393.18,
+   2396.62,
+   "And the verse assures us that our Lord, our Father, is listening for that."
+  ],
+  [
+   2400.2,
+   2408.1,
+   "Psalm 73, verse 26. My flesh and my heart may fail, but God is the strength of my heart and my portion forever."
+  ],
+  [
+   2409.25,
+   2417.02,
+   "So when we find ourselves at the end of ourselves, when our strength fails, Our flesh and our heart fail."
+  ],
+  [
+   2417.62,
+   2420.14,
+   "It's God who is our strength and our portion."
+  ],
+  [
+   2420.88,
+   2425.73,
+   "He is enough. He is what we need. He is who we need."
+  ],
+  [
+   2427.52,
+   2436.26,
+   "So to return to the place of faithfulness means that we cry out to the Lord and look to His all-sufficient strength to restore us."
+  ],
+  [
+   2437.72,
+   2442.87,
+   "And secondly, I want us to notice here, when Elijah was in the place of despair, he was alone."
+  ],
+  [
+   2444.35,
+   2449.24,
+   "He leaves his servant in Beersheba. He goes by himself into the wilderness."
+  ],
+  [
+   2453.19,
+   2457.01,
+   "He was alone on that journey, and that's not wise for us as believers, is it?"
+  ],
+  [
+   2460.58,
+   2462.84,
+   "It's in the midst of our struggles that we forget Scripture."
+  ],
+  [
+   2464.15,
+   2469.63,
+   "Circumstances dominates our mind and our heart, and it makes us focus inwardly on ourselves and our problems."
+  ],
+  [
+   2470.88,
+   2477.66,
+   "And when we're in that state of mind, we often neglect the very spiritual disciplines that would get us out of that, would get us out of that state of mind."
+  ],
+  [
+   2477.84,
+   2479.72,
+   "We don't spend meaningful time in the Word."
+  ],
+  [
+   2479.92,
+   2481.66,
+   "We don't spend meaningful time in prayer."
+  ],
+  [
+   2481.88,
+   2483.76,
+   "We don't spend meaningful time with each other."
+  ],
+  [
+   2485.02,
+   2497.6,
+   "We can want to isolate. So friends, I hope that you have someone in your life that you allow to speak into it when you're afraid, when you're discouraged, when you're even despairing."
+  ],
+  [
+   2497.94,
+   2504.28,
+   "Your spouse, a parent, a close friend, a fellow church member, the elders."
+  ],
+  [
+   2504.8,
+   2511.33,
+   "Don't walk through those alone. The Christian life was not meant to live as lone rangers."
+  ],
+  [
+   2513.34,
+   2520.18,
+   "Our wise father placed us in community because we need each other in this life, and we need each other to lean on when we're struggling."
+  ],
+  [
+   2522.68,
+   2528.74,
+   "So reach out when you're struggling. Don't wallow in that yourself."
+  ],
+  [
+   2529.02,
+   2537.94,
+   "Seek wise counsel. Have those people in your life that can ask the hard questions and give you the sometimes tough biblical answers."
+  ],
+  [
+   2538.6,
+   2540.54,
+   "We need those kinds of people in our life."
+  ],
+  [
+   2542.24,
+   2545.04,
+   "If you don't have someone like that, I'd encourage you to pray."
+  ],
+  [
+   2545.24,
+   2554.74,
+   "We all need someone like that. Pray and the Lord will send someone that can have that kind of relationship with you, that can help you when you're struggling in those wilderness places, in those strange places."
+  ],
+  [
+   2557.45,
+   2571.58,
+   "So in closing, just to summarize maybe what we've talked about here, we've seen in our passage what can happen when we take our eyes off the Lord and place them on ourself, our circumstances, our predicaments."
+  ],
+  [
+   2572.26,
+   2581.71,
+   "And the encouragement from Scripture is to avoid that pitfall, to avoid the misery that it will bring into your life, and to keep our eyes firmly fixed on God."
+  ],
+  [
+   2583.22,
+   2588.05,
+   "To do that is to walk by faith and not to walk by sight."
+  ],
+  [
+   2589.77,
+   2593.25,
+   "So friends, I encourage each of you to do that."
+  ],
+  [
+   2593.51,
+   2597.71,
+   "Let's encourage each other with that, to walk by faith."
+  ],
+  [
+   2598.68,
+   2619.7,
+   "Let's pray. Heavenly Father, we thank You for Your Word, Your Word that speaks into every situation we face in life."
+  ],
+  [
+   2620.36,
+   2626.16,
+   "When we're on the mountaintops, when we're in the valleys, Your Word speaks to those situations, Lord."
+  ],
+  [
+   2626.58,
+   2631.94,
+   "And I just pray that we would be a people that would hear, Lord, that would not want to wallow in that."
+  ],
+  [
+   2634.06,
+   2639.9,
+   "We would look to you and to your word and time in prayer and time in community with each other."
+  ],
+  [
+   2642.18,
+   2644.08,
+   "Lord, we're prone to fear in this life."
+  ],
+  [
+   2645.5,
+   2649.16,
+   "Your Spirit's teaching us not to do that, to walk by faith."
+  ],
+  [
+   2650.02,
+   2657.62,
+   "But Lord, we often get that wrong. Lord, just thankful that you're faithful to us when we're not faithful to you."
+  ],
+  [
+   2658.06,
+   2664.64,
+   "That you come and you find us and you lovingly draw us back with your still small voice into that place that we need to be."
+  ],
+  [
+   2667.21,
+   2675.27,
+   "So Lord, I pray that your Spirit would work in each of us so that we would walk in faith more and more and more in our lives."
+  ],
+  [
+   2675.92,
+   2677.58,
+   "I pray those things in Jesus' name."
+  ]
+ ]
+}
