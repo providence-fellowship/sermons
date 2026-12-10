@@ -1,0 +1,58 @@
+{% extends "base.html" %}
+{% block title %}{{ book }} · {{ site_title }}{% endblock %}
+{% block main %}
+<p class="crumbs"><a href="{{ base }}scripture/">Scripture index</a> ›</p>
+<h1>{{ book }}</h1>
+{% if not chapters and not whole %}
+<p class="lede">No sermons reference {{ book }} yet.</p>
+{% endif %}
+{% if chapters %}
+<p class="chapter-nav">{% for c in chapters %}<a href="#c{{ c.n }}" class="{{ 'preached' if c.primary }}">{{ c.n }}</a> {% endfor %}</p>
+{% endif %}
+
+{% if whole %}
+<section class="chapter">
+  <h2>Whole book</h2>
+  <ul class="sermon-list">
+    {% for e in whole %}
+    <li class="sermon-row"><a class="title" href="{{ base }}sermon/{{ e.sermon.id }}/">{{ e.sermon.title }}</a>
+      <span class="meta">{{ e.sermon.date_long }}{% if e.sermon.speaker %} · {{ e.sermon.speaker }}{% endif %}</span></li>
+    {% endfor %}
+  </ul>
+</section>
+{% endif %}
+
+{% for c in chapters %}
+<section class="chapter" id="c{{ c.n }}">
+  <h2>{{ chapter_word }} {{ c.n }}</h2>
+  {% if c.primary %}
+  <h3>Preached from this chapter</h3>
+  <ul class="sermon-list">
+    {% for e in c.primary %}
+    <li class="sermon-row">
+      <span class="verses">{{ e.ref.label }}</span>
+      <a class="title" href="{{ base }}sermon/{{ e.sermon.id }}/">{{ e.sermon.title }}</a>
+      <span class="meta">{{ e.sermon.date_long }}{% if e.sermon.speaker %} · {{ e.sermon.speaker }}{% endif %}</span>
+    </li>
+    {% endfor %}
+  </ul>
+  {% endif %}
+  {% if c.mentions %}
+  <details {% if not c.primary and c.mentions|length <= 8 %}open{% endif %}>
+    <summary>Mentioned in {{ c.mentions|length }} other sermon{{ 's' if c.mentions|length != 1 }}</summary>
+    <ul class="sermon-list compact">
+      {% for e in c.mentions %}
+      <li class="sermon-row">
+        <a class="title" href="{{ base }}sermon/{{ e.sermon.id }}/?t={{ e.t }}">{{ e.sermon.title }}</a>
+        <span class="meta">{{ e.sermon.date_long }}{% if e.sermon.speaker %} · {{ e.sermon.speaker }}{% endif %}</span>
+        <span class="chips">
+          {% for m in e['items'] %}<a class="chip" href="{{ base }}sermon/{{ e.sermon.id }}/?t={{ m.t }}">{{ m.ref.label }} <small>{{ m.t|clock }}</small></a>{% endfor %}
+        </span>
+      </li>
+      {% endfor %}
+    </ul>
+  </details>
+  {% endif %}
+</section>
+{% endfor %}
+{% endblock %}

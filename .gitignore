@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+dist/
+.cache/
+*.mp3
+*.log
+*.tmp

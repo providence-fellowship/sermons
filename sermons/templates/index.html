@@ -1,0 +1,42 @@
+{% extends "base.html" %}
+{% from "_macros.html" import sermon_row %}
+{% block main %}
+<section class="hero">
+  <h1>Search the sermons</h1>
+  <p class="lede">{{ total }} sermons since {{ first_year }}. Search every word that was preached, or
+    <a href="{{ base }}scripture/">browse by book of the Bible</a>.</p>
+  <form id="search-form" role="search" onsubmit="return false">
+    <input id="q" type="search" autocomplete="off" autofocus
+           placeholder="Try: justification, &quot;living hope&quot;, Romans 8" aria-label="Search sermons">
+    <div class="filters">
+      <select id="f-speaker" aria-label="Speaker"><option value="">Any speaker</option></select>
+      <select id="f-book" aria-label="Sermon text"><option value="">Any sermon text</option></select>
+      <select id="f-year" aria-label="Year"><option value="">Any year</option></select>
+      <select id="f-sort" aria-label="Sort">
+        <option value="">Best match</option>
+        <option value="desc">Newest first</option>
+        <option value="asc">Oldest first</option>
+      </select>
+    </div>
+  </form>
+  <p class="hint">Put a phrase in "quotes" to match it exactly.</p>
+  {% if transcribed < total %}
+  <p class="notice">Transcription in progress: {{ transcribed }} of {{ total }} sermons are searchable so far.</p>
+  {% endif %}
+</section>
+
+<section id="results" hidden>
+  <p id="result-count" class="meta" aria-live="polite"></p>
+  <ol id="result-list" class="results"></ol>
+  <button id="more" class="button" hidden>Show more</button>
+</section>
+
+<section id="recent">
+  <h2>Recent sermons</h2>
+  <ul class="sermon-list">
+    {% for s in recent %}{{ sermon_row(s) }}{% endfor %}
+  </ul>
+  <p><a href="{{ base }}all/">All {{ total }} sermons →</a></p>
+</section>
+{% endblock %}
+{% block scripts %}<script type="module" src="{{ base }}assets/search.js"></script>{% endblock %}

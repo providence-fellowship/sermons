@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}{{ site_title }}{% endblock %}</title>
+  <meta name="description" content="{% block description %}Searchable archive of sermons from {{ church_name }} in Harvest, Alabama.{% endblock %}">
+  <link rel="stylesheet" href="{{ base }}assets/style.css">
+  <script>window.SITE_BASE = "{{ base }}";</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="{{ base }}"><strong>{{ church_name }}</strong> <span>Sermon Archive</span></a>
+      <nav>
+        <a href="{{ base }}">Search</a>
+        <a href="{{ base }}scripture/">Scripture</a>
+        <a href="{{ base }}all/">All sermons</a>
+        <a href="{{ base }}speakers/">Speakers</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    {% block main %}{% endblock %}
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <a href="{{ church_url }}">{{ church_name }}</a> · Harvest, Alabama ·
+      <a href="{{ spotify_url }}">Listen on Spotify</a>
+      <p class="fine">Transcripts are machine-generated and may contain errors. Listen to the audio to confirm a quote.</p>
+    </div>
+  </footer>
+  {% block scripts %}{% endblock %}
+</body>
+</html>

@@ -1,0 +1,64 @@
+{% extends "base.html" %}
+{% block title %}{{ s.title }} · {{ site_title }}{% endblock %}
+{% block description %}{{ s.title }}{% if s.speaker %} — {{ s.speaker }}{% endif %}{% if s.passage %}, {{ s.passage }}{% endif %}. {{ s.date_long }}.{% endblock %}
+{% block main %}
+<article {% if s.has_transcript %}data-pagefind-body{% endif %}>
+  <header class="sermon-head">
+    <h1>{{ s.title }}</h1>
+    <p class="meta">
+      <span data-pagefind-meta="date:{{ s.date_long }}" data-pagefind-sort="date:{{ s.date }}"
+            data-pagefind-filter="year:{{ s.year }}">{{ s.date_long }}</span>
+      {% if s.speaker %} · <span data-pagefind-meta="speaker" data-pagefind-filter="speaker">{{ s.speaker }}</span>{% endif %}
+      {% if s.duration_text %} · <span data-pagefind-ignore>{{ s.duration_text }}</span>{% endif %}
+    </p>
+    {% if s.passage_refs %}
+    <p class="passages" data-pagefind-meta="passage:{{ s.passage }}">
+      {% for r in s.passage_refs %}
+      <a class="passage-link" data-pagefind-filter="book:{{ r.book }}"
+         href="{{ base }}scripture/{{ r.book|bookslug }}/{% if r.chapter %}#c{{ r.chapter }}{% endif %}">{{ r.label }}</a>
+      {% endfor %}
+    </p>
+    {% endif %}
+    {% if s.summary %}<p class="summary">{{ s.summary }}</p>{% endif %}
+  </header>
+
+  <div class="player" data-pagefind-ignore>
+    <audio id="audio" controls preload="none" src="{{ s.audio_url }}"></audio>
+    <div class="player-links">
+      {% if s.link %}<a href="{{ s.link }}">Open on Spotify</a>{% endif %}
+      <a href="{{ s.audio_url }}" download>Download MP3</a>
+    </div>
+  </div>
+
+  {% if s.mentions %}
+  <details class="mentions" data-pagefind-ignore>
+    <summary>Scripture referenced in this sermon <span class="count">{{ s.mentions|length }}</span></summary>
+    <p class="chips">
+      {% for m in s.mentions %}<button class="chip" data-t="{{ m.t }}" title="Jump to {{ m.t|clock }}">{{ m.ref.label }}{% if m.count > 1 %} <small>×{{ m.count }}</small>{% endif %}</button>{% endfor %}
+    </p>
+  </details>
+  {% endif %}
+
+  {% if s.has_transcript %}
+  <section class="transcript" id="transcript">
+    <h2 data-pagefind-ignore>Transcript</h2>
+    {% for p in s.paragraphs %}
+    <p id="t{{ p.t }}" data-t="{{ p.t }}"><button class="ts" data-t="{{ p.t }}" data-pagefind-ignore aria-label="Play from {{ p.t|clock }}">{{ p.t|clock }}</button>{{ p.html }}</p>
+    {% endfor %}
+  </section>
+  {% else %}
+  <p class="notice">This sermon hasn't been transcribed yet. The audio is available above.</p>
+  {% endif %}
+</article>
+
+<nav class="pager">
+  {% if older %}<a href="{{ base }}sermon/{{ older.id }}/">← {{ older.title }}</a>{% else %}<span></span>{% endif %}
+  {% if newer %}<a href="{{ base }}sermon/{{ newer.id }}/">{{ newer.title }} →</a>{% endif %}
+</nav>
+<div id="match-nav" class="match-nav" hidden>
+  <span id="match-count"></span>
+  <button id="match-prev" aria-label="Previous match">↑</button>
+  <button id="match-next" aria-label="Next match">↓</button>
+</div>
+{% endblock %}
+{% block scripts %}<script type="module" src="{{ base }}assets/sermon.js"></script>{% endblock %}

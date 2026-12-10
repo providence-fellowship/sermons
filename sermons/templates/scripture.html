@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block title %}Scripture index · {{ site_title }}{% endblock %}
+{% block main %}
+<h1>Scripture index</h1>
+<p class="lede">Pick a book to see every sermon preached from it, and every sermon that mentions it.
+  The first number is sermons preached on the book; “+” is other sermons that reference it.</p>
+{% for code, label in [("OT", "Old Testament"), ("NT", "New Testament")] %}
+<h2>{{ label }}</h2>
+<ul class="book-grid">
+  {% for b in books if b.testament == code %}
+  <li class="{{ 'empty' if not (b.preached or b.mentioned) }}">
+    <a href="{{ base }}scripture/{{ b.name|bookslug }}/">
+      <span class="name">{{ b.name }}</span>
+      <span class="nums">{% if b.preached %}<strong>{{ b.preached }}</strong>{% endif %}{% if b.mentioned %} <span>+{{ b.mentioned }}</span>{% endif %}</span>
+    </a>
+  </li>
+  {% endfor %}
+</ul>
+{% endfor %}
+{% endblock %}

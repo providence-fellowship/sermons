@@ -1,0 +1,8 @@
+{% macro sermon_row(s) %}
+<li class="sermon-row">
+  <a class="title" href="{{ base }}sermon/{{ s.id }}/">{{ s.title }}</a>
+  <span class="meta">
+    {{ s.date_long }}{% if s.speaker %} · {{ s.speaker }}{% endif %}{% if s.passage %} · <span class="passage">{{ s.passage }}</span>{% endif %}
+  </span>
+</li>
+{% endmacro %}
