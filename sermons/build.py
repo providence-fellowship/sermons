@@ -17,6 +17,7 @@ from markupsafe import Markup, escape
 
 from . import CHURCH_NAME, CHURCH_URL, ROOT, SITE_TITLE, SPOTIFY_SHOW_URL, TRANSCRIPT_DIR
 from .bible import BOOK_NAMES, CHAPTERS, TESTAMENT, Ref, find_refs, slug
+from .readings import bible, find_readings
 from .sync import load_sermons
 
 HERE = Path(__file__).parent
@@ -35,18 +36,22 @@ def long_date(iso: str) -> str:
 
 
 def paragraphs(segments: list[list]) -> list[dict]:
-    """Group sentence segments into readable paragraphs with a start time."""
+    """Group sentence segments into readable paragraphs: start time + segment indexes."""
     out: list[dict] = []
-    current: list[list] = []
+    current: list[int] = []
+
+    def flush() -> None:
+        out.append({"t": int(segments[current[0]][0]), "segs": list(current)})
+        current.clear()
+
     for i, seg in enumerate(segments):
-        current.append(seg)
-        length = sum(len(s[2]) for s in current)
+        current.append(i)
+        length = sum(len(segments[j][2]) for j in current)
         gap = segments[i + 1][0] - seg[1] if i + 1 < len(segments) else 0
         if length >= 700 or (length >= 250 and gap >= 1.5) or gap >= 6:
-            out.append({"t": int(current[0][0]), "text": " ".join(s[2] for s in current)})
-            current = []
+            flush()
     if current:
-        out.append({"t": int(current[0][0]), "text": " ".join(s[2] for s in current)})
+        flush()
     return out
 
 
@@ -65,20 +70,86 @@ def transcript_refs(segments: list[list]) -> list[tuple[Ref, int]]:
     return found
 
 
-def linkify(text: str, refs: list[Ref]) -> Markup:
-    """Wrap each reference found in a paragraph in a link to its scripture page."""
+def ref_attrs(ref: Ref) -> Markup:
+    """Link + data attributes that let the page show the passage in a popover."""
+    anchor = f"#c{ref.chapter}" if ref.chapter else ""
+    packed = "|".join(
+        str(x or "") for x in (slug(ref.book), ref.chapter, ref.verse, ref.end_chapter, ref.end_verse)
+    )
+    return Markup('href="%BASE%scripture/{}/{}" data-r="{}" data-label="{}"').format(
+        slug(ref.book), anchor, packed, ref.label
+    )
+
+
+def linkify(text: str) -> Markup:
+    """Wrap each reference found in the text in a link that opens the passage."""
     out, pos = [], 0
-    for ref in refs:
-        anchor = f"#c{ref.chapter}" if ref.chapter else ""
+    for ref in find_refs(text):
         out.append(escape(text[pos : ref.start]))
         out.append(
-            Markup('<a class="ref" href="{}scripture/{}/{}">{}</a>').format(
-                Markup("%BASE%"), slug(ref.book), anchor, text[ref.start : ref.end]
-            )
+            Markup('<a class="ref" {}>{}</a>').format(ref_attrs(ref), text[ref.start : ref.end])
         )
         pos = ref.end
     out.append(escape(text[pos:]))
     return Markup("").join(out)
+
+
+def paragraph_html(indexes: list[int], segments: list[list], readings: dict[int, Ref]) -> Markup:
+    """Paragraph text with references linked and Scripture readings tinted."""
+    runs: list[list] = []  # [reading Ref or None, text]
+    for i in indexes:
+        ref, text = readings.get(i), segments[i][2]
+        last = runs[-1] if runs else None
+        if last and ref is None and last[0] is None:
+            last[1] += " " + text
+        elif last and ref and last[0] and (last[0].book, last[0].chapter) == (ref.book, ref.chapter):
+            first = min(last[0].verse, ref.verse)
+            end = max(last[0].end_verse or last[0].verse, ref.end_verse or ref.verse)
+            last[0] = Ref(ref.book, ref.chapter, first, None, end if end > first else None)
+            last[1] += " " + text
+        else:
+            runs.append([ref, text])
+    parts = []
+    for ref, text in runs:
+        if ref is None:
+            parts.append(linkify(text))
+        else:
+            parts.append(
+                Markup(
+                    '<span class="reading">{}</span>'
+                    '<a class="rtag" data-pagefind-ignore title="Scripture reading" {}>{}</a>'
+                ).format(linkify(text), ref_attrs(ref), ref.label)
+            )
+    return Markup(" ").join(parts)
+
+
+def passage_text(refs: list[Ref], limit: int = 60) -> list[dict]:
+    """BSB text for a sermon's passage, as blocks of numbered verses."""
+    text = bible("bsb")
+    blocks = []
+    for ref in refs:
+        verses = []
+        for ch in ref.chapters:
+            chapter = text.get(ref.book, [])[ch - 1 : ch]
+            for n, verse in enumerate(chapter[0] if chapter else [], 1):
+                if ref.verse is not None:
+                    last_chapter = ref.end_chapter or ref.chapter
+                    if ch == ref.chapter and n < ref.verse:
+                        continue
+                    end = ref.end_verse or (ref.verse if not ref.end_chapter else None)
+                    if ch == last_chapter and end and n > end:
+                        continue
+                if verse:
+                    verses.append({"n": n if len(ref.chapters) == 1 else f"{ch}:{n}", "text": verse})
+        if verses:
+            blocks.append(
+                {"ref": ref, "verses": verses[:limit], "truncated": len(verses) > limit, "esv": esv_url(ref)}
+            )
+    return blocks
+
+
+def esv_url(ref: Ref) -> str:
+    return "https://www.esv.org/" + ref.label.replace(" ", "+") + "/"
 
 
 def load() -> list[dict]:
@@ -92,15 +163,20 @@ def load() -> list[dict]:
         s["passage_refs"] = find_refs(s["passage"], strict=True)
         s["books"] = list(dict.fromkeys(r.book for r in s["passage_refs"]))
         path = TRANSCRIPT_DIR / f"{s['id']}.json"
-        s["paragraphs"], s["mentions"] = [], []
+        s["paragraphs"], s["mentions"], s["reading_count"] = [], [], 0
+        s["passage_text"] = passage_text(s["passage_refs"])
+        s["passage_verses"] = sum(len(b["verses"]) for b in s["passage_text"])
         if path.exists():
             segments = json.loads(path.read_text(encoding="utf-8"))["segments"]
+            spoken = transcript_refs(segments)
+            readings = find_readings(segments, s["passage_refs"] + [r for r, _ in spoken])
+            s["reading_count"] = len(readings)
             s["paragraphs"] = paragraphs(segments)
             for p in s["paragraphs"]:
-                p["html"] = linkify(p["text"], find_refs(p["text"]))
+                p["html"] = paragraph_html(p["segs"], segments, readings)
             # Collapse repeats: one entry per distinct reference, first time it's heard.
             seen: dict[str, dict] = {}
-            for ref, t in transcript_refs(segments):
+            for ref, t in spoken:
                 entry = seen.setdefault(ref.label, {"ref": ref, "t": t, "count": 0})
                 entry["count"] += 1
             s["mentions"] = sorted(seen.values(), key=lambda m: m["ref"].sort_key)
@@ -229,6 +305,14 @@ def build(base: str, run_pagefind: bool = True) -> None:
             chapters=chapters,
             chapter_word="Psalm" if name == "Psalms" else "Chapter",
         )
+    # One small file per chapter, fetched when a reader opens a passage.
+    for name, chapters in bible("bsb").items():
+        folder = DIST / "bible" / slug(name)
+        folder.mkdir(parents=True, exist_ok=True)
+        for n, verses in enumerate(chapters, 1):
+            (folder / f"{n}.json").write_text(
+                json.dumps(verses, ensure_ascii=False, separators=(",", ":")), encoding="utf-8"
+            )
     (DIST / ".nojekyll").write_text("", encoding="utf-8")
     print(f"built {len(sermons)} sermon pages ({transcribed} with transcripts) -> {DIST}")
 

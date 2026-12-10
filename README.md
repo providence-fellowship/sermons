@@ -22,6 +22,17 @@ Scripture references are not stored. They are parsed at build time from the epis
 description (the sermon text) and from the transcript (every passage mentioned), by
 `sermons/bible.py`. Improving the parser improves every sermon on the next build.
 
+## Scripture text
+
+The site shows passages from the [Berean Standard Bible](https://berean.bible), which is in
+the public domain, and links to esv.org for the ESV. The ESV itself can't be stored or
+displayed here under Crossway's licence.
+
+`data/bible/` holds the BSB plus the KJV and ASV (`uv run python -m sermons.fetch_bible`
+re-downloads them). The KJV and ASV are never shown; `sermons/readings.py` uses all three to
+recognise when Scripture is being read aloud in a sermon, so those sentences can be tinted in
+the transcript. That detection is a heuristic and only looks at passages the sermon refers to.
+
 ## Running locally
 
 Install [uv](https://docs.astral.sh/uv/), then:

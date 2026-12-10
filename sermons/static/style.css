@@ -7,6 +7,7 @@
   --accent: #1a7fc8;
   --accent-soft: #e4f1fb;
   --mark: #ffe58a;
+  --reading: #e9f0f7;
   --band: #0a0a0b;
   --band-text: #ffffff;
   --band-muted: #a3a8b0;
@@ -25,6 +26,7 @@
     --accent: #56b4f2;
     --accent-soft: #152c3d;
     --mark: #6b5600;
+    --reading: #1d2a36;
     --band: #000000;
     --shadow: none;
   }
@@ -173,6 +175,26 @@ mark.current { outline: 2px solid var(--accent); }
 .transcript p.flash { background: var(--accent-soft); }
 .transcript a.ref { color: inherit; border-bottom: 1px dotted var(--accent); }
 .transcript a.ref:hover { color: var(--accent); text-decoration: none; }
+/* Scripture text, readings, popover */
+.scripture { margin-top: 1rem; }
+.scripture-body { padding: 0.25rem 1.25rem 0.5rem; }
+.scripture-body h3 { font: 600 0.85rem var(--display); text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin: 1rem 0 0; }
+.verses { font-size: 1.1rem; line-height: 1.7; margin: 0.5rem 0; }
+.verses sup { font-size: 0.65em; font-weight: 600; color: var(--accent); margin-right: 0.2em; }
+.reading { background: var(--reading); padding: 0.31em 0.15em; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.rtag { font-size: 0.72rem; font-weight: 600; letter-spacing: 0.02em; margin-left: 0.35em; padding: 0.1em 0.5em; border-radius: 999px; border: 1px solid var(--line); color: var(--muted); white-space: nowrap; vertical-align: 0.15em; }
+.rtag:hover { color: var(--accent); border-color: var(--accent); text-decoration: none; }
+.verse-pop { position: absolute; z-index: 20; width: min(30rem, calc(100vw - 24px)); background: var(--surface); border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 12px 40px rgb(0 0 0 / 0.3); }
+.verse-pop[hidden] { display: none; }
+.verse-pop header { display: flex; align-items: center; gap: 0.6rem; padding: 0.8rem 1rem 0; font-family: var(--display); }
+.verse-pop header span { font: 600 0.7rem var(--sans); color: var(--muted); border: 1px solid var(--line); border-radius: 4px; padding: 0 0.35rem; }
+.verse-pop header button { margin-left: auto; font: inherit; font-size: 1.3rem; line-height: 1; background: none; border: 0; color: var(--muted); cursor: pointer; }
+.verse-pop .verses { padding: 0 1rem; max-height: 38vh; overflow-y: auto; font-size: 1.05rem; }
+.verse-pop footer { display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; padding: 0.7rem 1rem 0.8rem; border-top: 1px solid var(--line); font-size: 0.9rem; }
+.verse-pop footer p { flex-basis: 100%; margin: 0; font-size: 0.8rem; }
+@media (max-width: 40rem) {
+  .verse-pop { position: fixed; left: 0; right: 0; bottom: 0; width: 100%; border-radius: 14px 14px 0 0; }
+}
 .pager { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; margin-top: 3rem; }
 .pager a { padding: 0.9rem 1.1rem; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); color: var(--text); font-weight: 600; }
 .pager a:hover { border-color: var(--accent); text-decoration: none; }

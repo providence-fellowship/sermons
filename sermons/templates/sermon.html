@@ -31,6 +31,20 @@
   </div>
 </div>
 
+{% if s.passage_text %}
+<details class="fold scripture" {% if s.passage_verses <= 12 %}open{% endif %}>
+  <summary>Sermon text <span class="count">{{ s.passage }} · BSB</span></summary>
+  <div class="scripture-body">
+    {% for block in s.passage_text %}
+    {% if s.passage_text|length > 1 %}<h3>{{ block.ref.label }}</h3>{% endif %}
+    <p class="verses">{% for v in block.verses %}<sup>{{ v.n }}</sup>{{ v.text }} {% endfor %}{% if block.truncated %}…{% endif %}</p>
+    {% endfor %}
+    <p class="fine">Shown in the Berean Standard Bible. Due to licensing from Crossway, the ESV can't be shown here.
+      {% for block in s.passage_text %}<a href="{{ block.esv }}" rel="noopener">Read {{ block.ref.label }} in the ESV →</a> {% endfor %}</p>
+  </div>
+</details>
+{% endif %}
+
 <article {% if s.has_transcript %}data-pagefind-body{% endif %}>
   {% if s.summary %}<p class="summary">{{ s.summary }}</p>{% endif %}
 
@@ -45,7 +59,7 @@
 
   {% if s.has_transcript %}
   <section class="transcript" id="transcript">
-    <div class="section-head" data-pagefind-ignore><h2>Transcript</h2><span class="count">Click a time to listen from there</span></div>
+    <div class="section-head" data-pagefind-ignore><h2>Transcript</h2><span class="count">Click a time to listen from there{% if s.reading_count %} · <span class="reading">tinted text</span> is Scripture being read{% endif %}</span></div>
     {% for p in s.paragraphs %}
     <p id="t{{ p.t }}" data-t="{{ p.t }}"><button class="ts" data-t="{{ p.t }}" data-pagefind-ignore aria-label="Play from {{ p.t|clock }}">{{ p.t|clock }}</button>{{ p.html }}</p>
     {% endfor %}
@@ -59,6 +73,15 @@
   {% if older %}<a href="{{ base }}sermon/{{ older.id }}/"><small>← Previous</small>{{ older.title }}</a>{% else %}<span></span>{% endif %}
   {% if newer %}<a class="next" href="{{ base }}sermon/{{ newer.id }}/"><small>Next →</small>{{ newer.title }}</a>{% endif %}
 </nav>
+<aside id="verse-pop" class="verse-pop" hidden>
+  <header><b id="verse-pop-title"></b><span>BSB</span><button id="verse-pop-close" aria-label="Close">×</button></header>
+  <div id="verse-pop-body" class="verses"></div>
+  <footer>
+    <a id="verse-pop-sermons">Sermons on this chapter</a>
+    <a id="verse-pop-esv" rel="noopener">Read in the ESV →</a>
+    <p class="fine">Due to licensing from Crossway, the ESV can't be shown here.</p>
+  </footer>
+</aside>
 <div id="match-nav" class="match-nav" hidden>
   <span id="match-count"></span>
   <button id="match-prev" aria-label="Previous match">↑</button>
