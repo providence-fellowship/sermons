@@ -60,6 +60,9 @@ edit the description there. To override something locally instead, add an entry 
 { "2021-02-14-church-membership": { "passage": "Hebrews 10:24-25" } }
 ```
 
+A `transcript_note` entry adds a bracketed note at the end of that sermon's transcript,
+for example when a recording was cut short.
+
 ## Tests
 
 ```sh

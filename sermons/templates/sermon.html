@@ -63,6 +63,7 @@
     {% for p in s.paragraphs %}
     <p id="t{{ p.t }}" data-t="{{ p.t }}"><button class="ts" data-t="{{ p.t }}" data-pagefind-ignore aria-label="Play from {{ p.t|clock }}">{{ p.t|clock }}</button>{{ p.html }}</p>
     {% endfor %}
+    {% if s.transcript_note %}<p class="transcript-note" data-pagefind-ignore>[{{ s.transcript_note }}]</p>{% endif %}
   </section>
   {% else %}
   <p class="notice">This sermon hasn't been transcribed yet. The audio is available above.</p>

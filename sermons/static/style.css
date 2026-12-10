@@ -170,6 +170,7 @@ mark.current { outline: 2px solid var(--accent); }
 .transcript p { position: relative; margin: 0; padding: 0.6rem 0.75rem 0.6rem 4.25rem; font-size: 1.15rem; line-height: 1.7; border-radius: 8px; transition: background-color 0.5s; }
 .transcript .ts { position: absolute; left: 0.5rem; top: 0.95rem; font: 600 0.8rem var(--sans); font-variant-numeric: tabular-nums; color: var(--muted); background: none; border: 0; padding: 0; cursor: pointer; }
 .transcript .ts:hover { color: var(--accent); }
+.transcript p.transcript-note { color: var(--muted); font-style: italic; }
 .transcript p.playing { background: var(--surface); box-shadow: inset 3px 0 0 var(--accent); }
 .transcript p.playing .ts { color: var(--accent); }
 .transcript p.flash { background: var(--accent-soft); }
