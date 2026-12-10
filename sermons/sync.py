@@ -98,8 +98,10 @@ def parse_feed(xml: bytes) -> list[dict]:
     return episodes
 
 
-def load_sermons() -> list[dict]:
-    return [json.loads(p.read_text(encoding="utf-8")) for p in sorted(SERMON_DIR.glob("*.json"))]
+def load_sermons(include_hidden: bool = False) -> list[dict]:
+    """Every sermon record. Ones marked "hidden" in overrides.json are left out of the site."""
+    sermons = [json.loads(p.read_text(encoding="utf-8")) for p in sorted(SERMON_DIR.glob("*.json"))]
+    return [s for s in sermons if include_hidden or not s.get("hidden")]
 
 
 def write_json(path: Path, obj) -> None:
@@ -110,7 +112,7 @@ def write_json(path: Path, obj) -> None:
 
 
 def sync(xml: bytes) -> tuple[int, int]:
-    existing = {s["guid"]: s for s in load_sermons()}
+    existing = {s["guid"]: s for s in load_sermons(include_hidden=True)}
     used_ids = {s["id"] for s in existing.values()}
     overrides = json.loads(OVERRIDES.read_text(encoding="utf-8")) if OVERRIDES.exists() else {}
     added = updated = 0
