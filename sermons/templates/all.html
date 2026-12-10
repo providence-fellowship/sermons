@@ -1,12 +1,20 @@
 {% extends "base.html" %}
 {% from "_macros.html" import sermon_row %}
 {% block title %}All sermons · {{ site_title }}{% endblock %}
+{% block hero %}
+<div class="wrap hero slim">
+  <h1>All sermons</h1>
+  <p class="lede">{{ total }} sermons, newest first.</p>
+</div>
+{% endblock %}
 {% block main %}
-<h1>All sermons</h1>
-<p class="year-nav">{% for year, _ in years %}<a href="#y{{ year }}">{{ year }}</a> {% endfor %}</p>
+<p class="jump">{% for year, _ in years %}<a href="#y{{ year }}">{{ year }}</a>{% endfor %}</p>
 {% for year, items in years %}
-<h2 id="y{{ year }}">{{ year }} <span class="count">{{ items|length }}</span></h2>
-<ul class="sermon-list">
+<div class="section-head" id="y{{ year }}">
+  <h2>{{ year }}</h2>
+  <span class="count">{{ items|length }} sermons</span>
+</div>
+<ul class="rows">
   {% for s in items %}{{ sermon_row(s) }}{% endfor %}
 </ul>
 {% endfor %}

@@ -70,7 +70,8 @@ async function renderMore() {
     const li = el("li", "result");
     const link = el("a", "title", data.meta.title);
     link.href = data.url;
-    const meta = el("span", "meta", [data.meta.date, data.meta.speaker, data.meta.passage].filter(Boolean).join(" · "));
+    const meta = el("span", "meta", [data.meta.date, data.meta.speaker].filter(Boolean).join(" · "));
+    if (data.meta.passage) meta.append(" ", el("span", "pill", data.meta.passage));
     const excerpt = el("p", "excerpt");
     excerpt.innerHTML = data.excerpt; // Pagefind escapes content and only adds <mark>
     li.append(link, meta, excerpt);

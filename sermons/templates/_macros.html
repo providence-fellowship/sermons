@@ -1,8 +1,12 @@
-{% macro sermon_row(s) %}
-<li class="sermon-row">
-  <a class="title" href="{{ base }}sermon/{{ s.id }}/">{{ s.title }}</a>
-  <span class="meta">
-    {{ s.date_long }}{% if s.speaker %} · {{ s.speaker }}{% endif %}{% if s.passage %} · <span class="passage">{{ s.passage }}</span>{% endif %}
-  </span>
+{# One sermon in a list. `label` replaces the passage pill; `query` is appended to the link. #}
+{% macro sermon_row(s, label=None, query="") %}
+<li class="row">
+  <time class="row-date" datetime="{{ s.date }}"><b>{{ s.date_short }}</b> {{ s.year }}</time>
+  <div class="row-main">
+    <a class="row-title" href="{{ base }}sermon/{{ s.id }}/{{ query }}">{{ s.title }}</a>
+    {% if s.speaker %}<span class="row-speaker">{{ s.speaker }}</span>{% endif %}
+    {{ caller() if caller }}
+  </div>
+  {% if label or s.passage %}<span class="pill">{{ label or s.passage }}</span>{% endif %}
 </li>
 {% endmacro %}

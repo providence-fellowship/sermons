@@ -1,12 +1,17 @@
 {% extends "base.html" %}
 {% from "_macros.html" import sermon_row %}
 {% block title %}Speakers · {{ site_title }}{% endblock %}
+{% block hero %}
+<div class="wrap hero slim">
+  <h1>Speakers</h1>
+  <p class="lede">{{ speakers|length }} people have preached in this archive.</p>
+</div>
+{% endblock %}
 {% block main %}
-<h1>Speakers</h1>
 {% for name, items in speakers %}
-<details class="group" {% if loop.length == 1 %}open{% endif %}>
-  <summary><strong>{{ name }}</strong> <span class="count">{{ items|length }}</span></summary>
-  <ul class="sermon-list">
+<details class="fold">
+  <summary><b>{{ name }}</b> <span class="count">{{ items|length }} sermon{{ 's' if items|length != 1 }}</span></summary>
+  <ul class="rows">
     {% for s in items %}{{ sermon_row(s) }}{% endfor %}
   </ul>
 </details>

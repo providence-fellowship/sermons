@@ -1,17 +1,21 @@
 {% extends "base.html" %}
 {% block title %}Scripture index · {{ site_title }}{% endblock %}
+{% block hero %}
+<div class="wrap hero slim">
+  <h1>Scripture index</h1>
+  <p class="lede">Every sermon preached from a book, and every sermon that mentions it.</p>
+</div>
+{% endblock %}
 {% block main %}
-<h1>Scripture index</h1>
-<p class="lede">Pick a book to see every sermon preached from it, and every sermon that mentions it.
-  The first number is sermons preached on the book; “+” is other sermons that reference it.</p>
+<p class="legend"><span class="num">12</span> sermons preached from the book <span class="num alt">+30</span> other sermons that mention it</p>
 {% for code, label in [("OT", "Old Testament"), ("NT", "New Testament")] %}
-<h2>{{ label }}</h2>
-<ul class="book-grid">
+<div class="section-head"><h2>{{ label }}</h2></div>
+<ul class="books">
   {% for b in books if b.testament == code %}
-  <li class="{{ 'empty' if not (b.preached or b.mentioned) }}">
-    <a href="{{ base }}scripture/{{ b.name|bookslug }}/">
-      <span class="name">{{ b.name }}</span>
-      <span class="nums">{% if b.preached %}<strong>{{ b.preached }}</strong>{% endif %}{% if b.mentioned %} <span>+{{ b.mentioned }}</span>{% endif %}</span>
+  <li>
+    <a href="{{ base }}scripture/{{ b.name|bookslug }}/" class="{{ 'empty' if not (b.preached or b.mentioned) }}">
+      <span>{{ b.name }}</span>
+      <span class="nums">{% if b.preached %}<span class="num">{{ b.preached }}</span>{% endif %}{% if b.mentioned %}<span class="num alt">+{{ b.mentioned }}</span>{% endif %}</span>
     </a>
   </li>
   {% endfor %}

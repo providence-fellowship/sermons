@@ -86,6 +86,8 @@ def load() -> list[dict]:
     for s in sermons:
         s["year"] = s["date"][:4]
         s["date_long"] = long_date(s["date"])
+        d = date.fromisoformat(s["date"])
+        s["date_short"] = f"{d:%b} {d.day}"
         s["duration_text"] = clock(s["duration"]) if s["duration"] else ""
         s["passage_refs"] = find_refs(s["passage"], strict=True)
         s["books"] = list(dict.fromkeys(r.book for r in s["passage_refs"]))
@@ -154,8 +156,10 @@ def build(base: str, run_pagefind: bool = True) -> None:
         spotify_url=SPOTIFY_SHOW_URL,
     )
 
-    if DIST.exists():
-        shutil.rmtree(DIST)
+    # Empty dist/ rather than deleting it, so a preview server running in it keeps working.
+    DIST.mkdir(exist_ok=True)
+    for child in DIST.iterdir():
+        shutil.rmtree(child) if child.is_dir() else child.unlink()
     shutil.copytree(HERE / "static", DIST / "assets")
 
     def render(template: str, out: str, **ctx) -> None:

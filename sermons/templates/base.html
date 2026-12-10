@@ -3,30 +3,40 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
   <title>{% block title %}{{ site_title }}{% endblock %}</title>
   <meta name="description" content="{% block description %}Searchable archive of sermons from {{ church_name }} in Harvest, Alabama.{% endblock %}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;600;700&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="{{ base }}assets/style.css">
   <script>window.SITE_BASE = "{{ base }}";</script>
 </head>
 <body>
-  <header class="site-header">
-    <div class="wrap">
-      <a class="brand" href="{{ base }}"><strong>{{ church_name }}</strong> <span>Sermon Archive</span></a>
+  <header class="band">
+    <div class="wrap bar">
+      <a class="brand" href="{{ base }}" aria-label="{{ church_name }} sermon archive">
+        <svg class="mark" viewBox="0 0 100 100" aria-hidden="true">
+          <path d="M43 95.5A46 46 0 1 1 57 95.5"/>
+          <path d="M44 18V44H24M56 26V44H82M16 56H44V78M84 56H56V97"/>
+        </svg>
+        <span class="wordmark"><b>Providence</b> Fellowship</span>
+      </a>
       <nav>
         <a href="{{ base }}">Search</a>
         <a href="{{ base }}scripture/">Scripture</a>
-        <a href="{{ base }}all/">All sermons</a>
+        <a href="{{ base }}all/">Sermons</a>
         <a href="{{ base }}speakers/">Speakers</a>
       </nav>
     </div>
+    {% block hero %}{% endblock %}
   </header>
   <main class="wrap">
     {% block main %}{% endblock %}
   </main>
   <footer class="site-footer">
     <div class="wrap">
-      <a href="{{ church_url }}">{{ church_name }}</a> · Harvest, Alabama ·
-      <a href="{{ spotify_url }}">Listen on Spotify</a>
+      <p><a href="{{ church_url }}">{{ church_name }}</a> · Harvest, Alabama · <a href="{{ spotify_url }}">Listen on Spotify</a></p>
       <p class="fine">Transcripts are machine-generated and may contain errors. Listen to the audio to confirm a quote.</p>
     </div>
   </footer>
