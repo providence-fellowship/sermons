@@ -421,6 +421,21 @@ def build(base: str, run_pagefind: bool = True) -> None:
             (folder / f"{n}.json").write_text(
                 json.dumps(verses, ensure_ascii=False, separators=(",", ":")), encoding="utf-8"
             )
+    # The newest sermon, for the church website's "Latest sermon" card.
+    newest = sermons[0]
+    latest = {
+        "id": newest["id"],
+        "title": newest["title"],
+        "date": newest["date_long"],
+        "speaker": newest["speaker"],
+        "passage": newest["passage"],
+        "minutes": round(newest["duration"] / 60) if newest["duration"] else None,
+        "summary": newest.get("summary", ""),
+        "topics": newest["topics"],
+        "url": f"{SITE_URL}/sermon/{newest['id']}/",
+        "count": len(sermons),
+    }
+    (DIST / "latest.json").write_text(json.dumps(latest, ensure_ascii=False), encoding="utf-8")
     (DIST / ".nojekyll").write_text("", encoding="utf-8")
     print(f"built {len(sermons)} sermon pages ({transcribed} with transcripts) -> {DIST}")
 
