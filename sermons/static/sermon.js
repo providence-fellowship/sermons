@@ -159,3 +159,20 @@ if (pop) {
     if (event.key === "Escape") pop.hidden = true;
   });
 }
+
+// Save as PDF: the browser's print window does the work, and the print styles in
+// style.css lay the page out as a plain document. The summary sits in a closed fold,
+// which would print closed, so open it for the printout and put it back afterwards.
+const about = document.querySelector("details.about");
+let aboutWasOpen = null;
+window.addEventListener("beforeprint", () => {
+  if (about && aboutWasOpen === null) {
+    aboutWasOpen = about.open;
+    about.open = true;
+  }
+});
+window.addEventListener("afterprint", () => {
+  if (about && aboutWasOpen !== null) about.open = aboutWasOpen;
+  aboutWasOpen = null;
+});
+document.getElementById("save-pdf")?.addEventListener("click", () => window.print());

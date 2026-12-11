@@ -266,3 +266,40 @@ mark.current { outline: 2px solid var(--accent); }
 #ref-hits .section-label { margin: 1rem 0 0.4rem; }
 #ref-hits .row { grid-template-columns: 0 1fr auto; }
 #ref-hits .row-speaker { display: block; }
+
+/* Save as PDF / print: a sermon page prints as a plain document */
+.linkish { font: inherit; color: var(--accent); background: none; border: 0; padding: 0; cursor: pointer; }
+.linkish:hover { text-decoration: underline; }
+.player-links { flex-wrap: wrap; row-gap: 0.2rem; }
+.print-only { display: none; }
+@media print {
+  :root {
+    --bg: #fff; --surface: #fff; --text: #000; --muted: #444; --line: #bbb;
+    --accent: #000; --accent-soft: #fff; --reading: #fff; --mark: #fff;
+    --band: #fff; --band-text: #000; --band-muted: #444; --band-line: #bbb; --shadow: none;
+  }
+  @page { margin: 0.75in; }
+  html { color-scheme: light; }
+  body { font-size: 11.5pt; background: #fff; }
+  .wrap { max-width: none; padding: 0; }
+  a { color: inherit; text-decoration: none; }
+  .band nav, .player, .pager, .verse-pop, .match-nav, .fold.scripture, .rtag, .notice,
+  .transcript .ts, .section-head .count, .fold.about > summary, .fold.about .section-label,
+  .fold.about .chips, .fold.about .parts { display: none !important; }
+  .print-only { display: block; }
+  .band { border-bottom: 1px solid #000; }
+  .bar { padding: 0 0 0.5rem; }
+  .hero.slim { padding: 1.2rem 0 1rem; }
+  h1 { font-size: 22pt; }
+  .band .pill { background: none; color: #000; padding: 0; font-size: inherit; font-weight: 400; }
+  .fold.about { border: 0; border-radius: 0; margin: 1rem 0 0; overflow: visible; }
+  .fold.about > .scripture-body { padding: 0; }
+  .fold.about .summary { margin: 0; font-size: inherit; font-style: italic; color: #000; }
+  .section-head { margin: 1.5rem 0 0.5rem; }
+  .transcript p { padding: 0; margin: 0 0 0.7em; font-size: inherit; line-height: 1.5; background: none !important; box-shadow: none !important; orphans: 3; widows: 3; }
+  .transcript a.ref { border: 0; }
+  .transcript .section-mark { margin: 1.4em 0 0.5em; padding: 0.3em 0 0; border-top: 1px solid #000; break-after: avoid; }
+  .reading { background: none; padding: 0; font-style: italic; }
+  .print-source { color: #444; font-size: 9pt; margin-top: 1.5em; }
+  .site-footer { margin-top: 1.5rem; padding: 0.8rem 0 0; font-size: 9pt; }
+}

@@ -30,6 +30,7 @@
   <div class="player-links">
     {% if s.link %}<a href="{{ s.link }}">Open on Spotify</a>{% endif %}
     <a href="{{ s.audio_url }}" download>Download MP3</a>
+    {% if s.has_transcript %}<button type="button" class="linkish" id="save-pdf" title="Opens the print window. Choose Save as PDF there.">Save transcript as PDF</button>{% endif %}
   </div>
 </div>
 
@@ -99,6 +100,7 @@
     {% endfor %}
     {% if s.transcript_note %}<p class="transcript-note" data-pagefind-ignore>[{{ s.transcript_note }}]</p>{% endif %}
   </section>
+  <p class="print-only print-source">Transcript from {{ page_url }}</p>
   {% else %}
   <p class="notice">This sermon hasn't been transcribed yet. The audio is available above.</p>
   {% endif %}
