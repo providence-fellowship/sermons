@@ -285,6 +285,7 @@ def build(base: str, run_pagefind: bool = True) -> None:
     for child in DIST.iterdir():
         shutil.rmtree(child) if child.is_dir() else child.unlink()
     shutil.copytree(HERE / "static", DIST / "assets")
+    shutil.copy(HERE / "static" / "favicon.ico", DIST / "favicon.ico")  # browsers ask for /favicon.ico
 
     def render(template: str, out: str, **ctx) -> None:
         path = DIST / out
