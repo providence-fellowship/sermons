@@ -1,4 +1,22 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on Matthew 23:13-33, Chase explains Jesus' eight woes against the hypocritical scribes and Pharisees, who shut people out of the kingdom they did not know themselves. Chase warns against both self-righteousness and cheap grace, and urges listeners to focus on justice, mercy and faithfulness rather than outward show. The only escape from ungodliness is to come empty-handed to Christ alone, who saves us by grace and remakes the heart."
+ "summary": "In this sermon on Matthew 23:13-33, Chase explains Jesus' eight woes against the hypocritical scribes and Pharisees, who shut people out of the kingdom they did not know themselves. Chase warns against both self-righteousness and cheap grace, and urges listeners to focus on justice, mercy and faithfulness rather than outward show. The only escape from ungodliness is to come empty-handed to Christ alone, who saves us by grace and remakes the heart.",
+ "topics": [
+  "The Gospel",
+  "Grace"
+ ],
+ "sections": [
+  {
+   "topic": "False Teaching",
+   "start": 860,
+   "end": 998,
+   "note": "Works-righteousness and cheap grace both distort the gospel"
+  },
+  {
+   "topic": "Love for Others",
+   "start": 1401,
+   "end": 1678,
+   "note": "Justice, mercy, serving and not gossiping over outward religion"
+  }
+ ]
 }

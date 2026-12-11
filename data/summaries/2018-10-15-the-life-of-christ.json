@@ -1,4 +1,22 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on Matthew 1:1, Chad shows why Jesus' genealogy matters by tracing the promise from the garden through Abraham and David. Jesus is the promised son of Abraham who blesses all nations and the son of David who is the righteous King that sinful people need. Chad calls listeners to let Jesus' life shape how they live, with the joy and rest of those who follow their King and share Him with the world."
+ "summary": "In this sermon on Matthew 1:1, Chad shows why Jesus' genealogy matters by tracing the promise from the garden through Abraham and David. Jesus is the promised son of Abraham who blesses all nations and the son of David who is the righteous King that sinful people need. Chad calls listeners to let Jesus' life shape how they live, with the joy and rest of those who follow their King and share Him with the world.",
+ "topics": [
+  "Who Jesus Is",
+  "God's Promises"
+ ],
+ "sections": [
+  {
+   "topic": "Sin and Temptation",
+   "start": 301,
+   "end": 433,
+   "note": "The fall of Adam and Eve and its ruin"
+  },
+  {
+   "topic": "Thankfulness and Joy",
+   "start": 796,
+   "end": 921,
+   "note": "Christians should carry the aroma of joy and peace"
+  }
+ ]
 }

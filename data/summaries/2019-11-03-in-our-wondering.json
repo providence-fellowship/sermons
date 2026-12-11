@@ -1,4 +1,28 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on Luke 15:11-32, Chad uses the parable of the prodigal son to show what Jesus does for ragamuffin wanderers. The world is never enough and only takes from us, while the Father's love and compassion, seen in the cross, is more than enough. That love reaches anyone who repents, including the unlovable. Chad calls listeners to live in repentance, resist worldliness, and rejoice over returning sinners rather than act like the older brother."
+ "summary": "In this sermon on Luke 15:11-32, Chad uses the parable of the prodigal son to show what Jesus does for ragamuffin wanderers. The world is never enough and only takes from us, while the Father's love and compassion, seen in the cross, is more than enough. That love reaches anyone who repents, including the unlovable. Chad calls listeners to live in repentance, resist worldliness, and rejoice over returning sinners rather than act like the older brother.",
+ "topics": [
+  "God's Love and Mercy",
+  "Grace"
+ ],
+ "sections": [
+  {
+   "topic": "Sin and Temptation",
+   "start": 644,
+   "end": 1343,
+   "note": "Worldliness promises everything, delivers nothing; guard your heart"
+  },
+  {
+   "topic": "Repentance",
+   "start": 1343,
+   "end": 1470,
+   "note": "The prodigal comes to his senses and repents"
+  },
+  {
+   "topic": "Humility",
+   "start": 2004,
+   "end": 2425,
+   "note": "The older brother's self-righteousness; rejoice when sinners return"
+  }
+ ]
 }

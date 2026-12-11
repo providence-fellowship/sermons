@@ -1,4 +1,34 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on Matthew 28:16-20, Chad teaches that we follow Jesus because the cross and resurrection give every reason to believe him, and because he holds all authority and gives the Spirit's power to obey the Great Commission. He calls the church to make disciples by being a Christ-centered community that is word-saturated, prayer-dependent, and gospel-proclaiming, trusting Christ's promise to be with us always."
+ "summary": "In this sermon on Matthew 28:16-20, Chad teaches that we follow Jesus because the cross and resurrection give every reason to believe him, and because he holds all authority and gives the Spirit's power to obey the Great Commission. He calls the church to make disciples by being a Christ-centered community that is word-saturated, prayer-dependent, and gospel-proclaiming, trusting Christ's promise to be with us always.",
+ "topics": [
+  "Following Jesus",
+  "The Local Church"
+ ],
+ "sections": [
+  {
+   "topic": "The Cross",
+   "start": 329,
+   "end": 863,
+   "note": "The cross proves Christ's control through darkness and suffering"
+  },
+  {
+   "topic": "The Holy Spirit",
+   "start": 1189,
+   "end": 1330,
+   "note": "Disciples cannot be made without the Spirit's power"
+  },
+  {
+   "topic": "The Bible",
+   "start": 1576,
+   "end": 1718,
+   "note": "Word-saturated community gathers around Scripture"
+  },
+  {
+   "topic": "Prayer",
+   "start": 1718,
+   "end": 1867,
+   "note": "Prayer as breathing; a prayer-dependent church"
+  }
+ ]
 }

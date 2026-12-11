@@ -219,3 +219,50 @@ mark.current { outline: 2px solid var(--accent); }
   .pager { grid-template-columns: 1fr; }
   .pager .next { text-align: left; }
 }
+.group-head { margin: 2rem 0 0.5rem; font-size: 1rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+.topics { margin: 0 0 1.25rem; }
+.part-label { margin: 1rem 0 0.4rem; }
+.row-note { display: block; color: var(--muted); font-size: 0.9rem; }
+.parts { margin: 0 0 1.5rem; }
+.parts ul { list-style: none; margin: 0.4rem 0 0; padding: 0; display: grid; gap: 0.4rem; }
+.parts li { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.3rem 0.75rem; }
+.parts li span { color: var(--muted); font-size: 0.92rem; }
+.chip.part b { font-weight: 600; }
+.transcript .section-mark { margin: 1.6rem 0 0.2rem; padding: 0.35rem 0 0 3.6rem; border-top: 2px solid var(--accent); font: 600 0.85rem var(--sans); }
+.transcript .section-mark span { color: var(--muted); font-weight: 400; margin-left: 0.4rem; }
+.scripture-body .section-label { margin: 1rem 0 0.4rem; }
+.scripture-body .section-label:first-child { margin-top: 0.5rem; }
+.scripture-body .summary { margin: 0.5rem 0 0; }
+.scripture-body .topics, .scripture-body .parts { margin-bottom: 0.5rem; }
+/* A collapsible section is one card: the heading and its contents share the same box. */
+.fold:not(.sub) { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; box-shadow: var(--shadow); overflow: hidden; }
+.fold:not(.sub) > summary { background: none; border: 0; border-radius: 0; box-shadow: none; }
+.fold:not(.sub)[open] > summary { margin-bottom: 0; border-bottom: 1px solid var(--line); }
+.fold:not(.sub) > .rows { background: none; border: 0; border-radius: 0; box-shadow: none; }
+.fold:not(.sub) > .part-label { margin: 0; padding: 0.9rem 1.25rem 0.4rem; border-top: 1px solid var(--line); }
+.fold:not(.sub) > .scripture-body { padding: 0.9rem 1.25rem 1rem; }
+.topic-table { width: 100%; border-collapse: separate; border-spacing: 0; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; box-shadow: var(--shadow); overflow: hidden; }
+.topic-table th, .topic-table td { padding: 0.6rem 1.25rem; text-align: left; border-top: 1px solid var(--line); }
+.topic-table thead th { border-top: 0; font: 600 0.8rem var(--sans); text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+.topic-table th:nth-child(n+2), .topic-table td:nth-child(n+2) { width: 6.5rem; text-align: right; font-variant-numeric: tabular-nums; color: var(--muted); }
+.topic-table td a { font-weight: 600; font-size: 1.05rem; display: block; }
+.topic-key { margin-top: 1.25rem; }
+.section-head + .rows { margin-bottom: 2rem; }
+.search-only { display: none; }
+.topic-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.75rem; }
+.topic-card { display: flex; flex-direction: column; gap: 0.35rem; height: 100%; padding: 1rem 1.15rem 0.9rem; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; box-shadow: var(--shadow); color: var(--text); transition: border-color 0.15s, transform 0.15s; }
+.topic-card:hover { border-color: var(--accent); text-decoration: none; transform: translateY(-1px); }
+.topic-card b { font: 700 1.02rem var(--display); letter-spacing: 0.01em; }
+.topic-card:hover b { color: var(--accent); }
+.topic-card .about { color: var(--muted); font-size: 0.93rem; line-height: 1.4; flex: 1; }
+.topic-card .tally { margin-top: 0.35rem; padding-top: 0.5rem; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.06em; font-variant-numeric: tabular-nums; }
+.topic-jump { margin-bottom: 0; }
+.tally-line { margin: 0.6rem 0 0; }
+#topic-hits { margin-bottom: 1.75rem; }
+.result-topics { display: block; color: var(--accent); font-size: 0.85rem; font-weight: 600; margin-top: 0.15rem; }
+@media (max-width: 900px) { .topic-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 560px) { .topic-grid { grid-template-columns: 1fr; } }
+#ref-hits { margin-bottom: 2rem; }
+#ref-hits .section-label { margin: 1rem 0 0.4rem; }
+#ref-hits .row { grid-template-columns: 0 1fr auto; }
+#ref-hits .row-speaker { display: block; }

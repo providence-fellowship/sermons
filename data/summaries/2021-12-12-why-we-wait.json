@@ -1,4 +1,29 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on Titus 2:11-14, Chad teaches that while we wait for Christ's return, we remember what he has done, what he is doing, and what he will do. The grace of God appeared in the person of Jesus for all kinds of people, he is now sanctifying believers by his Spirit, and he will return as our blessed hope. Chad calls listeners to surrender to Jesus rather than merely try harder, and to share this hope with others."
+ "summary": "In this sermon on Titus 2:11-14, Chad teaches that while we wait for Christ's return, we remember what he has done, what he is doing, and what he will do. The grace of God appeared in the person of Jesus for all kinds of people, he is now sanctifying believers by his Spirit, and he will return as our blessed hope. Chad calls listeners to surrender to Jesus rather than merely try harder, and to share this hope with others.",
+ "topics": [
+  "Hope",
+  "Christ's Return",
+  "Christmas"
+ ],
+ "sections": [
+  {
+   "topic": "Grace",
+   "start": 626,
+   "end": 886,
+   "note": "Grace embodied in the person of Jesus, for all people"
+  },
+  {
+   "topic": "The Holy Spirit",
+   "start": 1128,
+   "end": 1444,
+   "note": "Christ present now by the Spirit, applying his work"
+  },
+  {
+   "topic": "Holiness",
+   "start": 1444,
+   "end": 1687,
+   "note": "Surrendering to Jesus in sin struggles; sanctification"
+  }
+ ]
 }

@@ -1,4 +1,27 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on Acts 12:1-19, Chad shows the church praying earnestly while Peter sits in prison, and God answers by freeing him. He teaches that prayer expresses dependence on and delight in God, and that it is a ministry of love for one another. Chad calls listeners to fight mediocrity in prayer, to pray through difficulties rather than just for them, to set regular times to pray, and to ask others how they can pray for them."
+ "summary": "In this sermon on Acts 12:1-19, Chad shows the church praying earnestly while Peter sits in prison, and God answers by freeing him. He teaches that prayer expresses dependence on and delight in God, and that it is a ministry of love for one another. Chad calls listeners to fight mediocrity in prayer, to pray through difficulties rather than just for them, to set regular times to pray, and to ask others how they can pray for them.",
+ "topics": [
+  "Prayer"
+ ],
+ "sections": [
+  {
+   "topic": "The Holy Spirit",
+   "start": 700,
+   "end": 836,
+   "note": "Prayer is the Spirit moving and interceding for us"
+  },
+  {
+   "topic": "Seeking God",
+   "start": 836,
+   "end": 1083,
+   "note": "Be still; fight mediocrity in prayer and long for God"
+  },
+  {
+   "topic": "Love for Others",
+   "start": 1117,
+   "end": 1487,
+   "note": "Praying earnestly for one another is a ministry"
+  }
+ ]
 }

@@ -1,4 +1,27 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on 2 Peter 1:16-21, Chris asks how we can be sure the gospel and the Bible are true. Peter was an eyewitness of Christ's majesty at the Transfiguration, where the Father testified about the Son, and the prophetic word is confirmed because God moved men by the Holy Spirit to speak. Chris calls listeners to pay attention to Scripture as a lamp, interpret it as God intended, and not let experience override it."
+ "summary": "In this sermon on 2 Peter 1:16-21, Chris asks how we can be sure the gospel and the Bible are true. Peter was an eyewitness of Christ's majesty at the Transfiguration, where the Father testified about the Son, and the prophetic word is confirmed because God moved men by the Holy Spirit to speak. Chris calls listeners to pay attention to Scripture as a lamp, interpret it as God intended, and not let experience override it.",
+ "topics": [
+  "The Bible"
+ ],
+ "sections": [
+  {
+   "topic": "Who Jesus Is",
+   "start": 405,
+   "end": 895,
+   "note": "Peter as eyewitness of Christ's majesty at the Transfiguration"
+  },
+  {
+   "topic": "God's Promises",
+   "start": 921,
+   "end": 1103,
+   "note": "Fulfilled prophecy confirms the prophetic word is trustworthy"
+  },
+  {
+   "topic": "False Teaching",
+   "start": 1389,
+   "end": 1630,
+   "note": "Interpreting Scripture rightly; not reading in or trusting experience"
+  }
+ ]
 }

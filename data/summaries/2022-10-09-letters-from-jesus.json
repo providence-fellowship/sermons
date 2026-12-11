@@ -1,4 +1,22 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on Revelation 1:9-20, Chad shows John as a brother and partner in tribulation, the kingdom, and patient endurance, then turns to his vision of the risen Christ standing among the lampstands. Chad teaches that faithfulness will cost something, that the kingdom rules in us now, and that Jesus supplies the endurance He requires. He calls listeners to live as though Christ returns soon and to trust the Lord who holds His churches."
+ "summary": "In this sermon on Revelation 1:9-20, Chad shows John as a brother and partner in tribulation, the kingdom, and patient endurance, then turns to his vision of the risen Christ standing among the lampstands. Chad teaches that faithfulness will cost something, that the kingdom rules in us now, and that Jesus supplies the endurance He requires. He calls listeners to live as though Christ returns soon and to trust the Lord who holds His churches.",
+ "topics": [
+  "Who Jesus Is",
+  "Suffering and Trials"
+ ],
+ "sections": [
+  {
+   "topic": "Christ's Return",
+   "start": 1001,
+   "end": 1594,
+   "note": "The kingdom now and coming; live as if Jesus returns soon"
+  },
+  {
+   "topic": "Endurance",
+   "start": 1594,
+   "end": 2079,
+   "note": "Patient endurance is supplied by Jesus for the race"
+  }
+ ]
 }

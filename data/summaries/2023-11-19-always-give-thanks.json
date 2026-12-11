@@ -1,4 +1,22 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on Philippians 4:4-7, Chad shows that Paul commands believers to always rejoice in the Lord, because joy rests on who God is and what Christ has done rather than on circumstances. He calls listeners to be gentle with everyone, since Christ is their defender, and to bring anxieties to God with thanksgiving. The result is God's peace guarding their hearts and minds."
+ "summary": "In this sermon on Philippians 4:4-7, Chad shows that Paul commands believers to always rejoice in the Lord, because joy rests on who God is and what Christ has done rather than on circumstances. He calls listeners to be gentle with everyone, since Christ is their defender, and to bring anxieties to God with thanksgiving. The result is God's peace guarding their hearts and minds.",
+ "topics": [
+  "Thankfulness and Joy",
+  "Suffering and Trials"
+ ],
+ "sections": [
+  {
+   "topic": "Forgiveness and Conflict",
+   "start": 1170,
+   "end": 1565,
+   "note": "Gentleness in conflict, especially in the church"
+  },
+  {
+   "topic": "Anxiety and Peace",
+   "start": 1565,
+   "end": 1923,
+   "note": "Do not be anxious; sit at Jesus' feet like Mary"
+  }
+ ]
 }

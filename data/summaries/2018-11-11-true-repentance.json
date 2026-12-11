@@ -1,4 +1,21 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on Matthew 3:1-12, Chad looks at John the Baptist's call to repent because the kingdom of heaven is at hand. True repentance is earnest and complete, willing to let go of even good things for Christ, and it is obvious and ongoing, bearing fruit over a lifetime rather than resting on a single moment or religious heritage. Chad urges listeners to test themselves and to depend on the Spirit whom Jesus gives."
+ "summary": "In this sermon on Matthew 3:1-12, Chad looks at John the Baptist's call to repent because the kingdom of heaven is at hand. True repentance is earnest and complete, willing to let go of even good things for Christ, and it is obvious and ongoing, bearing fruit over a lifetime rather than resting on a single moment or religious heritage. Chad urges listeners to test themselves and to depend on the Spirit whom Jesus gives.",
+ "topics": [
+  "Repentance"
+ ],
+ "sections": [
+  {
+   "topic": "Assurance of Salvation",
+   "start": 1565,
+   "end": 1812,
+   "note": "True repentance is ongoing; test yourself, beware false conversions"
+  },
+  {
+   "topic": "The Holy Spirit",
+   "start": 1997,
+   "end": 2172,
+   "note": "Only Spirit baptism produces lasting repentance and growth"
+  }
+ ]
 }

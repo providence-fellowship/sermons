@@ -1,4 +1,22 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on Acts 10:17-36, Chad shows that the gospel is good news for all nations, as God brings Peter and the Gentile Cornelius together and opens God's house to both Jew and Gentile by faith. Those in Christ are secure and joined together as one family. Chad calls listeners to believe, to love and commit to the church in all its diversity, and to share the gospel boldly, trusting God to open ears."
+ "summary": "In this sermon on Acts 10:17-36, Chad shows that the gospel is good news for all nations, as God brings Peter and the Gentile Cornelius together and opens God's house to both Jew and Gentile by faith. Those in Christ are secure and joined together as one family. Chad calls listeners to believe, to love and commit to the church in all its diversity, and to share the gospel boldly, trusting God to open ears.",
+ "topics": [
+  "The Gospel",
+  "Sharing the Gospel"
+ ],
+ "sections": [
+  {
+   "topic": "Unity",
+   "start": 951,
+   "end": 1238,
+   "note": "Jew and Gentile one family in Christ, bound together"
+  },
+  {
+   "topic": "Assurance of Salvation",
+   "start": 1238,
+   "end": 1441,
+   "note": "Christ will never cast out those who come"
+  }
+ ]
 }

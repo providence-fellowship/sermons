@@ -1,4 +1,28 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on Revelation 14:14-20, Chad explains the vision of Jesus returning on a cloud with a sharp sickle to harvest the earth and of the winepress of God's wrath. It is a second divine warning, asking whether listeners are ready for that day. He calls them to test whether their faith bears the fruit of repentance and, since they are saved to be sent, to publish peace by sharing Christ with others."
+ "summary": "In this sermon on Revelation 14:14-20, Chad explains the vision of Jesus returning on a cloud with a sharp sickle to harvest the earth and of the winepress of God's wrath. It is a second divine warning, asking whether listeners are ready for that day. He calls them to test whether their faith bears the fruit of repentance and, since they are saved to be sent, to publish peace by sharing Christ with others.",
+ "topics": [
+  "Christ's Return",
+  "Judgment and Hell"
+ ],
+ "sections": [
+  {
+   "topic": "Who Jesus Is",
+   "start": 212,
+   "end": 365,
+   "note": "Son of Man on the cloud: king and judge"
+  },
+  {
+   "topic": "Assurance of Salvation",
+   "start": 1062,
+   "end": 1194,
+   "note": "Testing whether faith is real by its fruit"
+  },
+  {
+   "topic": "Sharing the Gospel",
+   "start": 1542,
+   "end": 2036,
+   "note": "Saved to be sent; publishing peace to the lost"
+  }
+ ]
 }

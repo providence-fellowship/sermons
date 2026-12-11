@@ -1,4 +1,22 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on 2 Corinthians 5:11-21, Richard shows Paul urging the Corinthians to stop valuing outward appearance and to see others as new creations in Christ. Because God has reconciled us to Himself, we are called to be reconciled to one another and to live sacrificially for each other in the church. Richard calls believers to act as faithful ambassadors of Christ, sharing the message of reconciliation with urgency and living out what they say they believe."
+ "summary": "In this sermon on 2 Corinthians 5:11-21, Richard shows Paul urging the Corinthians to stop valuing outward appearance and to see others as new creations in Christ. Because God has reconciled us to Himself, we are called to be reconciled to one another and to live sacrificially for each other in the church. Richard calls believers to act as faithful ambassadors of Christ, sharing the message of reconciliation with urgency and living out what they say they believe.",
+ "topics": [
+  "Sharing the Gospel",
+  "Unity"
+ ],
+ "sections": [
+  {
+   "topic": "The Gospel",
+   "start": 1015,
+   "end": 1207,
+   "note": "Sin blocked union with God; Christ reconciled us"
+  },
+  {
+   "topic": "Following Jesus",
+   "start": 1816,
+   "end": 2032,
+   "note": "Real faith shows in urgent, sacrificial living"
+  }
+ ]
 }

@@ -1,4 +1,39 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on 1 Peter 2:1-2, guest preacher Mike teaches the things a church needs in order to grow in Christlikeness. These are the gospel, trials used by God to refine faith, worship that tastes and treasures Christ, the preached Word, and community. Mike calls listeners to lay aside malice, guile and envy, to prepare their hearts to hear the Word, and to stay connected, forgiving and serving one another as living stones."
+ "summary": "In this sermon on 1 Peter 2:1-2, guest preacher Mike teaches the things a church needs in order to grow in Christlikeness. These are the gospel, trials used by God to refine faith, worship that tastes and treasures Christ, the preached Word, and community. Mike calls listeners to lay aside malice, guile and envy, to prepare their hearts to hear the Word, and to stay connected, forgiving and serving one another as living stones.",
+ "topics": [
+  "Spiritual Growth"
+ ],
+ "sections": [
+  {
+   "topic": "The Gospel",
+   "start": 151,
+   "end": 653,
+   "note": "Growth depends on the gospel, not just conversion"
+  },
+  {
+   "topic": "Suffering and Trials",
+   "start": 653,
+   "end": 1179,
+   "note": "God uses fiery trials to make us like Christ"
+  },
+  {
+   "topic": "Worship",
+   "start": 1179,
+   "end": 2023,
+   "note": "Desiring and treasuring Christ; laying aside what spoils appetite"
+  },
+  {
+   "topic": "The Bible",
+   "start": 2023,
+   "end": 2399,
+   "note": "Being fed by the preached Word"
+  },
+  {
+   "topic": "The Local Church",
+   "start": 2399,
+   "end": 2848,
+   "note": "Living stones need community, prayer, love, hospitality, gifts"
+  }
+ ]
 }

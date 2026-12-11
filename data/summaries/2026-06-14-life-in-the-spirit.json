@@ -1,4 +1,34 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on Acts 10:44-48, Chad explains that the Christian life is not mere reduction of sin but being filled with the Holy Spirit, who fell on the Gentiles just as on the Jews. He lays out eight evidences of the Spirit in a believer, such as believing the gospel, conviction of sin, hope of heaven, unity with the church, and prayer. He encourages listeners to steward this gift and to remember their baptism."
+ "summary": "In this sermon on Acts 10:44-48, Chad explains that the Christian life is not mere reduction of sin but being filled with the Holy Spirit, who fell on the Gentiles just as on the Jews. He lays out eight evidences of the Spirit in a believer, such as believing the gospel, conviction of sin, hope of heaven, unity with the church, and prayer. He encourages listeners to steward this gift and to remember their baptism.",
+ "topics": [
+  "The Holy Spirit",
+  "Assurance of Salvation"
+ ],
+ "sections": [
+  {
+   "topic": "Unity",
+   "start": 1329,
+   "end": 1500,
+   "note": "Spirit-filled believers fight for unity with the church"
+  },
+  {
+   "topic": "Prayer",
+   "start": 1519,
+   "end": 1694,
+   "note": "The Spirit stirs desire for prayer and communion"
+  },
+  {
+   "topic": "Suffering and Trials",
+   "start": 1694,
+   "end": 1817,
+   "note": "Suffering afflictions with joy by the Spirit"
+  },
+  {
+   "topic": "Baptism and the Lord's Supper",
+   "start": 2097,
+   "end": 2553,
+   "note": "Baptism pictures death to self and new life"
+  }
+ ]
 }

@@ -1,4 +1,22 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on Acts 13:40-52, Chase shows that a faithful sermon requires a genuine response, since Paul closes his message with a warning not to hear the Word without being moved. A good sermon calls us to examine our hearts, take seriously that Christ is speaking, glorify God for the good news, and stand steadfast against opposition. Chase urges listeners to come expecting to hear from Christ and to continue in the grace of God."
+ "summary": "In this sermon on Acts 13:40-52, Chase shows that a faithful sermon requires a genuine response, since Paul closes his message with a warning not to hear the Word without being moved. A good sermon calls us to examine our hearts, take seriously that Christ is speaking, glorify God for the good news, and stand steadfast against opposition. Chase urges listeners to come expecting to hear from Christ and to continue in the grace of God.",
+ "topics": [
+  "The Bible",
+  "Spiritual Growth"
+ ],
+ "sections": [
+  {
+   "topic": "Repentance",
+   "start": 488,
+   "end": 779,
+   "note": "Taking inventory of the heart and ignoring conviction"
+  },
+  {
+   "topic": "Spiritual Warfare",
+   "start": 1658,
+   "end": 1876,
+   "note": "Satan's tactics against the church; preaching equips us to stand"
+  }
+ ]
 }

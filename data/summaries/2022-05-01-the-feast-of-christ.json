@@ -1,4 +1,22 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on 1 Corinthians 11:17-34, Chad shows how the Corinthians abused the Lord's Supper through division, humiliating the poor, and self-indulgence. He teaches that communion must be taken in view of one another and in view of God, as Christ prescribed, with faith that feeds on Christ. Chad calls listeners to gather faithfully, love and forgive fellow believers, examine themselves, and come to the table in thankfulness."
+ "summary": "In this sermon on 1 Corinthians 11:17-34, Chad shows how the Corinthians abused the Lord's Supper through division, humiliating the poor, and self-indulgence. He teaches that communion must be taken in view of one another and in view of God, as Christ prescribed, with faith that feeds on Christ. Chad calls listeners to gather faithfully, love and forgive fellow believers, examine themselves, and come to the table in thankfulness.",
+ "topics": [
+  "Baptism and the Lord's Supper",
+  "The Local Church"
+ ],
+ "sections": [
+  {
+   "topic": "Unity",
+   "start": 716,
+   "end": 1233,
+   "note": "Factions and marginalizing the poor at the Lord's table"
+  },
+  {
+   "topic": "Worship",
+   "start": 1478,
+   "end": 1740,
+   "note": "Worship God only as he prescribes, not our own way"
+  }
+ ]
 }

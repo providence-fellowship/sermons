@@ -1,4 +1,21 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on Matthew 6:16-24, Chase teaches how to fast and how not to, warning against religious acts done for the praise of others. He urges listeners to examine their motives, to store up treasure in heaven rather than on earth, and to keep their eyes fixed on Christ. Chase presses the question of whom we serve, since no one can serve both God and wealth."
+ "summary": "In this sermon on Matthew 6:16-24, Chase teaches how to fast and how not to, warning against religious acts done for the praise of others. He urges listeners to examine their motives, to store up treasure in heaven rather than on earth, and to keep their eyes fixed on Christ. Chase presses the question of whom we serve, since no one can serve both God and wealth.",
+ "topics": [
+  "Money and Generosity"
+ ],
+ "sections": [
+  {
+   "topic": "Humility",
+   "start": 207,
+   "end": 994,
+   "note": "Fasting and service for God, not man's praise"
+  },
+  {
+   "topic": "Seeking God",
+   "start": 1590,
+   "end": 1895,
+   "note": "Fix your eyes on Christ, the true treasure"
+  }
+ ]
 }

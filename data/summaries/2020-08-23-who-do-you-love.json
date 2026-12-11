@@ -1,4 +1,29 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on Matthew 10, Chase teaches that Jesus' followers are to do their job with awe, allegiance and assurance as they proclaim the gospel in a hostile world. Believers are not to fear man but to revere God, confess Christ in word and deed, and choose Jesus above even family. Chase reminds listeners that the gospel will accomplish its purpose and that no service done for Christ is in vain."
+ "summary": "In this sermon on Matthew 10, Chase teaches that Jesus' followers are to do their job with awe, allegiance and assurance as they proclaim the gospel in a hostile world. Believers are not to fear man but to revere God, confess Christ in word and deed, and choose Jesus above even family. Chase reminds listeners that the gospel will accomplish its purpose and that no service done for Christ is in vain.",
+ "topics": [
+  "Fear of the Lord",
+  "Following Jesus",
+  "Persecution"
+ ],
+ "sections": [
+  {
+   "topic": "Judgment and Hell",
+   "start": 832,
+   "end": 968,
+   "note": "Jesus warned of hell most; fear God, not man"
+  },
+  {
+   "topic": "Assurance of Salvation",
+   "start": 1242,
+   "end": 1369,
+   "note": "Christ confesses before the Father those who confess him"
+  },
+  {
+   "topic": "Sharing the Gospel",
+   "start": 1862,
+   "end": 2012,
+   "note": "Those who receive gospel messengers receive Jesus himself"
+  }
+ ]
 }

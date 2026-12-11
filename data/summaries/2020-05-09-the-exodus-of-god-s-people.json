@@ -1,4 +1,28 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on Exodus 12, Chad shows that Israel's exodus from Egypt was won by God alone. The people were poor and frail, yet Egypt dreaded them because God fought for them, in his own way and timing. Chad calls listeners to remember that their battles belong to the Lord, to trust his plain word through hard seasons, and to believe that Christ has fought and won the victory over sin for them."
+ "summary": "In this sermon on Exodus 12, Chad shows that Israel's exodus from Egypt was won by God alone. The people were poor and frail, yet Egypt dreaded them because God fought for them, in his own way and timing. Chad calls listeners to remember that their battles belong to the Lord, to trust his plain word through hard seasons, and to believe that Christ has fought and won the victory over sin for them.",
+ "topics": [
+  "God's Sovereignty",
+  "God's Promises"
+ ],
+ "sections": [
+  {
+   "topic": "Spiritual Warfare",
+   "start": 1136,
+   "end": 1293,
+   "note": "Satan prowls; use God's Word as weapon"
+  },
+  {
+   "topic": "Suffering and Trials",
+   "start": 1754,
+   "end": 1998,
+   "note": "Trusting God's way through pain, Cowper's hymn"
+  },
+  {
+   "topic": "The Gospel",
+   "start": 2114,
+   "end": 2275,
+   "note": "Christ fights and wins our battle on the cross"
+  }
+ ]
 }

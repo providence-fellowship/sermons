@@ -1,4 +1,28 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on Psalm 1, Chad asks what the key to true happiness is and shows that the blessed person is shaped by the right influences. Because we are highly impressionable, he calls listeners to guard their own and their children's hearts and minds from worldly influence. He urges them to delight in and meditate on Christ and His Word like a tree planted by water, and to love the Author of Scripture."
+ "summary": "In this sermon on Psalm 1, Chad asks what the key to true happiness is and shows that the blessed person is shaped by the right influences. Because we are highly impressionable, he calls listeners to guard their own and their children's hearts and minds from worldly influence. He urges them to delight in and meditate on Christ and His Word like a tree planted by water, and to love the Author of Scripture.",
+ "topics": [
+  "The Bible",
+  "Sin and Temptation"
+ ],
+ "sections": [
+  {
+   "topic": "False Teaching",
+   "start": 1127,
+   "end": 1321,
+   "note": "Satan as angel of light; deceptive popular Christian voices"
+  },
+  {
+   "topic": "Family and Parenting",
+   "start": 1537,
+   "end": 1975,
+   "note": "Guarding children from peers, screens and worldly media"
+  },
+  {
+   "topic": "Judgment and Hell",
+   "start": 2815,
+   "end": 2980,
+   "note": "Wicked are like chaff, useful only for burning"
+  }
+ ]
 }

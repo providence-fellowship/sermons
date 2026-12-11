@@ -1,4 +1,22 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on Romans 6:20-23, Chad teaches that everyone is a slave either to sin or to God, and that Easter is truly happy only when Jesus is both Lord and Savior. Sin promises life but ends in death, while those freed by Christ bear the fruit of sanctification leading to eternal life. Chad calls listeners to examine who their master is, to look for evidence of holiness, and to surrender fully to Jesus."
+ "summary": "In this sermon on Romans 6:20-23, Chad teaches that everyone is a slave either to sin or to God, and that Easter is truly happy only when Jesus is both Lord and Savior. Sin promises life but ends in death, while those freed by Christ bear the fruit of sanctification leading to eternal life. Chad calls listeners to examine who their master is, to look for evidence of holiness, and to surrender fully to Jesus.",
+ "topics": [
+  "Easter",
+  "Holiness"
+ ],
+ "sections": [
+  {
+   "topic": "Sin and Temptation",
+   "start": 124,
+   "end": 753,
+   "note": "Everyone is a slave to sin or God"
+  },
+  {
+   "topic": "Assurance of Salvation",
+   "start": 1461,
+   "end": 1596,
+   "note": "Sanctification as evidence that Christ is your Savior and Lord"
+  }
+ ]
 }

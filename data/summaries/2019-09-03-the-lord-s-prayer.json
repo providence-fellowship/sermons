@@ -1,4 +1,27 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on Matthew 6:9-15, Chad walks through the Lord's Prayer as Jesus' teaching on prayers the Father hears. We are to seek God's glory and kingdom, ask for daily provision, and receive and extend forgiveness, trusting God for both body and soul. Chad also teaches that we need deliverance from evil, which Christ won on the cross. He calls listeners to pray daily in this way."
+ "summary": "In this sermon on Matthew 6:9-15, Chad walks through the Lord's Prayer as Jesus' teaching on prayers the Father hears. We are to seek God's glory and kingdom, ask for daily provision, and receive and extend forgiveness, trusting God for both body and soul. Chad also teaches that we need deliverance from evil, which Christ won on the cross. He calls listeners to pray daily in this way.",
+ "topics": [
+  "Prayer"
+ ],
+ "sections": [
+  {
+   "topic": "Contentment",
+   "start": 1013,
+   "end": 1318,
+   "note": "Daily bread: trusting God as provider, not self"
+  },
+  {
+   "topic": "Forgiveness and Conflict",
+   "start": 1318,
+   "end": 1515,
+   "note": "God forgives daily; we must forgive others"
+  },
+  {
+   "topic": "Spiritual Warfare",
+   "start": 1682,
+   "end": 1850,
+   "note": "Deliver us from evil; our ancient enemy Satan"
+  }
+ ]
 }

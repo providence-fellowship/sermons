@@ -1,4 +1,15 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on John 14:15-18, Chase explains that Jesus has not left his followers as orphans but sent the Holy Spirit, the Helper. He describes three roles of the Spirit: he comforts and strengthens believers, contends for them against the flesh and the devil, and counsels them by teaching and recalling the truth. Chase encourages listeners to keep Christ's commands by leaning on the Spirit's power and not on their own."
+ "summary": "In this sermon on John 14:15-18, Chase explains that Jesus has not left his followers as orphans but sent the Holy Spirit, the Helper. He describes three roles of the Spirit: he comforts and strengthens believers, contends for them against the flesh and the devil, and counsels them by teaching and recalling the truth. Chase encourages listeners to keep Christ's commands by leaning on the Spirit's power and not on their own.",
+ "topics": [
+  "The Holy Spirit"
+ ],
+ "sections": [
+  {
+   "topic": "Spiritual Warfare",
+   "start": 1265,
+   "end": 1515,
+   "note": "The Spirit contends for us against the flesh and Satan"
+  }
+ ]
 }

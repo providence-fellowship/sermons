@@ -8,9 +8,10 @@
     <div class="search-box">
       <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
       <input id="q" type="search" autocomplete="off" autofocus
-             placeholder="A word, a &quot;phrase in quotes&quot;, or a passage" aria-label="Search sermons">
+             placeholder="A word, a topic, or a passage like John 3:16" aria-label="Search sermons">
     </div>
     <div class="filters">
+      <select id="f-topic" aria-label="Topic"><option value="">Any topic</option></select>
       <select id="f-speaker" aria-label="Speaker"><option value="">Any speaker</option></select>
       <select id="f-book" aria-label="Sermon text"><option value="">Any sermon text</option></select>
       <select id="f-year" aria-label="Year"><option value="">Any year</option></select>
@@ -27,6 +28,16 @@
 {% if transcribed < total %}
 <p class="notice">Transcription in progress: {{ transcribed }} of {{ total }} sermons are searchable so far.</p>
 {% endif %}
+
+<section id="ref-hits" hidden>
+  <div class="section-head"><h2 id="ref-title"></h2><a id="ref-all"></a></div>
+  <div id="ref-body"></div>
+</section>
+
+<section id="topic-hits" hidden>
+  <p class="section-label">Topics</p>
+  <ul id="topic-hit-list" class="topic-grid"></ul>
+</section>
 
 <section id="results" hidden>
   <p id="result-count" class="section-label" aria-live="polite"></p>
@@ -48,4 +59,5 @@
   </a>
 </section>
 {% endblock %}
-{% block scripts %}<script type="module" src="{{ base }}assets/search.js"></script>{% endblock %}
+{% block scripts %}<script>window.TOPICS = {{ topic_index|tojson }}; window.BOOKS = {{ book_aliases|tojson }};</script>
+<script type="module" src="{{ base }}assets/search.js"></script>{% endblock %}

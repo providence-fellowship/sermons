@@ -1,4 +1,28 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on Zechariah 3:1-7, Chase explains that Joshua the high priest represents God's people, whom Christ defends against Satan, cleanses of their filth, and clothes in his righteousness. He calls God's servants to repent of fear and laziness and to serve with clean hearts and hands, walking in God's ways by the Spirit and through Jesus. As a royal priesthood, we offer sacrifices of prayer, thanksgiving, sharing, and giving."
+ "summary": "In this sermon on Zechariah 3:1-7, Chase explains that Joshua the high priest represents God's people, whom Christ defends against Satan, cleanses of their filth, and clothes in his righteousness. He calls God's servants to repent of fear and laziness and to serve with clean hearts and hands, walking in God's ways by the Spirit and through Jesus. As a royal priesthood, we offer sacrifices of prayer, thanksgiving, sharing, and giving.",
+ "topics": [
+  "Grace",
+  "Serving and Spiritual Gifts"
+ ],
+ "sections": [
+  {
+   "topic": "Spiritual Warfare",
+   "start": 449,
+   "end": 685,
+   "note": "Satan accuses; Christ rebukes him and champions us"
+  },
+  {
+   "topic": "Holiness",
+   "start": 1251,
+   "end": 1612,
+   "note": "Serving God requires a clean heart and clean hands"
+  },
+  {
+   "topic": "Who Jesus Is",
+   "start": 1657,
+   "end": 1862,
+   "note": "Jesus the great high priest who enables our obedience"
+  }
+ ]
 }

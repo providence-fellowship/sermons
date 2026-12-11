@@ -1,4 +1,28 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on Deuteronomy 6:4-9, Chase explains the Shema: since the Lord alone is God, and He has revealed Himself most fully in Jesus, we owe Him supreme, sincere love. Because we cannot keep this command on our own, it drives us to rely on the new covenant promises and Christ's mercy. Chase calls listeners to guard against idols and to love God systematically by saturating their hearts, homes, and daily lives with His Word."
+ "summary": "In this sermon on Deuteronomy 6:4-9, Chase explains the Shema: since the Lord alone is God, and He has revealed Himself most fully in Jesus, we owe Him supreme, sincere love. Because we cannot keep this command on our own, it drives us to rely on the new covenant promises and Christ's mercy. Chase calls listeners to guard against idols and to love God systematically by saturating their hearts, homes, and daily lives with His Word.",
+ "topics": [
+  "Seeking God",
+  "The Bible"
+ ],
+ "sections": [
+  {
+   "topic": "Who Jesus Is",
+   "start": 586,
+   "end": 763,
+   "note": "Jesus reveals God's name better than Moses and Exodus"
+  },
+  {
+   "topic": "Sin and Temptation",
+   "start": 953,
+   "end": 1233,
+   "note": "Idolatry: guarding the heart against rival gods"
+  },
+  {
+   "topic": "Grace",
+   "start": 1346,
+   "end": 1756,
+   "note": "We cannot love God; new covenant heart transplant"
+  }
+ ]
 }

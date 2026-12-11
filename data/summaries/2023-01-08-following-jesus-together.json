@@ -1,4 +1,28 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on Matthew 28:16-20, Chad reminds the church that the risen Jesus holds all authority and has made the local church his means of advancing his kingdom through making disciples. He describes a church that is Christ-centered in community, word-saturated, prayer-dependent, and gospel-proclaiming. He calls listeners to gather on Sundays, practice family worship, join Wednesday discipleship groups, and take part in missions, trusting Jesus' promise to be with them always."
+ "summary": "In this sermon on Matthew 28:16-20, Chad reminds the church that the risen Jesus holds all authority and has made the local church his means of advancing his kingdom through making disciples. He describes a church that is Christ-centered in community, word-saturated, prayer-dependent, and gospel-proclaiming. He calls listeners to gather on Sundays, practice family worship, join Wednesday discipleship groups, and take part in missions, trusting Jesus' promise to be with them always.",
+ "topics": [
+  "The Local Church",
+  "Following Jesus"
+ ],
+ "sections": [
+  {
+   "topic": "Who Jesus Is",
+   "start": 382,
+   "end": 714,
+   "note": "Jesus' authority and the better Adam"
+  },
+  {
+   "topic": "Prayer",
+   "start": 1421,
+   "end": 1608,
+   "note": "A prayer-dependent church; Spurgeon and the prayer room"
+  },
+  {
+   "topic": "Family and Parenting",
+   "start": 1850,
+   "end": 1993,
+   "note": "Family worship; the home as first church"
+  }
+ ]
 }

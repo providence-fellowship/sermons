@@ -1,4 +1,34 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on Hebrews 10, Chase explains that Jesus' blood has opened the way for believers to draw near to God with confidence, assurance and a clean conscience. They are to hold fast their confession of hope without wavering, because God is faithful. Chase then urges listeners to stir one another up to love and good deeds and not to neglect meeting together, since the church is God's means of keeping them faithful until the day."
+ "summary": "In this sermon on Hebrews 10, Chase explains that Jesus' blood has opened the way for believers to draw near to God with confidence, assurance and a clean conscience. They are to hold fast their confession of hope without wavering, because God is faithful. Chase then urges listeners to stir one another up to love and good deeds and not to neglect meeting together, since the church is God's means of keeping them faithful until the day.",
+ "topics": [
+  "The Local Church",
+  "Endurance"
+ ],
+ "sections": [
+  {
+   "topic": "The Cross",
+   "start": 434,
+   "end": 629,
+   "note": "Jesus' blood opens access to God, unlike temple sacrifices"
+  },
+  {
+   "topic": "Assurance of Salvation",
+   "start": 794,
+   "end": 936,
+   "note": "Draw near with full assurance, cleansed conscience"
+  },
+  {
+   "topic": "Hope",
+   "start": 936,
+   "end": 1183,
+   "note": "Hold fast our hope because God is faithful"
+  },
+  {
+   "topic": "Christ's Return",
+   "start": 1595,
+   "end": 1857,
+   "note": "The day is drawing near; be ready"
+  }
+ ]
 }

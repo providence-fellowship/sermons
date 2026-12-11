@@ -152,6 +152,8 @@ _TAIL = re.compile(
         (?:
             \s*:\s*
           |
+            \.(?=\d)  # speech-to-text often writes "John 3.16"
+          |
             ,?\s+(?:and\s+)?(?:(?:starting|beginning)\s+(?:in|at|with)\s+)?(?:verses?|vv?\.)\s+
         )
         (?P<v>{_NUM})
@@ -313,6 +315,11 @@ def find_refs(text: str, strict: bool = False) -> list[Ref]:
         else:
             pos = bm.end()
     return refs
+
+
+def book_aliases() -> dict[str, str]:
+    """Every accepted spelling of a book name (full names and abbreviations) -> book."""
+    return dict(_ALIAS_LOOKUP[True])
 
 
 def slug(book: str) -> str:

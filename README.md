@@ -66,6 +66,15 @@ under a sermon's title), set `"hidden": true` for its id.
 A `transcript_note` entry adds a bracketed note at the end of that sermon's transcript,
 for example when a recording was cut short.
 
+## Topics
+
+Each summary is stored with a list of topics, which drive the Topics page and the topic
+filter in search. Topics come from the list in `data/topics.json`, so tags stay consistent.
+The summarizer picks every listed topic a sermon is substantially about. If nothing on the
+list fits, it may create one new topic, which is added to the "Other" group in
+`data/topics.json`. To move, rename or merge topics, edit that file and the `topics` arrays
+in `data/summaries/`.
+
 ## Tests
 
 ```sh

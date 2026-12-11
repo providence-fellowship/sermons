@@ -1,4 +1,22 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on Hebrews 11:8-16, Chad looks at Abraham and Sarah to ask where living by faith leads. He shows that faith means going when God says go, even when it looks foolish, and waiting when God says wait, trusting His timing and character rather than taking control. He calls listeners to find their identity in knowing God rather than in what they do for Him, and to follow Jesus all the way home."
+ "summary": "In this sermon on Hebrews 11:8-16, Chad looks at Abraham and Sarah to ask where living by faith leads. He shows that faith means going when God says go, even when it looks foolish, and waiting when God says wait, trusting His timing and character rather than taking control. He calls listeners to find their identity in knowing God rather than in what they do for Him, and to follow Jesus all the way home.",
+ "topics": [
+  "Following Jesus",
+  "God's Promises"
+ ],
+ "sections": [
+  {
+   "topic": "Suffering and Trials",
+   "start": 696,
+   "end": 863,
+   "note": "God wills trials to purify and strengthen our faith"
+  },
+  {
+   "topic": "Seeking God",
+   "start": 1512,
+   "end": 1841,
+   "note": "Find identity in God himself, not his gifts or callings"
+  }
+ ]
 }

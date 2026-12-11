@@ -1,4 +1,22 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on Acts 5:1-11, Chad examines Ananias and Sapphira as a warning against hypocrisy and a pseudo-church that looks right outwardly but lacks a heart united to God. Only the Holy Spirit produces genuine love, sincerity and generosity. Chad calls listeners to fear God, repent and confess sin to one another, trust the grace and holiness found in Christ, and be sanctified by God's Word."
+ "summary": "In this sermon on Acts 5:1-11, Chad examines Ananias and Sapphira as a warning against hypocrisy and a pseudo-church that looks right outwardly but lacks a heart united to God. Only the Holy Spirit produces genuine love, sincerity and generosity. Chad calls listeners to fear God, repent and confess sin to one another, trust the grace and holiness found in Christ, and be sanctified by God's Word.",
+ "topics": [
+  "Fear of the Lord",
+  "The Local Church"
+ ],
+ "sections": [
+  {
+   "topic": "Seeking God",
+   "start": 692,
+   "end": 1187,
+   "note": "Desire God above possessions; pray for an undivided heart"
+  },
+  {
+   "topic": "Holiness",
+   "start": 2102,
+   "end": 2277,
+   "note": "Sanctified by God's truth, not pseudo-holiness"
+  }
+ ]
 }

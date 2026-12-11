@@ -1,4 +1,27 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on Deuteronomy 10:12-22, Chris shows how Moses tells Israel what God requires: to fear him, walk in all his ways, love him, serve him, and keep his commandments. God has the right to ask this because he owns all things, chose his people in love, and is Lord of all. Chris contrasts a devoted heart with a stubborn one and calls listeners to choose devotion daily through God's Word, prayer, and Christ-centered community."
+ "summary": "In this sermon on Deuteronomy 10:12-22, Chris shows how Moses tells Israel what God requires: to fear him, walk in all his ways, love him, serve him, and keep his commandments. God has the right to ask this because he owns all things, chose his people in love, and is Lord of all. Chris contrasts a devoted heart with a stubborn one and calls listeners to choose devotion daily through God's Word, prayer, and Christ-centered community.",
+ "topics": [
+  "Following Jesus"
+ ],
+ "sections": [
+  {
+   "topic": "Fear of the Lord",
+   "start": 405,
+   "end": 616,
+   "note": "Reverence for a holy God shapes our worship"
+  },
+  {
+   "topic": "God's Love and Mercy",
+   "start": 1153,
+   "end": 1433,
+   "note": "God set his love on Israel and chose us"
+  },
+  {
+   "topic": "Spiritual Growth",
+   "start": 2486,
+   "end": 2643,
+   "note": "Word, prayer and community move us from stubbornness to devotion"
+  }
+ ]
 }

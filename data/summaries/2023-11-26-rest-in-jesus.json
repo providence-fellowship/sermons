@@ -1,4 +1,22 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on Exodus 20:8-11, Chad explains that God built rest into creation and commanded the Sabbath because we are bad at resting. Poor rest often reveals a heart that trusts itself as provider, finds identity in work, loves creation over the Creator, or denies its limits. He calls listeners to steward their schedules wisely and to rest in Jesus, the true Sabbath, so they can run for him."
+ "summary": "In this sermon on Exodus 20:8-11, Chad explains that God built rest into creation and commanded the Sabbath because we are bad at resting. Poor rest often reveals a heart that trusts itself as provider, finds identity in work, loves creation over the Creator, or denies its limits. He calls listeners to steward their schedules wisely and to rest in Jesus, the true Sabbath, so they can run for him.",
+ "topics": [
+  "Rest and Priorities",
+  "Work and Diligence"
+ ],
+ "sections": [
+  {
+   "topic": "Thankfulness and Joy",
+   "start": 1822,
+   "end": 2076,
+   "note": "Pastor thanks God for five years of church ministry"
+  },
+  {
+   "topic": "Leadership",
+   "start": 2076,
+   "end": 2668,
+   "note": "Pastoral burnout and plan for a January sabbatical"
+  }
+ ]
 }

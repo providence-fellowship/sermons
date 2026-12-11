@@ -1,4 +1,22 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on Matthew 23:1-12, Chad contrasts the Pharisees' show of godliness with true godliness, which is unconcerned with appearances. Godliness is first a person to know, Jesus, and we become like him by spending time with him rather than by our own rule keeping. Chad calls listeners to stop seeking praise, to serve one another as equals under one teacher, Christ, and to live by the humble culture of his kingdom."
+ "summary": "In this sermon on Matthew 23:1-12, Chad contrasts the Pharisees' show of godliness with true godliness, which is unconcerned with appearances. Godliness is first a person to know, Jesus, and we become like him by spending time with him rather than by our own rule keeping. Chad calls listeners to stop seeking praise, to serve one another as equals under one teacher, Christ, and to live by the humble culture of his kingdom.",
+ "topics": [
+  "Humility",
+  "Holiness"
+ ],
+ "sections": [
+  {
+   "topic": "Grace",
+   "start": 652,
+   "end": 1049,
+   "note": "Godliness comes from knowing Christ, not merit or appearances"
+  },
+  {
+   "topic": "Leadership",
+   "start": 1248,
+   "end": 1528,
+   "note": "Pastors and teachers serve; no hierarchy among brothers"
+  }
+ ]
 }

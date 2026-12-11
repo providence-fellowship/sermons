@@ -1,4 +1,29 @@
 {
  "model": "claude-sonnet",
- "summary": "In this Easter sermon on Luke 23:26-31, Chad shows that Jesus tells the weeping women not to mourn for Him, since He chose the cross to defeat sin and death for the Father's glory, but to weep for themselves and their children. He calls listeners to worship Christ rather than make Easter about themselves, and to weep over any nominal faith. He urges them to carry their cross and follow Jesus, who comforts those who mourn."
+ "summary": "In this Easter sermon on Luke 23:26-31, Chad shows that Jesus tells the weeping women not to mourn for Him, since He chose the cross to defeat sin and death for the Father's glory, but to weep for themselves and their children. He calls listeners to worship Christ rather than make Easter about themselves, and to weep over any nominal faith. He urges them to carry their cross and follow Jesus, who comforts those who mourn.",
+ "topics": [
+  "Easter",
+  "The Cross",
+  "Repentance"
+ ],
+ "sections": [
+  {
+   "topic": "Worship",
+   "start": 1016,
+   "end": 1183,
+   "note": "Worship Jesus and glory in the cross, not ourselves"
+  },
+  {
+   "topic": "Judgment and Hell",
+   "start": 1380,
+   "end": 1589,
+   "note": "Jesus warns of Jerusalem's coming destruction for rejecting Messiah"
+  },
+  {
+   "topic": "Following Jesus",
+   "start": 1589,
+   "end": 1772,
+   "note": "Are we watching Jesus or carrying a cross after him"
+  }
+ ]
 }

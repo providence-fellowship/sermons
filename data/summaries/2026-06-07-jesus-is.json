@@ -1,4 +1,33 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on Acts 10:34-43, Chad asks how we would finish the sentence \"Jesus is...\" and shows from Peter's message that Jesus is a perfect Savior, sent, empowered, sacrificed and raised by God, and also the impartial judge of the living and the dead. The good news is that everyone who believes receives forgiveness. Chad calls listeners to come to Jesus as He presents Himself, to testify to what God has done, and to pray for the lost."
+ "summary": "In this sermon on Acts 10:34-43, Chad asks how we would finish the sentence \"Jesus is...\" and shows from Peter's message that Jesus is a perfect Savior, sent, empowered, sacrificed and raised by God, and also the impartial judge of the living and the dead. The good news is that everyone who believes receives forgiveness. Chad calls listeners to come to Jesus as He presents Himself, to testify to what God has done, and to pray for the lost.",
+ "topics": [
+  "Who Jesus Is"
+ ],
+ "sections": [
+  {
+   "topic": "The Cross",
+   "start": 950,
+   "end": 1185,
+   "note": "Jesus sacrificed by God's plan; penal substitution"
+  },
+  {
+   "topic": "Resurrection",
+   "start": 1185,
+   "end": 1404,
+   "note": "Resurrection as proof Jesus is God's perfect Savior"
+  },
+  {
+   "topic": "Judgment and Hell",
+   "start": 1579,
+   "end": 2146,
+   "note": "Jesus is the appointed impartial judge of all"
+  },
+  {
+   "topic": "Grace",
+   "start": 2146,
+   "end": 2336,
+   "note": "Forgiveness by believing, a free gift"
+  }
+ ]
 }

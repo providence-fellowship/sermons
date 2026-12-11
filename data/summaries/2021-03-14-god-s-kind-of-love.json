@@ -1,4 +1,16 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on Matthew 18:10-14, Chad describes God's kind of love through the longing Father and the devoted Son who seeks the lost sheep at great cost. Because God so values each of his little ones, we must not despise anyone in the church. Chad calls listeners to honor and encourage one another, to move toward people they do not know, and to love others as Christ has loved us."
+ "summary": "In this sermon on Matthew 18:10-14, Chad describes God's kind of love through the longing Father and the devoted Son who seeks the lost sheep at great cost. Because God so values each of his little ones, we must not despise anyone in the church. Chad calls listeners to honor and encourage one another, to move toward people they do not know, and to love others as Christ has loved us.",
+ "topics": [
+  "God's Love and Mercy",
+  "Love for Others"
+ ],
+ "sections": [
+  {
+   "topic": "The Cross",
+   "start": 1184,
+   "end": 1478,
+   "note": "Jesus the devoted shepherd who bore our sin to retrieve us"
+  }
+ ]
 }

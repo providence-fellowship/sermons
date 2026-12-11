@@ -1,4 +1,34 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on 1 Peter 1:1-9, Chris teaches that genuine faith is gifted by God's mercy through new birth, guarded by His power, and gritty in the face of trials. Believers have a living hope and an imperishable inheritance, and trials refine faith like gold. Chris calls listeners to rest in what God has done, to hold to the Word, prayer, and the church that guard them, and to rejoice in Christ even now."
+ "summary": "In this sermon on 1 Peter 1:1-9, Chris teaches that genuine faith is gifted by God's mercy through new birth, guarded by His power, and gritty in the face of trials. Believers have a living hope and an imperishable inheritance, and trials refine faith like gold. Chris calls listeners to rest in what God has done, to hold to the Word, prayer, and the church that guard them, and to rejoice in Christ even now.",
+ "topics": [
+  "Assurance of Salvation",
+  "Suffering and Trials"
+ ],
+ "sections": [
+  {
+   "topic": "Grace",
+   "start": 229,
+   "end": 550,
+   "note": "Born again by God's mercy, not our own doing"
+  },
+  {
+   "topic": "Hope",
+   "start": 550,
+   "end": 1192,
+   "note": "Living hope in the resurrection and a future inheritance"
+  },
+  {
+   "topic": "Prayer",
+   "start": 1603,
+   "end": 1736,
+   "note": "God guards us through prayer, with Spirit and Christ interceding"
+  },
+  {
+   "topic": "The Local Church",
+   "start": 1736,
+   "end": 1866,
+   "note": "Church community guards us; don't neglect meeting together"
+  }
+ ]
 }

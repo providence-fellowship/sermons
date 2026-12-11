@@ -1,4 +1,34 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on Hebrews 13:7-9, Chase teaches that we need a fixed faith in Christ to endure hardship. God sustains it through the examples of faithful leaders, through Jesus who never changes in his purposes, love, or ability to save, and through grace rather than strange teachings. Chase calls listeners to remember and imitate those who taught them, lead their families faithfully, and reject any gospel that adds to Christ's work."
+ "summary": "In this sermon on Hebrews 13:7-9, Chase teaches that we need a fixed faith in Christ to endure hardship. God sustains it through the examples of faithful leaders, through Jesus who never changes in his purposes, love, or ability to save, and through grace rather than strange teachings. Chase calls listeners to remember and imitate those who taught them, lead their families faithfully, and reject any gospel that adds to Christ's work.",
+ "topics": [
+  "Endurance",
+  "Who Jesus Is"
+ ],
+ "sections": [
+  {
+   "topic": "Leadership",
+   "start": 424,
+   "end": 1148,
+   "note": "Remembering and imitating faithful leaders who taught God's Word"
+  },
+  {
+   "topic": "Family and Parenting",
+   "start": 1148,
+   "end": 1278,
+   "note": "Parents leading children by faithfully pointing them to Christ"
+  },
+  {
+   "topic": "Grace",
+   "start": 1853,
+   "end": 1986,
+   "note": "Grace is the source and strength of faith"
+  },
+  {
+   "topic": "False Teaching",
+   "start": 1986,
+   "end": 2218,
+   "note": "Recognizing distorted gospels that add works to Christ"
+  }
+ ]
 }

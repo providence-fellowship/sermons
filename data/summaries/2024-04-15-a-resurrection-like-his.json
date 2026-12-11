@@ -1,4 +1,28 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on Romans 6:1-5, preached on a Baptism Sunday, Chad explains that being baptized into Christ means dying to sin, since the cross deals with the heart that loves sin, and rising to newness of life with Jesus. He calls believers to watch over their own souls, to be open to correction from fellow saints, and to keep fighting sin by the Spirit. The promise of a resurrection like His rests on repenting and believing, not earning."
+ "summary": "In this sermon on Romans 6:1-5, preached on a Baptism Sunday, Chad explains that being baptized into Christ means dying to sin, since the cross deals with the heart that loves sin, and rising to newness of life with Jesus. He calls believers to watch over their own souls, to be open to correction from fellow saints, and to keep fighting sin by the Spirit. The promise of a resurrection like His rests on repenting and believing, not earning.",
+ "topics": [
+  "Baptism and the Lord's Supper",
+  "Resurrection"
+ ],
+ "sections": [
+  {
+   "topic": "Sin and Temptation",
+   "start": 272,
+   "end": 603,
+   "note": "Why continuing in sin that grace may abound is absurd"
+  },
+  {
+   "topic": "Spiritual Warfare",
+   "start": 867,
+   "end": 1047,
+   "note": "Baptism as declaration of war against Satan's kingdom"
+  },
+  {
+   "topic": "Assurance of Salvation",
+   "start": 1047,
+   "end": 1180,
+   "note": "Fighting sin is evidence of the Spirit at work"
+  }
+ ]
 }

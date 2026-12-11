@@ -1,4 +1,22 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on Exodus 20:17, Chad teaches that thanksgiving is the opposite of covetousness, which is a problem of the heart seen from Adam and Eve in the garden to David and Achan. He argues that only God can satisfy us, and that we deserve death, so every common grace and the gift of Jesus is a reason for thanks. He calls listeners to be content and thankful, letting a Christ-filled heart cure a coveting one."
+ "summary": "In this sermon on Exodus 20:17, Chad teaches that thanksgiving is the opposite of covetousness, which is a problem of the heart seen from Adam and Eve in the garden to David and Achan. He argues that only God can satisfy us, and that we deserve death, so every common grace and the gift of Jesus is a reason for thanks. He calls listeners to be content and thankful, letting a Christ-filled heart cure a coveting one.",
+ "topics": [
+  "Contentment",
+  "Thankfulness and Joy"
+ ],
+ "sections": [
+  {
+   "topic": "Sin and Temptation",
+   "start": 328,
+   "end": 625,
+   "note": "Covetousness is an inward heart problem from Eden onward"
+  },
+  {
+   "topic": "Grace",
+   "start": 1452,
+   "end": 1812,
+   "note": "Common grace and special grace; we deserve only death"
+  }
+ ]
 }

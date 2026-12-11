@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% from "_macros.html" import sermon_row %}
+{% block title %}{{ t.name }} · {{ site_title }}{% endblock %}
+{% block hero %}
+<div class="wrap hero slim">
+  <p class="crumbs"><a href="{{ base }}topics/">Topics</a> · {{ group }}</p>
+  <h1>{{ t.name }}</h1>
+  {% if t.about %}<p class="lede">{{ t.about }}</p>{% endif %}
+  <p class="crumbs tally-line">{{ t.sermons|length }} sermon{{ 's' if t.sermons|length != 1 }}{% if t.parts %} and {{ t.parts|length }} section{{ 's' if t.parts|length != 1 }} of other sermons{% endif %}.</p>
+</div>
+{% endblock %}
+{% block main %}
+{% if t.sermons %}
+<div class="section-head"><h2>Sermons on this topic</h2></div>
+<ul class="rows">
+  {% for s in t.sermons %}{{ sermon_row(s) }}{% endfor %}
+</ul>
+{% endif %}
+{% if t.parts %}
+<div class="section-head"><h2>Covered in part of these sermons</h2><span class="count">Each link opens at that part</span></div>
+<ul class="rows">
+  {% for e in t.parts %}
+  {% call sermon_row(e.sermon, label="%d min at %s"|format(e.minutes, e.start|clock), query="?t=%d"|format(e.start)) %}
+  <span class="row-note">{{ e.note }}</span>
+  {% endcall %}
+  {% endfor %}
+</ul>
+{% endif %}
+{% endblock %}

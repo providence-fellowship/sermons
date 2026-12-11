@@ -1,4 +1,34 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on Daniel 3:16-19, Richard teaches that God is able, as Shadrach, Meshach, and Abednego trusted him even if he did not deliver them. God knows our circumstances and weaknesses, and Jesus sympathizes with us, so we can bring everything to him in prayer. Richard encourages listeners to stand firm, hold on to Christ as a treasure, come to Jesus for rest, and take up his yoke of ministry in the Spirit's power."
+ "summary": "In this sermon on Daniel 3:16-19, Richard teaches that God is able, as Shadrach, Meshach, and Abednego trusted him even if he did not deliver them. God knows our circumstances and weaknesses, and Jesus sympathizes with us, so we can bring everything to him in prayer. Richard encourages listeners to stand firm, hold on to Christ as a treasure, come to Jesus for rest, and take up his yoke of ministry in the Spirit's power.",
+ "topics": [
+  "God's Greatness",
+  "Endurance"
+ ],
+ "sections": [
+  {
+   "topic": "Prayer",
+   "start": 723,
+   "end": 937,
+   "note": "Prayer expresses trust in an all-knowing God, for his glory"
+  },
+  {
+   "topic": "Rest and Priorities",
+   "start": 1706,
+   "end": 1921,
+   "note": "Coming to Jesus for rest in every area of life"
+  },
+  {
+   "topic": "Sharing the Gospel",
+   "start": 1921,
+   "end": 2111,
+   "note": "Taking up Christ's yoke by bringing others to him"
+  },
+  {
+   "topic": "The Holy Spirit",
+   "start": 2111,
+   "end": 2252,
+   "note": "The Spirit empowers us for the work of ministry"
+  }
+ ]
 }

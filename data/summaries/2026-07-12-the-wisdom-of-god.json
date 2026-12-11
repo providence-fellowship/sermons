@@ -1,4 +1,28 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on Acts 11:19-30, Chad shows God's wisdom in using persecution to scatter the church and bring the gospel to Gentiles in Antioch, in building the church through Spirit-filled leaders like Barnabas, and in the church's care for one another. He calls listeners to trust God's plans, share Christ with those in their own circles, stay faithful together as a local church, and serve others rather than consume."
+ "summary": "In this sermon on Acts 11:19-30, Chad shows God's wisdom in using persecution to scatter the church and bring the gospel to Gentiles in Antioch, in building the church through Spirit-filled leaders like Barnabas, and in the church's care for one another. He calls listeners to trust God's plans, share Christ with those in their own circles, stay faithful together as a local church, and serve others rather than consume.",
+ "topics": [
+  "God's Sovereignty",
+  "The Local Church"
+ ],
+ "sections": [
+  {
+   "topic": "Sharing the Gospel",
+   "start": 727,
+   "end": 1048,
+   "note": "Never be discouraged in evangelism; pray for passion for the lost"
+  },
+  {
+   "topic": "Leadership",
+   "start": 1199,
+   "end": 1391,
+   "note": "Barnabas as a Spirit-filled, faith-filled leader"
+  },
+  {
+   "topic": "Unity",
+   "start": 1718,
+   "end": 1889,
+   "note": "One family in Christ, caring for one another"
+  }
+ ]
 }

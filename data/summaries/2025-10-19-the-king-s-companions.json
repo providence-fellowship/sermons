@@ -1,4 +1,22 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on Matthew 9:9-13, Andy shows Jesus calling the tax collector Matthew and dining with sinners, answering the Pharisees by pointing to His mission to heal the sick and to Hosea's call for mercy over sacrifice. Jesus divides people into the humble and the arrogant rather than good and bad. Andy calls listeners to see themselves as sinners saved by grace, to engage rather than isolate from sinners, and to be known for mercy."
+ "summary": "In this sermon on Matthew 9:9-13, Andy shows Jesus calling the tax collector Matthew and dining with sinners, answering the Pharisees by pointing to His mission to heal the sick and to Hosea's call for mercy over sacrifice. Jesus divides people into the humble and the arrogant rather than good and bad. Andy calls listeners to see themselves as sinners saved by grace, to engage rather than isolate from sinners, and to be known for mercy.",
+ "topics": [
+  "Love for Others",
+  "Humility"
+ ],
+ "sections": [
+  {
+   "topic": "Following Jesus",
+   "start": 543,
+   "end": 1023,
+   "note": "Matthew's costly, immediate call from the tax booth"
+  },
+  {
+   "topic": "Sharing the Gospel",
+   "start": 2173,
+   "end": 2558,
+   "note": "Engage sinners rather than isolate; church is for sinners"
+  }
+ ]
 }

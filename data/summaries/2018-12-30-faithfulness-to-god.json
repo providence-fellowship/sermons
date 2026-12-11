@@ -1,4 +1,22 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on Genesis 24:1-9, Chad shows Abraham's determination to stay faithful to the God who has been faithful to him, as he binds his servant by oath not to find Isaac a wife among the Canaanites. Chad warns against compromised conviction and against the comforts and conveniences that pull us from God, and calls listeners to run from sin rather than flirt with it. Faithfulness comes through loving Jesus, which makes obedience a happy choice."
+ "summary": "In this sermon on Genesis 24:1-9, Chad shows Abraham's determination to stay faithful to the God who has been faithful to him, as he binds his servant by oath not to find Isaac a wife among the Canaanites. Chad warns against compromised conviction and against the comforts and conveniences that pull us from God, and calls listeners to run from sin rather than flirt with it. Faithfulness comes through loving Jesus, which makes obedience a happy choice.",
+ "topics": [
+  "Following Jesus",
+  "Holiness"
+ ],
+ "sections": [
+  {
+   "topic": "Sin and Temptation",
+   "start": 564,
+   "end": 792,
+   "note": "Refuse compromise; run from sin rather than flirt with it"
+  },
+  {
+   "topic": "Hope",
+   "start": 1252,
+   "end": 1428,
+   "note": "Abraham kept his eyes on eternity, not temporal comfort"
+  }
+ ]
 }

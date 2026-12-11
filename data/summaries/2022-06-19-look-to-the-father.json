@@ -1,4 +1,27 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on Genesis 4:17-24, Chad contrasts Lamech, a descendant of Cain marked by violence, self-serving pleasure and life away from God's presence, with Jesus, the true model of fatherhood. Children become what their fathers are, so fathers must look to Christ for gentleness, selflessness and leadership. Chad calls dads to repent of harshness, lead their homes spiritually, and practice daily family worship, teaching their children God's Word."
+ "summary": "In this sermon on Genesis 4:17-24, Chad contrasts Lamech, a descendant of Cain marked by violence, self-serving pleasure and life away from God's presence, with Jesus, the true model of fatherhood. Children become what their fathers are, so fathers must look to Christ for gentleness, selflessness and leadership. Chad calls dads to repent of harshness, lead their homes spiritually, and practice daily family worship, teaching their children God's Word.",
+ "topics": [
+  "Family and Parenting"
+ ],
+ "sections": [
+  {
+   "topic": "Sin and Temptation",
+   "start": 525,
+   "end": 1292,
+   "note": "Lamech's violence versus Jesus' gentleness; fathers' anger and self-control"
+  },
+  {
+   "topic": "Marriage",
+   "start": 1292,
+   "end": 1668,
+   "note": "Lamech's selfish polygamy versus God's design for marriage"
+  },
+  {
+   "topic": "Leadership",
+   "start": 1668,
+   "end": 1949,
+   "note": "Fathers must lead and serve their homes like Jesus"
+  }
+ ]
 }

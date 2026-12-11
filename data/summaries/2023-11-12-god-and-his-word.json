@@ -1,4 +1,29 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on Genesis 3:1-6, Chase shows how the serpent attacked God's goodness, righteousness and supremacy by questioning his Word, leading to the fall and death. He holds up the cross as the place where God is both just and justifier. Chase calls listeners to hold a high view of Scripture, stand firm against doubt, and believe God and his Word, since unbelief brings death and faith brings life."
+ "summary": "In this sermon on Genesis 3:1-6, Chase shows how the serpent attacked God's goodness, righteousness and supremacy by questioning his Word, leading to the fall and death. He holds up the cross as the place where God is both just and justifier. Chase calls listeners to hold a high view of Scripture, stand firm against doubt, and believe God and his Word, since unbelief brings death and faith brings life.",
+ "topics": [
+  "The Bible",
+  "Spiritual Warfare",
+  "Sin and Temptation"
+ ],
+ "sections": [
+  {
+   "topic": "The Cross",
+   "start": 1515,
+   "end": 1668,
+   "note": "God is just and justifier; sin punished at the cross"
+  },
+  {
+   "topic": "God's Sovereignty",
+   "start": 1777,
+   "end": 1897,
+   "note": "God's supreme authority; obey because he says so"
+  },
+  {
+   "topic": "Grace",
+   "start": 2098,
+   "end": 2272,
+   "note": "Grace greater than Adam's sin brings righteousness and life"
+  }
+ ]
 }

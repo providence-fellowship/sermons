@@ -1,4 +1,16 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on Hebrews 13:7 and 17, Chad explains that church leaders are a gift: ordinary men whose faith is worth imitating, who equip the saints for ministry, and who watch over souls and will give account. He calls listeners to imitate Christ in their leaders, to keep growing and live openly, and to submit gladly so that their leaders serve with joy and pray for them."
+ "summary": "In this sermon on Hebrews 13:7 and 17, Chad explains that church leaders are a gift: ordinary men whose faith is worth imitating, who equip the saints for ministry, and who watch over souls and will give account. He calls listeners to imitate Christ in their leaders, to keep growing and live openly, and to submit gladly so that their leaders serve with joy and pray for them.",
+ "topics": [
+  "Leadership",
+  "The Local Church"
+ ],
+ "sections": [
+  {
+   "topic": "Serving and Spiritual Gifts",
+   "start": 867,
+   "end": 1119,
+   "note": "Pastors equip all saints for ministry; reject the 90-10 rule"
+  }
+ ]
 }

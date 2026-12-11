@@ -1,4 +1,21 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on Acts 9:1-19, Chase shows how only the greatness of God's grace could overcome Saul's hostility toward God. That grace is able to transform even the hardest heart, comes in the wisdom of God's timing, and employs messengers like Ananias. Chase calls listeners not to give up on those far from the Lord, to be willing and compassionate messengers of the gospel, and not to resist Christ's call."
+ "summary": "In this sermon on Acts 9:1-19, Chase shows how only the greatness of God's grace could overcome Saul's hostility toward God. That grace is able to transform even the hardest heart, comes in the wisdom of God's timing, and employs messengers like Ananias. Chase calls listeners not to give up on those far from the Lord, to be willing and compassionate messengers of the gospel, and not to resist Christ's call.",
+ "topics": [
+  "Grace"
+ ],
+ "sections": [
+  {
+   "topic": "God's Sovereignty",
+   "start": 900,
+   "end": 1469,
+   "note": "God's wise timing of salvation, shown in Paul"
+  },
+  {
+   "topic": "Sharing the Gospel",
+   "start": 1502,
+   "end": 1945,
+   "note": "Be willing messengers like Ananias, compassionate toward others"
+  }
+ ]
 }

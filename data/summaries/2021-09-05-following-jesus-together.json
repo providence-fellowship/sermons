@@ -1,4 +1,15 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on 1 Corinthians 1:10-17, Chad explains Paul's urgent appeal for unity in the church, grounded in the name of Jesus alone. Unity gives God glory and is a witness to the world. Chad warns against factions built on loyalty to leaders or petty preferences, and calls listeners to keep allegiance to Christ, choose carefully what to divide over, and fight for unity."
+ "summary": "In this sermon on 1 Corinthians 1:10-17, Chad explains Paul's urgent appeal for unity in the church, grounded in the name of Jesus alone. Unity gives God glory and is a witness to the world. Chad warns against factions built on loyalty to leaders or petty preferences, and calls listeners to keep allegiance to Christ, choose carefully what to divide over, and fight for unity.",
+ "topics": [
+  "Unity"
+ ],
+ "sections": [
+  {
+   "topic": "Leadership",
+   "start": 1274,
+   "end": 1514,
+   "note": "Honor leaders but give allegiance to Christ alone"
+  }
+ ]
 }

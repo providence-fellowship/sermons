@@ -1,4 +1,28 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on Acts 6:1-7, Chad shows how the early church handled an in-house conflict over neglected Hellenist widows by appointing seven Spirit-filled men to serve, freeing the apostles for prayer and the ministry of the Word. He calls listeners to guard unity through long-suffering, avoiding murmuring and giving others the benefit of the doubt. He also urges them to serve one another and keep God's Word and prayer central."
+ "summary": "In this sermon on Acts 6:1-7, Chad shows how the early church handled an in-house conflict over neglected Hellenist widows by appointing seven Spirit-filled men to serve, freeing the apostles for prayer and the ministry of the Word. He calls listeners to guard unity through long-suffering, avoiding murmuring and giving others the benefit of the doubt. He also urges them to serve one another and keep God's Word and prayer central.",
+ "topics": [
+  "The Local Church",
+  "The Bible"
+ ],
+ "sections": [
+  {
+   "topic": "Unity",
+   "start": 714,
+   "end": 1183,
+   "note": "Resist murmuring; long-suffering, benefit of the doubt, peacemaking"
+  },
+  {
+   "topic": "Serving and Spiritual Gifts",
+   "start": 1183,
+   "end": 1458,
+   "note": "Serve all in the church; deacons arose from need"
+  },
+  {
+   "topic": "Prayer",
+   "start": 2316,
+   "end": 2567,
+   "note": "Apostles devoted to prayer; dependence on God"
+  }
+ ]
 }

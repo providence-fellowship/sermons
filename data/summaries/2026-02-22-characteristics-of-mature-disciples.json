@@ -1,4 +1,33 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on Colossians 1:24-29, Chris describes the difference between merely professing Christ and being a mature disciple. Mature disciples serve the church with their gifts, even through suffering, want to know God's Word, and proclaim Christ, the mystery of \"Christ in you, the hope of glory,\" to everyone. Chris reminds listeners that maturity is a lifelong struggle carried out in Christ's strength, not our own."
+ "summary": "In this sermon on Colossians 1:24-29, Chris describes the difference between merely professing Christ and being a mature disciple. Mature disciples serve the church with their gifts, even through suffering, want to know God's Word, and proclaim Christ, the mystery of \"Christ in you, the hope of glory,\" to everyone. Chris reminds listeners that maturity is a lifelong struggle carried out in Christ's strength, not our own.",
+ "topics": [
+  "Spiritual Growth"
+ ],
+ "sections": [
+  {
+   "topic": "Serving and Spiritual Gifts",
+   "start": 230,
+   "end": 391,
+   "note": "Mature disciples use their gifts to serve the church"
+  },
+  {
+   "topic": "Suffering and Trials",
+   "start": 391,
+   "end": 772,
+   "note": "Paul's suffering for the church and Christ's afflictions"
+  },
+  {
+   "topic": "The Bible",
+   "start": 772,
+   "end": 997,
+   "note": "Mature disciples want to know and steward God's Word"
+  },
+  {
+   "topic": "Sharing the Gospel",
+   "start": 1171,
+   "end": 1357,
+   "note": "Proclaiming Christ to everyone in many ways"
+  }
+ ]
 }

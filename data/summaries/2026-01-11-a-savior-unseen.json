@@ -1,4 +1,21 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on Acts 7:23-39, Chad explains how Stephen uses the story of Moses to show the religious leaders that Jesus is God's perfect Savior, whom they, like Israel before them, rejected. Moses was an imperfect deliverer pointing to Christ, whose mercy exceeds our sin. Chad calls listeners to believe the gospel, live separate from the world, and hold out the hope of God's saving miracle to others."
+ "summary": "In this sermon on Acts 7:23-39, Chad explains how Stephen uses the story of Moses to show the religious leaders that Jesus is God's perfect Savior, whom they, like Israel before them, rejected. Moses was an imperfect deliverer pointing to Christ, whose mercy exceeds our sin. Chad calls listeners to believe the gospel, live separate from the world, and hold out the hope of God's saving miracle to others.",
+ "topics": [
+  "Who Jesus Is"
+ ],
+ "sections": [
+  {
+   "topic": "God's Promises",
+   "start": 1296,
+   "end": 1418,
+   "note": "God's character makes his promises trustworthy"
+  },
+  {
+   "topic": "The Gospel",
+   "start": 1624,
+   "end": 1865,
+   "note": "Saving conversion is God's miracle, not easy believism"
+  }
+ ]
 }

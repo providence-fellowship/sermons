@@ -1,4 +1,28 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on Judas Iscariot, Chad contrasts Mary's sincere devotion in John 12 with Judas's false discipleship. True discipleship is marked by sincerity: little thought of self, costly worship, deep affection for Christ, and evangelism. Judas squandered three years with Jesus and turned inward in worldly sorrow rather than repenting. Chad calls listeners to examine whether their devotion is real, to repent quickly, and to bring their sin to Christ."
+ "summary": "In this sermon on Judas Iscariot, Chad contrasts Mary's sincere devotion in John 12 with Judas's false discipleship. True discipleship is marked by sincerity: little thought of self, costly worship, deep affection for Christ, and evangelism. Judas squandered three years with Jesus and turned inward in worldly sorrow rather than repenting. Chad calls listeners to examine whether their devotion is real, to repent quickly, and to bring their sin to Christ.",
+ "topics": [
+  "Following Jesus",
+  "Repentance"
+ ],
+ "sections": [
+  {
+   "topic": "Worship",
+   "start": 820,
+   "end": 1115,
+   "note": "Sincere worship is costly and flows from affection for Christ"
+  },
+  {
+   "topic": "Sharing the Gospel",
+   "start": 1115,
+   "end": 1272,
+   "note": "Sincere devotion preaches the gospel like fragrance"
+  },
+  {
+   "topic": "Assurance of Salvation",
+   "start": 2100,
+   "end": 2259,
+   "note": "Probing questions to test whether your faith is real"
+  }
+ ]
 }

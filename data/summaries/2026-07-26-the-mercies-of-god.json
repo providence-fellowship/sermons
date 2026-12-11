@@ -1,4 +1,22 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on Romans 12:1-2, Chad teaches that God's mercy in Christ is the foundation for obedience. He calls listeners to present their whole lives as a living sacrifice, daily dying to self and holding nothing back. Chad also urges them not to be conformed to the world but to be transformed by renewing their minds in Scripture, praying for hunger for God's Word so they can discern and please God."
+ "summary": "In this sermon on Romans 12:1-2, Chad teaches that God's mercy in Christ is the foundation for obedience. He calls listeners to present their whole lives as a living sacrifice, daily dying to self and holding nothing back. Chad also urges them not to be conformed to the world but to be transformed by renewing their minds in Scripture, praying for hunger for God's Word so they can discern and please God.",
+ "topics": [
+  "God's Love and Mercy",
+  "Holiness"
+ ],
+ "sections": [
+  {
+   "topic": "Sin and Temptation",
+   "start": 1038,
+   "end": 1334,
+   "note": "What worldliness is: culture, morality and purpose"
+  },
+  {
+   "topic": "The Bible",
+   "start": 1334,
+   "end": 1694,
+   "note": "Renewing the mind through Scripture to discern God's will"
+  }
+ ]
 }

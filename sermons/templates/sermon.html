@@ -31,29 +31,60 @@
   </div>
 </div>
 
-{% if s.passage_text %}
-<details class="fold scripture" {% if s.passage_verses <= 12 %}open{% endif %}>
-  <summary>Sermon text <span class="count">{{ s.passage }} · BSB</span></summary>
+{% if s.passage_text or s.mentions %}
+<details class="fold scripture">
+  <summary>Scripture <span class="count">{{ s.passage }}{% if s.mentions %}{% if s.passage %} · {% endif %}{{ s.mentions|length }} passage{{ 's' if s.mentions|length != 1 }} referenced{% endif %}</span></summary>
   <div class="scripture-body">
+    {% if s.passage_text %}
+    <p class="section-label">Sermon text · BSB</p>
     {% for block in s.passage_text %}
     {% if s.passage_text|length > 1 %}<h3>{{ block.ref.label }}</h3>{% endif %}
     <p class="verses">{% for v in block.verses %}<sup>{{ v.n }}</sup>{{ v.text }} {% endfor %}{% if block.truncated %}…{% endif %}</p>
     {% endfor %}
     <p class="fine">Shown in the Berean Standard Bible. Due to licensing from Crossway, the ESV can't be shown here.
       {% for block in s.passage_text %}<a href="{{ block.esv }}" rel="noopener">Read {{ block.ref.label }} in the ESV →</a> {% endfor %}</p>
+    {% endif %}
+    {% if s.mentions %}
+    <p class="section-label">Also referenced <span class="count">click one to jump to where it's mentioned</span></p>
+    <p class="chips">
+      {% for m in s.mentions %}<button class="chip" data-t="{{ m.t }}" title="Jump to {{ m.t|clock }}">{{ m.ref.label }}{% if m.count > 1 %} <small>×{{ m.count }}</small>{% endif %}</button>{% endfor %}
+    </p>
+    {% endif %}
   </div>
 </details>
 {% endif %}
 
 <article {% if s.has_transcript %}data-pagefind-body{% endif %}>
-  {% if s.summary %}<p class="summary">{{ s.summary }}</p>{% endif %}
-
-  {% if s.mentions %}
-  <details class="fold mentions" data-pagefind-ignore>
-    <summary>Scripture referenced <span class="count">{{ s.mentions|length }} passages</span></summary>
-    <p class="chips">
-      {% for m in s.mentions %}<button class="chip" data-t="{{ m.t }}" title="Jump to {{ m.t|clock }}">{{ m.ref.label }}{% if m.count > 1 %} <small>×{{ m.count }}</small>{% endif %}</button>{% endfor %}
-    </p>
+  {# Not shown: gives the title and topics extra weight in search, ahead of transcript text. #}
+  <div class="search-only">
+    <p data-pagefind-weight="10">{{ s.title }}.</p>
+    {% if s.topics %}<p data-pagefind-weight="10" data-pagefind-meta="topics">{{ s.topics|join(", ") }}</p>{% endif %}
+    {% if s.topic_synonyms %}<p data-pagefind-weight="4">{{ s.topic_synonyms|join(", ") }}</p>{% endif %}
+    {% if s.sections %}<p data-pagefind-weight="5">{% for sec in s.sections %}{{ sec.topic }}: {{ sec.note }}. {% endfor %}</p>{% endif %}
+    <p>§</p>{# marks the end of the search-only text, so results never quote it #}
+  </div>
+  {% if s.summary or s.topics or s.sections %}
+  <details class="fold about">
+    <summary data-pagefind-ignore>Summary and topics{% if s.topics %} <span class="count">{{ s.topics|join(" · ") }}{% if s.sections %} · {{ s.sections|length }} section{{ 's' if s.sections|length != 1 }}{% endif %}</span>{% endif %}</summary>
+    <div class="scripture-body">
+      {% if s.summary %}<p class="summary" data-pagefind-weight="3" data-pagefind-meta="summary">{{ s.summary }}</p>{% endif %}
+      {% if s.topics %}
+      <p class="section-label">This sermon is about</p>
+      <p class="chips topics" data-pagefind-ignore>
+        {% for t in s.topics %}<a class="chip" data-pagefind-filter="topic" href="{{ base }}topics/{{ t|topicslug }}/">{{ t }}</a>{% endfor %}
+      </p>
+      {% endif %}
+      {% if s.sections %}
+      <div class="parts" data-pagefind-ignore>
+        <p class="section-label">Also covered <span class="count">click one to jump to that part</span></p>
+        <ul>
+          {% for sec in s.sections %}
+          <li><button class="chip part" data-t="{{ sec.start }}" title="Jump to {{ sec.start|clock }}"><b>{{ sec.topic }}</b> <small>{{ sec.start|clock }} · {{ sec.minutes }} min</small></button><span>{{ sec.note }}</span></li>
+          {% endfor %}
+        </ul>
+      </div>
+      {% endif %}
+    </div>
   </details>
   {% endif %}
 
@@ -61,6 +92,7 @@
   <section class="transcript" id="transcript">
     <div class="section-head" data-pagefind-ignore><h2>Transcript</h2><span class="count">Click a time to listen from there{% if s.reading_count %} · <span class="reading">tinted text</span> is Scripture being read{% endif %}</span></div>
     {% for p in s.paragraphs %}
+    {% if p.section %}<p class="section-mark" data-pagefind-ignore><a href="{{ base }}topics/{{ p.section.topic|topicslug }}/">{{ p.section.topic }}</a> <span>{{ p.section.note }}</span></p>{% endif %}
     <p id="t{{ p.t }}" data-t="{{ p.t }}"><button class="ts" data-t="{{ p.t }}" data-pagefind-ignore aria-label="Play from {{ p.t|clock }}">{{ p.t|clock }}</button>{{ p.html }}</p>
     {% endfor %}
     {% if s.transcript_note %}<p class="transcript-note" data-pagefind-ignore>[{{ s.transcript_note }}]</p>{% endif %}

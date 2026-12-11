@@ -1,4 +1,28 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on Matthew 13:1-9, Chad walks through the parable of the sower, showing that the gospel seed is good but hearts differ. The path, rocky ground, and thorns represent hardness, shallow commitment, and divided loyalty to the world's cares and riches. Chad calls listeners to move from the crowd to true discipleship, guard their hearts against the enemy, endure trials with joy, and pray to be good soil."
+ "summary": "In this sermon on Matthew 13:1-9, Chad walks through the parable of the sower, showing that the gospel seed is good but hearts differ. The path, rocky ground, and thorns represent hardness, shallow commitment, and divided loyalty to the world's cares and riches. Chad calls listeners to move from the crowd to true discipleship, guard their hearts against the enemy, endure trials with joy, and pray to be good soil.",
+ "topics": [
+  "Following Jesus",
+  "The Gospel"
+ ],
+ "sections": [
+  {
+   "topic": "Spiritual Warfare",
+   "start": 874,
+   "end": 1127,
+   "note": "Guard the gospel seed against the enemy's attacks"
+  },
+  {
+   "topic": "Suffering and Trials",
+   "start": 1265,
+   "end": 1776,
+   "note": "Trials expose shallow faith; joy and holiness over happiness"
+  },
+  {
+   "topic": "Money and Generosity",
+   "start": 1890,
+   "end": 2202,
+   "note": "Cares and riches choke the word; uproot the thorns"
+  }
+ ]
 }

@@ -1,4 +1,28 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on Matthew 12, Chad draws on Jesus' confrontations with the Pharisees to ask what is really in our hearts, since the heart eventually shows itself in what we say and do. The Pharisees twisted the Sabbath into a weapon and blasphemed the Spirit, while Jesus offers rest and His own righteousness. Chad calls listeners to stop trusting rule-keeping, repent of relying on their own strength, and be filled with the Spirit."
+ "summary": "In this sermon on Matthew 12, Chad draws on Jesus' confrontations with the Pharisees to ask what is really in our hearts, since the heart eventually shows itself in what we say and do. The Pharisees twisted the Sabbath into a weapon and blasphemed the Spirit, while Jesus offers rest and His own righteousness. Chad calls listeners to stop trusting rule-keeping, repent of relying on their own strength, and be filled with the Spirit.",
+ "topics": [
+  "Grace",
+  "The Holy Spirit"
+ ],
+ "sections": [
+  {
+   "topic": "Rest and Priorities",
+   "start": 290,
+   "end": 584,
+   "note": "Sabbath was God's gift of rest, twisted by Pharisees"
+  },
+  {
+   "topic": "Repentance",
+   "start": 914,
+   "end": 1102,
+   "note": "Do not just apologize; repent of self-effort and rest in Christ"
+  },
+  {
+   "topic": "Sin and Temptation",
+   "start": 1357,
+   "end": 1561,
+   "note": "Blasphemy against the Spirit and the searing of conscience"
+  }
+ ]
 }

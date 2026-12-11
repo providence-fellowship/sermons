@@ -1,4 +1,22 @@
 {
  "model": "claude-sonnet",
- "summary": "In this Palm Sunday sermon on Mark 11:1-11, Chris shows that Jesus entered Jerusalem humbly on a borrowed donkey, fulfilling Zechariah's prophecy, as a king who left His throne to die for His people. The crowd hailed Him but expected a different kingdom. Chris calls those who have not trusted Christ to repent and believe, and calls believers to take up their cross daily, live sacrificially in obedience to their King, and be found faithful."
+ "summary": "In this Palm Sunday sermon on Mark 11:1-11, Chris shows that Jesus entered Jerusalem humbly on a borrowed donkey, fulfilling Zechariah's prophecy, as a king who left His throne to die for His people. The crowd hailed Him but expected a different kingdom. Chris calls those who have not trusted Christ to repent and believe, and calls believers to take up their cross daily, live sacrificially in obedience to their King, and be found faithful.",
+ "topics": [
+  "Easter",
+  "Who Jesus Is"
+ ],
+ "sections": [
+  {
+   "topic": "The Gospel",
+   "start": 1687,
+   "end": 1953,
+   "note": "Jesus' kingdom, sin, hell, and the call to repent and believe"
+  },
+  {
+   "topic": "Following Jesus",
+   "start": 1953,
+   "end": 2203,
+   "note": "Living sacrificially in obedience to our King"
+  }
+ ]
 }

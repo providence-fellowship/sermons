@@ -1,4 +1,22 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on Matthew 24:1-14, Chad explains that Jesus speaks of the end times to prepare us, not to feed curiosity about signs and numbers. In a world of unrest we are always in the beginning of the end, so we must guard ourselves against false christs, refuse to fear wars and disasters, and trust that God is working all things for his glory. Chad calls listeners to stay close to the church, meditate on Christ, endure, and faithfully proclaim the gospel."
+ "summary": "In this sermon on Matthew 24:1-14, Chad explains that Jesus speaks of the end times to prepare us, not to feed curiosity about signs and numbers. In a world of unrest we are always in the beginning of the end, so we must guard ourselves against false christs, refuse to fear wars and disasters, and trust that God is working all things for his glory. Chad calls listeners to stay close to the church, meditate on Christ, endure, and faithfully proclaim the gospel.",
+ "topics": [
+  "Christ's Return",
+  "False Teaching"
+ ],
+ "sections": [
+  {
+   "topic": "Anxiety and Peace",
+   "start": 1042,
+   "end": 1427,
+   "note": "Do not be alarmed by wars; God's purposes bring peace"
+  },
+  {
+   "topic": "Suffering and Trials",
+   "start": 1795,
+   "end": 1983,
+   "note": "Following Jesus means suffering before glory"
+  }
+ ]
 }

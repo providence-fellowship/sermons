@@ -1,4 +1,22 @@
 {
  "model": "claude-sonnet",
- "summary": "In this Easter sermon on Acts 9:36-43, Chad shows that the greater resurrection story in Tabitha's account is the spiritual resurrection of every true disciple. Because we are spiritually dead and cannot earn right standing with God, our hope rests entirely in Christ, who died in our place and rose as victor over sin, death and Satan. Chad asks listeners whether they have themselves been resurrected to new life in Christ, and calls them to believe in him alone."
+ "summary": "In this Easter sermon on Acts 9:36-43, Chad shows that the greater resurrection story in Tabitha's account is the spiritual resurrection of every true disciple. Because we are spiritually dead and cannot earn right standing with God, our hope rests entirely in Christ, who died in our place and rose as victor over sin, death and Satan. Chad asks listeners whether they have themselves been resurrected to new life in Christ, and calls them to believe in him alone.",
+ "topics": [
+  "Resurrection",
+  "Easter"
+ ],
+ "sections": [
+  {
+   "topic": "The Cross",
+   "start": 664,
+   "end": 835,
+   "note": "Christ took God's wrath in our place and atoned for sin"
+  },
+  {
+   "topic": "Suffering and Trials",
+   "start": 1062,
+   "end": 1268,
+   "note": "Why bad things happen; resurrection promises something better"
+  }
+ ]
 }

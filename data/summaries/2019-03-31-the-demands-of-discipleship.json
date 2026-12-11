@@ -1,4 +1,22 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on Matthew 5:17-20, Chad shows that Jesus did not come to abolish the Law and the Prophets but to fulfill them. The demands of discipleship include taking all of God's Word seriously, refusing to relax or customize its commands, and teaching others to obey it as well. Chad calls listeners to be zealous in obedience, and he points out that Jesus himself supplies the righteousness that exceeds the Pharisees' for those who trust him."
+ "summary": "In this sermon on Matthew 5:17-20, Chad shows that Jesus did not come to abolish the Law and the Prophets but to fulfill them. The demands of discipleship include taking all of God's Word seriously, refusing to relax or customize its commands, and teaching others to obey it as well. Chad calls listeners to be zealous in obedience, and he points out that Jesus himself supplies the righteousness that exceeds the Pharisees' for those who trust him.",
+ "topics": [
+  "Following Jesus",
+  "The Bible"
+ ],
+ "sections": [
+  {
+   "topic": "Holiness",
+   "start": 865,
+   "end": 1051,
+   "note": "Law still stands; be zealous to obey, not excuse sin"
+  },
+  {
+   "topic": "The Gospel",
+   "start": 1944,
+   "end": 2091,
+   "note": "Christ's imputed righteousness meets the demands we cannot"
+  }
+ ]
 }

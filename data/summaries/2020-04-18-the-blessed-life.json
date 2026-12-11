@@ -1,4 +1,27 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on Psalm 1, Chad teaches that the truly blessed life comes from knowing God's Word. It keeps us from the counsel of the wicked, since we are made to be shaped by whatever influences us. It also makes us like a tree planted by streams of water, delighting in and meditating on Scripture. Chad calls listeners to guard what they watch and whom they befriend, to hunger for the Word, and to come to Christ, who knows his own."
+ "summary": "In this sermon on Psalm 1, Chad teaches that the truly blessed life comes from knowing God's Word. It keeps us from the counsel of the wicked, since we are made to be shaped by whatever influences us. It also makes us like a tree planted by streams of water, delighting in and meditating on Scripture. Chad calls listeners to guard what they watch and whom they befriend, to hunger for the Word, and to come to Christ, who knows his own.",
+ "topics": [
+  "The Bible"
+ ],
+ "sections": [
+  {
+   "topic": "Sin and Temptation",
+   "start": 1098,
+   "end": 1390,
+   "note": "Guarding against wicked influences: media and friendships"
+  },
+  {
+   "topic": "Judgment and Hell",
+   "start": 1925,
+   "end": 2109,
+   "note": "The wicked are like chaff, ending in judgment"
+  },
+  {
+   "topic": "The Gospel",
+   "start": 2501,
+   "end": 2642,
+   "note": "Jesus the living Word brings us to be known by God"
+  }
+ ]
 }

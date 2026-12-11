@@ -1,4 +1,34 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on 1 Corinthians 16:13-14, Chad closes the series by showing how Paul sums up the whole letter for a messy church: be watchful, stand firm in the faith, act like men, be strong, and do everything in love. He teaches that the Spirit and the truth of God are what sustain believers, so past failures do not decide where we end up. He calls listeners to watchfulness through prayer and humility, to firm roots in God's Word together with the church, and to love grounded in God's grace."
+ "summary": "In this sermon on 1 Corinthians 16:13-14, Chad closes the series by showing how Paul sums up the whole letter for a messy church: be watchful, stand firm in the faith, act like men, be strong, and do everything in love. He teaches that the Spirit and the truth of God are what sustain believers, so past failures do not decide where we end up. He calls listeners to watchfulness through prayer and humility, to firm roots in God's Word together with the church, and to love grounded in God's grace.",
+ "topics": [
+  "Endurance",
+  "Spiritual Growth"
+ ],
+ "sections": [
+  {
+   "topic": "The Bible",
+   "start": 1418,
+   "end": 1748,
+   "note": "Stand firm by anchoring faith in God's Word"
+  },
+  {
+   "topic": "Unity",
+   "start": 1748,
+   "end": 1895,
+   "note": "Standing firm is a team effort with God's people"
+  },
+  {
+   "topic": "Leadership",
+   "start": 2047,
+   "end": 2328,
+   "note": "Act like men: men called to lead home and church"
+  },
+  {
+   "topic": "Love for Others",
+   "start": 2489,
+   "end": 2731,
+   "note": "Do everything in love, not harshness, because of the gospel"
+  }
+ ]
 }

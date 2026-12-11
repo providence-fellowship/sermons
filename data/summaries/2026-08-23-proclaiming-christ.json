@@ -1,4 +1,21 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on Acts 13:4-12, Chad shows Paul and Barnabas, sent out by the Holy Spirit, proclaiming Christ on Cyprus and facing opposition from the false prophet Bar-Jesus. He calls listeners to share the gospel starting with the people already in their lives, to do it together, and to expect opposition. Chad encourages them to pray for boldness and trust the Spirit, who saves, rather than rely on themselves."
+ "summary": "In this sermon on Acts 13:4-12, Chad shows Paul and Barnabas, sent out by the Holy Spirit, proclaiming Christ on Cyprus and facing opposition from the false prophet Bar-Jesus. He calls listeners to share the gospel starting with the people already in their lives, to do it together, and to expect opposition. Chad encourages them to pray for boldness and trust the Spirit, who saves, rather than rely on themselves.",
+ "topics": [
+  "Sharing the Gospel"
+ ],
+ "sections": [
+  {
+   "topic": "False Teaching",
+   "start": 1051,
+   "end": 1445,
+   "note": "Bar-Jesus the magician; occult dangers and guarding with Scripture"
+  },
+  {
+   "topic": "Spiritual Warfare",
+   "start": 1445,
+   "end": 1616,
+   "note": "Our enemy is not people but spiritual forces"
+  }
+ ]
 }

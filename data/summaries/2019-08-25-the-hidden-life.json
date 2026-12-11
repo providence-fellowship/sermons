@@ -1,4 +1,21 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on Matthew 6:1-8, Chad shows Jesus warning against practicing righteousness to be seen by others, in giving and in prayer. Hollow praise from people is a fading reward, while the Father rewards what is done in secret. Chad calls listeners to give and help others so that God is glorified, to pray in humble dependence without show, and to rest in the righteousness of Jesus rather than their own."
+ "summary": "In this sermon on Matthew 6:1-8, Chad shows Jesus warning against practicing righteousness to be seen by others, in giving and in prayer. Hollow praise from people is a fading reward, while the Father rewards what is done in secret. Chad calls listeners to give and help others so that God is glorified, to pray in humble dependence without show, and to rest in the righteousness of Jesus rather than their own.",
+ "topics": [
+  "Humility"
+ ],
+ "sections": [
+  {
+   "topic": "Money and Generosity",
+   "start": 345,
+   "end": 1069,
+   "note": "Giving to the needy in secret, not for praise"
+  },
+  {
+   "topic": "Prayer",
+   "start": 1069,
+   "end": 1734,
+   "note": "Pray humbly in secret; God hears the lowly"
+  }
+ ]
 }

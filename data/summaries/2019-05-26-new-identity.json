@@ -1,4 +1,22 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on Ephesians 2:1-10, Chad shows how Paul contrasts the kingdom of man, where we are spiritually dead and under wrath, with the kingdom of God, where God makes us alive with Christ by grace. Our new identity comes from being united with Jesus in His death and resurrection, and it is a gift, not something earned. Chad calls listeners to know Christ personally and to live out that identity through good works and love for others, proclaiming the gospel in word and deed."
+ "summary": "In this sermon on Ephesians 2:1-10, Chad shows how Paul contrasts the kingdom of man, where we are spiritually dead and under wrath, with the kingdom of God, where God makes us alive with Christ by grace. Our new identity comes from being united with Jesus in His death and resurrection, and it is a gift, not something earned. Chad calls listeners to know Christ personally and to live out that identity through good works and love for others, proclaiming the gospel in word and deed.",
+ "topics": [
+  "Grace",
+  "The Gospel"
+ ],
+ "sections": [
+  {
+   "topic": "Sin and Temptation",
+   "start": 426,
+   "end": 686,
+   "note": "Humanity without God: spiritually dead, under Satan and wrath"
+  },
+  {
+   "topic": "Love for Others",
+   "start": 1571,
+   "end": 2051,
+   "note": "Saved by grace for good works and mercy ministry"
+  }
+ ]
 }

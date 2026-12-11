@@ -1,4 +1,28 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on Acts 3:11-26, Chase shows Peter responding to the healing of the lame man by telling the crowd to look up to the risen Jesus rather than gaze at the apostles. Chase calls listeners to give God the glory when he uses them, to rejoice rather than envy when he works through others, and to look at Christ crucified until broken over sin. He urges them to repent, receive forgiveness and refreshing, and point others to Jesus."
+ "summary": "In this sermon on Acts 3:11-26, Chase shows Peter responding to the healing of the lame man by telling the crowd to look up to the risen Jesus rather than gaze at the apostles. Chase calls listeners to give God the glory when he uses them, to rejoice rather than envy when he works through others, and to look at Christ crucified until broken over sin. He urges them to repent, receive forgiveness and refreshing, and point others to Jesus.",
+ "topics": [
+  "God's Greatness",
+  "Humility"
+ ],
+ "sections": [
+  {
+   "topic": "Sharing the Gospel",
+   "start": 615,
+   "end": 980,
+   "note": "God uses ordinary means and weak vessels in witness"
+  },
+  {
+   "topic": "Repentance",
+   "start": 1563,
+   "end": 1928,
+   "note": "Look at the cross, be broken, repent and return"
+  },
+  {
+   "topic": "Hope",
+   "start": 1928,
+   "end": 2196,
+   "note": "Times of refreshing now and Christ's return restoring all things"
+  }
+ ]
 }

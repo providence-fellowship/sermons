@@ -1,4 +1,22 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on Matthew 14:13-21, Chad shows Jesus feeding the five thousand as a picture of his compassion toward undeserving sinners and his ability to meet every need. He urges listeners to run to Christ in their sin rather than hide in shame, and to show the same compassion to others. Chad also calls the church to look to Jesus for provision and to carry the gospel into desolate places."
+ "summary": "In this sermon on Matthew 14:13-21, Chad shows Jesus feeding the five thousand as a picture of his compassion toward undeserving sinners and his ability to meet every need. He urges listeners to run to Christ in their sin rather than hide in shame, and to show the same compassion to others. Chad also calls the church to look to Jesus for provision and to carry the gospel into desolate places.",
+ "topics": [
+  "God's Love and Mercy",
+  "Sharing the Gospel"
+ ],
+ "sections": [
+  {
+   "topic": "Grace",
+   "start": 948,
+   "end": 1473,
+   "note": "Run to Jesus with sin; his compassion for undeserving sinners"
+  },
+  {
+   "topic": "Love for Others",
+   "start": 1270,
+   "end": 1323,
+   "note": "Showing Christ's compassion to children, coworkers and others"
+  }
+ ]
 }

@@ -1,4 +1,22 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on Philippians 3:1, Chad explains why Paul writes \"the same things\" and why mature disciples need to be reminded of truths they already know. We forget because we are sinful, because we are less steadfast than we think, and because we are frail. Chad calls listeners to humility and to regularly hear and abide in God's Word, prayer, communion and baptism, since these ordinary means of grace keep us safe."
+ "summary": "In this sermon on Philippians 3:1, Chad explains why Paul writes \"the same things\" and why mature disciples need to be reminded of truths they already know. We forget because we are sinful, because we are less steadfast than we think, and because we are frail. Chad calls listeners to humility and to regularly hear and abide in God's Word, prayer, communion and baptism, since these ordinary means of grace keep us safe.",
+ "topics": [
+  "The Bible",
+  "Spiritual Growth"
+ ],
+ "sections": [
+  {
+   "topic": "Sin and Temptation",
+   "start": 537,
+   "end": 888,
+   "note": "We forget because our sinful nature still wars against us"
+  },
+  {
+   "topic": "Baptism and the Lord's Supper",
+   "start": 1667,
+   "end": 1807,
+   "note": "The ordinary means of grace: Word, prayer, communion, baptism"
+  }
+ ]
 }

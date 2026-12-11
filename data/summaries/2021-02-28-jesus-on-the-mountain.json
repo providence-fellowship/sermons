@@ -1,4 +1,22 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on Matthew 17:1-13, Chad shows that the Christian life is not always a mountaintop, yet Jesus on the mountain speaks to us in our discouragement. Jesus is the greater Elijah who turns hearts to God, and the greater mediator who takes away fear and brings us into God's presence. Chad urges listeners to look up to Jesus, heed him, and keep looking to the cross."
+ "summary": "In this sermon on Matthew 17:1-13, Chad shows that the Christian life is not always a mountaintop, yet Jesus on the mountain speaks to us in our discouragement. Jesus is the greater Elijah who turns hearts to God, and the greater mediator who takes away fear and brings us into God's presence. Chad urges listeners to look up to Jesus, heed him, and keep looking to the cross.",
+ "topics": [
+  "Who Jesus Is",
+  "Suffering and Trials"
+ ],
+ "sections": [
+  {
+   "topic": "God's Greatness",
+   "start": 1442,
+   "end": 1701,
+   "note": "Terror before God's holiness at Sinai and the mountain"
+  },
+  {
+   "topic": "The Cross",
+   "start": 1701,
+   "end": 1908,
+   "note": "Jesus as mediator who opens access to God"
+  }
+ ]
 }

@@ -1,4 +1,22 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on 1 Corinthians 8, Chad teaches that knowledge without love puffs up, while knowing God and being known by him is the true treasure. Paul calls those with greater understanding to bear patiently with weaker consciences and not wound a brother for whom Christ died. Chad encourages listeners to treasure and share the gospel, keep growing in truth, and let growth in knowledge produce humility and love for others in the church."
+ "summary": "In this sermon on 1 Corinthians 8, Chad teaches that knowledge without love puffs up, while knowing God and being known by him is the true treasure. Paul calls those with greater understanding to bear patiently with weaker consciences and not wound a brother for whom Christ died. Chad encourages listeners to treasure and share the gospel, keep growing in truth, and let growth in knowledge produce humility and love for others in the church.",
+ "topics": [
+  "Love for Others",
+  "Humility"
+ ],
+ "sections": [
+  {
+   "topic": "Seeking God",
+   "start": 476,
+   "end": 714,
+   "note": "Knowing God personally versus merely knowing about him"
+  },
+  {
+   "topic": "The Gospel",
+   "start": 1263,
+   "end": 1453,
+   "note": "Saving knowledge of the gospel sets us free"
+  }
+ ]
 }

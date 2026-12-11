@@ -1,4 +1,22 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on Psalm 133, Chad shows that life together among God's people is as sacred as the anointing oil poured on Aaron and as nurturing as the dew falling on Zion. Sin broke our unity with God and with one another, but Jesus restored the gift of true fellowship. Chad calls listeners to treasure the church, to stay in the messiness of community, and to grow in Christ together rather than alone."
+ "summary": "In this sermon on Psalm 133, Chad shows that life together among God's people is as sacred as the anointing oil poured on Aaron and as nurturing as the dew falling on Zion. Sin broke our unity with God and with one another, but Jesus restored the gift of true fellowship. Chad calls listeners to treasure the church, to stay in the messiness of community, and to grow in Christ together rather than alone.",
+ "topics": [
+  "Unity",
+  "The Local Church"
+ ],
+ "sections": [
+  {
+   "topic": "Sin and Temptation",
+   "start": 658,
+   "end": 1159,
+   "note": "The fall broke unity with God and one another"
+  },
+  {
+   "topic": "Spiritual Growth",
+   "start": 1592,
+   "end": 1884,
+   "note": "Life together in the church nurtures and sanctifies believers"
+  }
+ ]
 }

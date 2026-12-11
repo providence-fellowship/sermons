@@ -1,4 +1,16 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on Romans 5:18, Chase shows that Adam's one transgression brought condemnation on all people, and that this is the bad news needed to grasp the good news. By contrast, Christ's one act of righteousness brings justification and life to all who are in him. We are called to believe, without trusting our own works, that being in Christ is our righteousness and our security."
+ "summary": "In this sermon on Romans 5:18, Chase shows that Adam's one transgression brought condemnation on all people, and that this is the bad news needed to grasp the good news. By contrast, Christ's one act of righteousness brings justification and life to all who are in him. We are called to believe, without trusting our own works, that being in Christ is our righteousness and our security.",
+ "topics": [
+  "Sin and Temptation",
+  "The Gospel"
+ ],
+ "sections": [
+  {
+   "topic": "Assurance of Salvation",
+   "start": 1645,
+   "end": 2018,
+   "note": "Security in Christ as our head, not our performance"
+  }
+ ]
 }

@@ -1,4 +1,22 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on Hebrews 13:5-6, Chad warns that it is the love of money, not money itself, that ruins us: it makes us idolaters, dulls our longing for heaven, saps our dependence on God, and hardens us against generosity. He calls listeners to live with loose hands and be content, since contentment is both commanded and possible by the Spirit. God's promise never to leave us is the greatest wealth we have."
+ "summary": "In this sermon on Hebrews 13:5-6, Chad warns that it is the love of money, not money itself, that ruins us: it makes us idolaters, dulls our longing for heaven, saps our dependence on God, and hardens us against generosity. He calls listeners to live with loose hands and be content, since contentment is both commanded and possible by the Spirit. God's promise never to leave us is the greatest wealth we have.",
+ "topics": [
+  "Money and Generosity",
+  "Contentment"
+ ],
+ "sections": [
+  {
+   "topic": "Sin and Temptation",
+   "start": 514,
+   "end": 1112,
+   "note": "Covetousness as idolatry; nothing in this world satisfies"
+  },
+  {
+   "topic": "Heaven",
+   "start": 1112,
+   "end": 1560,
+   "note": "Love of money dulls longing for our heavenly home"
+  }
+ ]
 }

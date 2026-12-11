@@ -11,11 +11,14 @@ import argparse
 import json
 import os
 import sys
+import re
 import time
 import urllib.error
 import urllib.request
 
 from . import DATA, ROOT, TRANSCRIPT_DIR
+from . import topics
+from .build import clock, paragraphs
 from .sync import load_sermons, write_json
 
 SUMMARY_DIR = DATA / "summaries"
@@ -40,7 +43,8 @@ devotion.
 Rules: use only what is in the transcript; do not add doctrine, quotes or details the \
 preacher did not say. Refer to the preacher by first name only (for example "Chad" or \
 "Chris"), and never use a title such as Pastor, Elder, Brother or Dr. Skip announcements, \
-greetings and prayers. Output the summary only, with no heading or quotes."""
+greetings and prayers. Output the summary with no heading or quotes, then a blank line, \
+then the tags described below."""
 
 
 def api_key() -> str:
@@ -58,16 +62,33 @@ def api_key() -> str:
 
 
 def sermon_prompt(sermon: dict, segments: list[list]) -> str:
+    """The sermon as shown to the model: details, then the transcript with a time marker on
+    each paragraph (the same paragraphs the site shows)."""
+    body = "\n".join(
+        f"[{clock(p['t'])}] " + " ".join(segments[i][2] for i in p["segs"]) for p in paragraphs(segments)
+    )
     return (
         f"Title: {sermon['title']}\nSpeaker: {sermon['speaker'] or 'unknown'}\n"
-        f"Passage: {sermon['passage'] or 'not given'}\n\nTranscript:\n"
-        + " ".join(s[2] for s in segments)
+        f"Passage: {sermon['passage'] or 'not given'}\n"
+        f"Length: {clock(sermon['duration'] or 0)}\n\nTranscript:\n{body}"
     )
+
+
+def system_text() -> str:
+    return f"{INSTRUCTIONS}\n\n{topics.RULES}\n\nTopics:\n{topics.listing()}"
+
+
+def split_tags(text: str) -> tuple[str, str]:
+    """Separate the summary from the tag lines that follow it."""
+    match = re.search(r"^\s*[-*]*\s*\**(main|section|new topic)\**\s*:", text, flags=re.I | re.M)
+    if not match:
+        return text.strip(), ""
+    return text[: match.start()].strip(), text[match.start() :]
 
 
 def generate(model: str, key: str, prompt: str) -> str:
     body = {
-        "systemInstruction": {"parts": [{"text": INSTRUCTIONS}]},
+        "systemInstruction": {"parts": [{"text": system_text()}]},
         "contents": [{"role": "user", "parts": [{"text": prompt}]}],
         "generationConfig": {"temperature": 0.3},
     }
@@ -129,14 +150,17 @@ def main() -> None:
     for sermon in todo:
         segments = json.loads((TRANSCRIPT_DIR / f"{sermon['id']}.json").read_text(encoding="utf-8"))["segments"]
         try:
-            summary = generate(args.model, key, sermon_prompt(sermon, segments))
+            text = generate(args.model, key, sermon_prompt(sermon, segments))
         except Exception as exc:
             failures += 1
             print(f"FAILED {sermon['id']}: {exc}", flush=True)
             continue
-        print(f"{sermon['id']}:\n  {summary}", flush=True)
+        summary, tag_text = split_tags(text)
+        print(f"{sermon['id']}:\n  {summary}\n{tag_text}", flush=True)
         if summary and not args.dry_run:
-            write_json(SUMMARY_DIR / f"{sermon['id']}.json", {"model": args.model, "summary": summary})
+            starts = [p["t"] for p in paragraphs(segments)]
+            record = {"model": args.model, "summary": summary, **topics.tags_from_output(tag_text, starts)}
+            write_json(SUMMARY_DIR / f"{sermon['id']}.json", record)
         time.sleep(4)  # stay well under free-tier per-minute limits
     sys.exit(1 if failures else 0)
 

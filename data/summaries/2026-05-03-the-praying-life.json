@@ -1,4 +1,27 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on Acts 10:9, Chad uses Peter praying alone on the rooftop to show that prayer is vital religion, a desire for God, rather than religious expectation. He warns that self-reliance, anxiety, fear and idols crowd out prayer. He calls listeners to fight for a prayer life through set times, the ACTS pattern, praying as a family, and praying with God's people."
+ "summary": "In this sermon on Acts 10:9, Chad uses Peter praying alone on the rooftop to show that prayer is vital religion, a desire for God, rather than religious expectation. He warns that self-reliance, anxiety, fear and idols crowd out prayer. He calls listeners to fight for a prayer life through set times, the ACTS pattern, praying as a family, and praying with God's people.",
+ "topics": [
+  "Prayer"
+ ],
+ "sections": [
+  {
+   "topic": "Rest and Priorities",
+   "start": 432,
+   "end": 824,
+   "note": "Busyness and prayerlessness; Peter and Jesus made time for prayer"
+  },
+  {
+   "topic": "Anxiety and Peace",
+   "start": 1159,
+   "end": 1290,
+   "note": "Anxiety and fear are anti-prayer; cast your cares on God"
+  },
+  {
+   "topic": "Seeking God",
+   "start": 1322,
+   "end": 1495,
+   "note": "Nothing compares to knowing the Lord; idols and weights"
+  }
+ ]
 }

@@ -1,4 +1,28 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on Psalm 103:1-5, Chad explains that blessing the Lord means wholehearted praise overflowing from a soul that remembers what God has done. Christ, our great high priest, has taken away all our iniquity once for all, redeemed us from death, crowned us with love and mercy, and satisfies and renews us. Chad calls listeners to stop doubting the finished work of Jesus and to respond with genuine thanks and praise."
+ "summary": "In this sermon on Psalm 103:1-5, Chad explains that blessing the Lord means wholehearted praise overflowing from a soul that remembers what God has done. Christ, our great high priest, has taken away all our iniquity once for all, redeemed us from death, crowned us with love and mercy, and satisfies and renews us. Chad calls listeners to stop doubting the finished work of Jesus and to respond with genuine thanks and praise.",
+ "topics": [
+  "Worship",
+  "God's Love and Mercy"
+ ],
+ "sections": [
+  {
+   "topic": "Fear of the Lord",
+   "start": 390,
+   "end": 728,
+   "note": "God's holiness and why unworthy sinners cannot approach him"
+  },
+  {
+   "topic": "The Cross",
+   "start": 757,
+   "end": 1280,
+   "note": "Christ our high priest took away all iniquity once for all"
+  },
+  {
+   "topic": "Contentment",
+   "start": 1621,
+   "end": 2007,
+   "note": "God satisfies the soul beyond circumstances and a failing body"
+  }
+ ]
 }

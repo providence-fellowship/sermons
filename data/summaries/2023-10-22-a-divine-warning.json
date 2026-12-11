@@ -1,4 +1,22 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on Revelation 14:6-13, Chad shows that the angels' message is a divine warning of coming judgment, given so that it would be heeded. He calls believers to endure in the fear of the Lord, to resist godlessness and false kings, and to proclaim the gospel, including the reality of hell, out of love for others. The endurance of the saints ends in eternal rest in Jesus."
+ "summary": "In this sermon on Revelation 14:6-13, Chad shows that the angels' message is a divine warning of coming judgment, given so that it would be heeded. He calls believers to endure in the fear of the Lord, to resist godlessness and false kings, and to proclaim the gospel, including the reality of hell, out of love for others. The endurance of the saints ends in eternal rest in Jesus.",
+ "topics": [
+  "Judgment and Hell",
+  "Fear of the Lord"
+ ],
+ "sections": [
+  {
+   "topic": "Sharing the Gospel",
+   "start": 1261,
+   "end": 1401,
+   "note": "Fearing people silences evangelism; tell others how Jesus saved you"
+  },
+  {
+   "topic": "Endurance",
+   "start": 2114,
+   "end": 2217,
+   "note": "Call to endure as saints toward eternal rest"
+  }
+ ]
 }

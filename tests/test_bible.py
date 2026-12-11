@@ -94,3 +94,10 @@ def test_description_summary():
     assert got["speaker"] == "Chris Price"
     assert got["passage"] == "1 Kings 19:1-18"
     assert got["summary"].startswith("In this sermon on 1 Kings 19")
+
+
+def test_period_between_chapter_and_verse():
+    # Whisper often writes a period where a colon belongs.
+    assert [r.label for r in find_refs("as John 3.16 says, and Romans 8.34 too.")] == ["John 3:16", "Romans 8:34"]
+    assert [r.label for r in find_refs("We read Acts 2. 16 people came.")] == ["Acts 2"]
+    assert [r.label for r in find_refs("Look at Psalm 107.9-10 with me")] == ["Psalm 107:9-10"]

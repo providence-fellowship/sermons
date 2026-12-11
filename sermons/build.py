@@ -16,8 +16,9 @@ from jinja2 import Environment, FileSystemLoader, select_autoescape
 from markupsafe import Markup, escape
 
 from . import CHURCH_NAME, CHURCH_URL, DATA, ROOT, SITE_TITLE, SPOTIFY_SHOW_URL, TRANSCRIPT_DIR
-from .bible import BOOK_NAMES, CHAPTERS, TESTAMENT, Ref, find_refs, slug
+from .bible import BOOK_NAMES, CHAPTERS, TESTAMENT, Ref, book_aliases, find_refs, slug
 from .readings import bible, find_readings
+from . import topics
 from .sync import load_sermons
 
 HERE = Path(__file__).parent
@@ -154,7 +155,10 @@ def esv_url(ref: Ref) -> str:
 
 def load() -> list[dict]:
     sermons = sorted(load_sermons(), key=lambda s: s["published"], reverse=True)
+    valid_topics = set(topics.names())
+    synonyms = topics.synonyms()
     for s in sermons:
+        s["topics"], s["sections"], s["topic_synonyms"] = [], [], []
         s["year"] = s["date"][:4]
         s["date_long"] = long_date(s["date"])
         d = date.fromisoformat(s["date"])
@@ -165,7 +169,14 @@ def load() -> list[dict]:
         path = TRANSCRIPT_DIR / f"{s['id']}.json"
         generated = DATA / "summaries" / f"{s['id']}.json"
         if generated.exists():
-            s["summary"] = json.loads(generated.read_text(encoding="utf-8"))["summary"]
+            stored = json.loads(generated.read_text(encoding="utf-8"))
+            s["summary"] = stored["summary"]
+            s["topics"] = [t for t in stored.get("topics", []) if t in valid_topics]
+            s["sections"] = [
+                {**sec, "minutes": max(1, round((sec["end"] - sec["start"]) / 60))}
+                for sec in stored.get("sections", [])
+                if sec["topic"] in valid_topics and sec["topic"] not in s["topics"]
+            ]
         s["paragraphs"], s["mentions"], s["reading_count"] = [], [], 0
         s["passage_text"] = passage_text(s["passage_refs"])
         s["passage_verses"] = sum(len(b["verses"]) for b in s["passage_text"])
@@ -175,7 +186,10 @@ def load() -> list[dict]:
             readings = find_readings(segments, s["passage_refs"] + [r for r, _ in spoken])
             s["reading_count"] = len(readings)
             s["paragraphs"] = paragraphs(segments)
+            s["topic_synonyms"] = [w for t in s["topics"] for w in synonyms.get(t, [])]
+            starts = {sec["start"]: sec for sec in s["sections"]}
             for p in s["paragraphs"]:
+                p["section"] = starts.get(p["t"])
                 p["html"] = paragraph_html(p["segs"], segments, readings)
             # Collapse repeats: one entry per distinct reference, first time it's heard.
             seen: dict[str, dict] = {}
@@ -217,6 +231,36 @@ def scripture_index(sermons: list[dict]) -> dict:
     return index
 
 
+def chapter_refs(entry: dict) -> dict:
+    """One book's references in the compact form search uses: for each chapter, the sermons
+    preached from it and the ones that mention it, each with the verses covered in that
+    chapter ([first, last]; the whole chapter is [1, 999])."""
+
+    def span(ref: Ref, chapter: int) -> list[int]:
+        if ref.verse is None:
+            return [1, 999]
+        last_chapter = ref.end_chapter or ref.chapter
+        lo = ref.verse if ref.chapter == chapter else 1
+        hi = (ref.end_verse or ref.verse) if last_chapter == chapter else 999
+        return [lo, hi]
+
+    def who(s: dict) -> dict:
+        return {"id": s["id"], "title": s["title"], "date": s["date_long"], "speaker": s["speaker"]}
+
+    out = {}
+    for n, ch in entry["chapters"].items():
+        out[n] = {
+            "preached": [{**who(e["sermon"]), "label": e["ref"].label, "v": span(e["ref"], n)} for e in ch["primary"]],
+            "mentioned": [
+                {**who(e["sermon"]), "label": m["ref"].label, "v": span(m["ref"], n), "t": m["t"]}
+                for e in ch["mentions"]
+                for m in e["items"]
+                if n in m["ref"].chapters
+            ],
+        }
+    return out
+
+
 def build(base: str, run_pagefind: bool = True) -> None:
     base = "/" + base.strip("/") + "/" if base.strip("/") else "/"
     env = Environment(
@@ -227,6 +271,7 @@ def build(base: str, run_pagefind: bool = True) -> None:
     )
     env.filters["clock"] = clock
     env.filters["bookslug"] = slug
+    env.filters["topicslug"] = topics.topic_slug
     env.globals.update(
         base=base,
         site_title=SITE_TITLE,
@@ -259,6 +304,34 @@ def build(base: str, run_pagefind: bool = True) -> None:
             speakers[s["speaker"]].append(s)
     speaker_list = sorted(speakers.items(), key=lambda kv: (-len(kv[1]), kv[0]))
 
+    by_topic: dict[str, list] = defaultdict(list)
+    for s in sermons:
+        for t in s["topics"]:
+            by_topic[t].append(s)
+    parts: dict[str, list] = defaultdict(list)
+    for s in sermons:
+        for sec in s["sections"]:
+            parts[sec["topic"]].append({"sermon": s, **sec})
+    groups = [
+        {
+            "name": g["group"],
+            "topics": [
+                {
+                    "name": t["name"],
+                    "about": t.get("about", ""),
+                    "synonyms": t.get("synonyms", []),
+                    "slug": topics.topic_slug(t["name"]),
+                    "sermons": by_topic[t["name"]],
+                    "parts": parts[t["name"]],
+                }
+                for t in g["topics"]
+                if by_topic[t["name"]] or parts[t["name"]]
+            ],
+        }
+        for g in topics.groups()
+    ]
+    groups = [g for g in groups if g["topics"]]
+
     book_stats = []
     for name in BOOK_NAMES:
         entry = index[name]
@@ -281,10 +354,33 @@ def build(base: str, run_pagefind: bool = True) -> None:
         total=len(sermons),
         transcribed=transcribed,
         first_year=min(years),
+        book_aliases={alias.lower(): [name, slug(name)] for alias, name in book_aliases().items()},
+        topic_index=[
+            {
+                "name": t["name"],
+                "about": t["about"],
+                "synonyms": t["synonyms"],
+                "url": f"topics/{t['slug']}/",
+                "sermons": len(t["sermons"]),
+                "sections": len(t["parts"]),
+            }
+            for g in groups
+            for t in g["topics"]
+        ],
     )
     render("all.html", "all/index.html", years=sorted(years.items(), reverse=True), total=len(sermons))
     render("speakers.html", "speakers/index.html", speakers=speaker_list)
     render("scripture.html", "scripture/index.html", books=book_stats)
+    render(
+        "topics.html",
+        "topics/index.html",
+        groups=groups,
+        tagged=sum(bool(s["topics"]) for s in sermons),
+        total=len(sermons),
+    )
+    for g in groups:
+        for t in g["topics"]:
+            render("topic.html", f"topics/{t['slug']}/index.html", t=t, group=g["name"])
     for i, s in enumerate(sermons):
         render(
             "sermon.html",
@@ -308,6 +404,12 @@ def build(base: str, run_pagefind: bool = True) -> None:
             chapters=chapters,
             chapter_word="Psalm" if name == "Psalms" else "Chapter",
         )
+    # One file per book of who preached from or mentioned each chapter, fetched when someone
+    # searches for a reference like "Matthew 12" or "John 1:23".
+    for name in BOOK_NAMES:
+        path = DIST / "refs" / f"{slug(name)}.json"
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(json.dumps(chapter_refs(index[name]), ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     # One small file per chapter, fetched when a reader opens a passage.
     for name, chapters in bible("bsb").items():
         folder = DIST / "bible" / slug(name)

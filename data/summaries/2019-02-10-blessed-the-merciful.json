@@ -1,4 +1,33 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on Matthew 5:7, Chad defines mercy as costly compassion that acts for the good of others, and shows it must be extended to family, to the church, to strangers and even to enemies, as Jonah failed to do toward Nineveh. Because Christ showed mercy to us undeservedly and sealed it with His blood, we can be sure of receiving mercy. Chad calls listeners to show that mercy now, pairing practical care with the gospel."
+ "summary": "In this sermon on Matthew 5:7, Chad defines mercy as costly compassion that acts for the good of others, and shows it must be extended to family, to the church, to strangers and even to enemies, as Jonah failed to do toward Nineveh. Because Christ showed mercy to us undeservedly and sealed it with His blood, we can be sure of receiving mercy. Chad calls listeners to show that mercy now, pairing practical care with the gospel.",
+ "topics": [
+  "Love for Others"
+ ],
+ "sections": [
+  {
+   "topic": "Family and Parenting",
+   "start": 369,
+   "end": 577,
+   "note": "Showing compassion first within marriage and family"
+  },
+  {
+   "topic": "The Local Church",
+   "start": 577,
+   "end": 821,
+   "note": "The church as spiritual family showing mercy to one another"
+  },
+  {
+   "topic": "Sharing the Gospel",
+   "start": 821,
+   "end": 1058,
+   "note": "Mercy ministry that cares for souls and preaches the gospel"
+  },
+  {
+   "topic": "Forgiveness and Conflict",
+   "start": 1462,
+   "end": 1908,
+   "note": "Showing mercy to enemies, as Christ did for us"
+  }
+ ]
 }

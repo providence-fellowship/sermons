@@ -1,4 +1,28 @@
 {
  "model": "claude-sonnet",
- "summary": "In this Christmas sermon on John 3:16, Chad says the point of Christmas is God's love, and he gives two proofs of it. God gave His one and only Son, the Lord Jesus, whom the Father was pleased to crush so that sinners could be redeemed. And God asks nothing of us but simple faith, a free gift received by those who give up their own life. Chad urges listeners to receive that love before Christ returns."
+ "summary": "In this Christmas sermon on John 3:16, Chad says the point of Christmas is God's love, and he gives two proofs of it. God gave His one and only Son, the Lord Jesus, whom the Father was pleased to crush so that sinners could be redeemed. And God asks nothing of us but simple faith, a free gift received by those who give up their own life. Chad urges listeners to receive that love before Christ returns.",
+ "topics": [
+  "God's Love and Mercy",
+  "Christmas"
+ ],
+ "sections": [
+  {
+   "topic": "Who Jesus Is",
+   "start": 242,
+   "end": 557,
+   "note": "God gave his one and only Son, fully God and man"
+  },
+  {
+   "topic": "The Cross",
+   "start": 557,
+   "end": 753,
+   "note": "The Father's pleasure in crushing the Son to produce a people"
+  },
+  {
+   "topic": "Grace",
+   "start": 753,
+   "end": 1133,
+   "note": "Salvation is free, received by faith alone, not earned"
+  }
+ ]
 }

@@ -1,4 +1,28 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on Matthew 5:5, Chad explains that meekness is the strength to treat people gently when they deserve otherwise, flowing from being poor in spirit and modeled by Jesus. The meek receive what they do not deserve and never get what they do, and they will inherit the earth in the kingdom to come. Chad calls listeners to forgive and repay evil with good, to wait patiently on God, and to die daily to pride."
+ "summary": "In this sermon on Matthew 5:5, Chad explains that meekness is the strength to treat people gently when they deserve otherwise, flowing from being poor in spirit and modeled by Jesus. The meek receive what they do not deserve and never get what they do, and they will inherit the earth in the kingdom to come. Chad calls listeners to forgive and repay evil with good, to wait patiently on God, and to die daily to pride.",
+ "topics": [
+  "Humility",
+  "Forgiveness and Conflict"
+ ],
+ "sections": [
+  {
+   "topic": "Who Jesus Is",
+   "start": 342,
+   "end": 548,
+   "note": "Jesus the gentle Messiah foretold in Zechariah"
+  },
+  {
+   "topic": "Heaven",
+   "start": 1190,
+   "end": 1353,
+   "note": "The meek inherit the new earth, the kingdom fully come"
+  },
+  {
+   "topic": "Endurance",
+   "start": 1353,
+   "end": 1503,
+   "note": "Waiting patiently on God while the wicked seem to prosper"
+  }
+ ]
 }

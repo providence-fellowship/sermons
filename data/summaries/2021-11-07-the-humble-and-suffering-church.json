@@ -1,4 +1,28 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on 1 Corinthians 4:1-17, Chad shows Paul closing his appeal against division by calling leaders and members to be faithful stewards who seek only the Lord's approval. This takes Christ-like humility, which neither cares about others' opinions nor judges others with finality. Chad also warns that following Jesus brings the world's disapproval and suffering, which the church bears together. He urges listeners to walk well with others by walking with Jesus."
+ "summary": "In this sermon on 1 Corinthians 4:1-17, Chad shows Paul closing his appeal against division by calling leaders and members to be faithful stewards who seek only the Lord's approval. This takes Christ-like humility, which neither cares about others' opinions nor judges others with finality. Chad also warns that following Jesus brings the world's disapproval and suffering, which the church bears together. He urges listeners to walk well with others by walking with Jesus.",
+ "topics": [
+  "Humility",
+  "Suffering and Trials"
+ ],
+ "sections": [
+  {
+   "topic": "Leadership",
+   "start": 295,
+   "end": 581,
+   "note": "Apostles as faithful stewards and servants of Christ"
+  },
+  {
+   "topic": "Unity",
+   "start": 1068,
+   "end": 1324,
+   "note": "Stop judging and tearing down; seek unity in Christ"
+  },
+  {
+   "topic": "Persecution",
+   "start": 1561,
+   "end": 2068,
+   "note": "Expect the world's disapproval; apostles' suffering and the cross before glory"
+  }
+ ]
 }

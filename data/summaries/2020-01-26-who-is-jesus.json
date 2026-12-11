@@ -1,4 +1,22 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on Matthew 9:1-8, Chad asks the question on which everything hinges: who is Jesus to you? By forgiving the paralytic and then healing him, Jesus shows He is God with authority to forgive sins, which cost Him His blood, and He redeems both body and soul. Chad calls listeners to rely on Jesus alone to save them, to keep returning to the gospel, and to share this good news with others."
+ "summary": "In this sermon on Matthew 9:1-8, Chad asks the question on which everything hinges: who is Jesus to you? By forgiving the paralytic and then healing him, Jesus shows He is God with authority to forgive sins, which cost Him His blood, and He redeems both body and soul. Chad calls listeners to rely on Jesus alone to save them, to keep returning to the gospel, and to share this good news with others.",
+ "topics": [
+  "Who Jesus Is",
+  "The Gospel"
+ ],
+ "sections": [
+  {
+   "topic": "The Cross",
+   "start": 587,
+   "end": 785,
+   "note": "Forgiveness cost Jesus his blood; only God could do it"
+  },
+  {
+   "topic": "Resurrection",
+   "start": 1369,
+   "end": 1811,
+   "note": "Christ redeems body and soul; hope of bodily resurrection"
+  }
+ ]
 }

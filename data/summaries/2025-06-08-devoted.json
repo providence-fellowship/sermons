@@ -1,4 +1,28 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on Acts 2:42-47, Chad shows that devotion is the natural result of the Spirit's conviction, as the early church continually devoted themselves to the apostles' teaching, fellowship, the breaking of bread and prayer. He calls listeners to come to God's Word looking for Christ rather than mere information, and to love one another through peacemaking, generosity and shared life, with simple, praising hearts."
+ "summary": "In this sermon on Acts 2:42-47, Chad shows that devotion is the natural result of the Spirit's conviction, as the early church continually devoted themselves to the apostles' teaching, fellowship, the breaking of bread and prayer. He calls listeners to come to God's Word looking for Christ rather than mere information, and to love one another through peacemaking, generosity and shared life, with simple, praising hearts.",
+ "topics": [
+  "The Local Church",
+  "Love for Others"
+ ],
+ "sections": [
+  {
+   "topic": "The Bible",
+   "start": 333,
+   "end": 990,
+   "note": "Devotion to apostles' teaching; come to Scripture to see Christ"
+  },
+  {
+   "topic": "Money and Generosity",
+   "start": 1455,
+   "end": 1581,
+   "note": "Voluntary, willing charity among believers, not communism"
+  },
+  {
+   "topic": "Thankfulness and Joy",
+   "start": 1977,
+   "end": 2094,
+   "note": "Simple, glad hearts praising God day by day"
+  }
+ ]
 }

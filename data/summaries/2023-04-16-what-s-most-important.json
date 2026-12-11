@@ -1,4 +1,21 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on 1 Corinthians 15:3-4, Bill teaches that a relationship with God through Jesus is the most important thing in life, and that the cross is the heart of the gospel. At the cross our sins were forgiven, the power of sin was broken, and our enmity with God and with one another was abolished. Bill encourages listeners to preach this good news to themselves daily and to love unbelievers patiently, seeing them as victims of the enemy rather than as opponents."
+ "summary": "In this sermon on 1 Corinthians 15:3-4, Bill teaches that a relationship with God through Jesus is the most important thing in life, and that the cross is the heart of the gospel. At the cross our sins were forgiven, the power of sin was broken, and our enmity with God and with one another was abolished. Bill encourages listeners to preach this good news to themselves daily and to love unbelievers patiently, seeing them as victims of the enemy rather than as opponents.",
+ "topics": [
+  "The Cross"
+ ],
+ "sections": [
+  {
+   "topic": "Sin and Temptation",
+   "start": 944,
+   "end": 1243,
+   "note": "The power of sin over daily life is broken"
+  },
+  {
+   "topic": "Love for Others",
+   "start": 1477,
+   "end": 2121,
+   "note": "Unbelievers are victims of the enemy, not our enemies"
+  }
+ ]
 }

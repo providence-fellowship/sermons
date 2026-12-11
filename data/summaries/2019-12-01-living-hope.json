@@ -1,4 +1,28 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on 1 Peter 1:3-4, Chad celebrates the living hope that Advent brings. Out of great mercy, the Father has caused us to be born again through Jesus' resurrection, which secures our past and keeps us in the present by the Spirit. It also guarantees an inheritance that is imperishable, undefiled, and unfading. Chad calls listeners to cherish the gospel, show mercy, share this hope, and cling to Christ through suffering."
+ "summary": "In this sermon on 1 Peter 1:3-4, Chad celebrates the living hope that Advent brings. Out of great mercy, the Father has caused us to be born again through Jesus' resurrection, which secures our past and keeps us in the present by the Spirit. It also guarantees an inheritance that is imperishable, undefiled, and unfading. Chad calls listeners to cherish the gospel, show mercy, share this hope, and cling to Christ through suffering.",
+ "topics": [
+  "Hope",
+  "Christmas"
+ ],
+ "sections": [
+  {
+   "topic": "God's Greatness",
+   "start": 404,
+   "end": 678,
+   "note": "God's intrinsic blessedness: creative, holy, powerful and good"
+  },
+  {
+   "topic": "God's Love and Mercy",
+   "start": 678,
+   "end": 830,
+   "note": "Deserved condemnation, yet God chose mercy through Christ"
+  },
+  {
+   "topic": "Resurrection",
+   "start": 830,
+   "end": 1041,
+   "note": "Born again to living hope through Christ's resurrection"
+  }
+ ]
 }

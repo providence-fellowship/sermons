@@ -1,4 +1,22 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on Psalm 27, Chris shows how David, on the run from Saul, meets fear with confidence in the Lord as his light, salvation and stronghold. He highlights David's one desire to dwell in God's presence, his earnest prayer to seek God's face and be taught His ways, and his call to wait with courage. Chris urges listeners to grow a rooted, seeking faith through consistent spiritual disciplines."
+ "summary": "In this sermon on Psalm 27, Chris shows how David, on the run from Saul, meets fear with confidence in the Lord as his light, salvation and stronghold. He highlights David's one desire to dwell in God's presence, his earnest prayer to seek God's face and be taught His ways, and his call to wait with courage. Chris urges listeners to grow a rooted, seeking faith through consistent spiritual disciplines.",
+ "topics": [
+  "Anxiety and Peace",
+  "Seeking God"
+ ],
+ "sections": [
+  {
+   "topic": "The Holy Spirit",
+   "start": 1637,
+   "end": 1781,
+   "note": "Spirit teaches God's ways and leads us in them"
+  },
+  {
+   "topic": "Endurance",
+   "start": 1821,
+   "end": 2106,
+   "note": "Waiting actively and courageously for the Lord, rooted faith"
+  }
+ ]
 }

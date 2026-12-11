@@ -1,4 +1,22 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on John 18:33-38, Chad shows Jesus before Pilate declaring that his kingdom is not of this world and that he came to bear witness to the truth. Truth is not a concept but a person, Jesus, revealed only by God's grace. Chad calls listeners to know Jesus more through his Word, to shine his light as representatives in the world, and to stand firm on truth even though the world rejects it."
+ "summary": "In this sermon on John 18:33-38, Chad shows Jesus before Pilate declaring that his kingdom is not of this world and that he came to bear witness to the truth. Truth is not a concept but a person, Jesus, revealed only by God's grace. Chad calls listeners to know Jesus more through his Word, to shine his light as representatives in the world, and to stand firm on truth even though the world rejects it.",
+ "topics": [
+  "Who Jesus Is",
+  "Christmas"
+ ],
+ "sections": [
+  {
+   "topic": "The Bible",
+   "start": 1181,
+   "end": 1315,
+   "note": "Scripture is Jesus on paper; meet him there"
+  },
+  {
+   "topic": "Grace",
+   "start": 1792,
+   "end": 1992,
+   "note": "Only God's grace reveals the foolish gospel to sinners"
+  }
+ ]
 }

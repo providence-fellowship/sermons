@@ -1,4 +1,28 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on Judges 10:6-11:1, Chase shows that God loves His children even though Israel repeatedly turned to other gods. God's love disciplines them for their good, produces repentance, and is moved by compassion to deliver them, finally through Jesus rather than a flawed judge like Jephthah. Chase calls listeners to take God's correction as a Father's love, to repent in prayer, and to rest in His everlasting love."
+ "summary": "In this sermon on Judges 10:6-11:1, Chase shows that God loves His children even though Israel repeatedly turned to other gods. God's love disciplines them for their good, produces repentance, and is moved by compassion to deliver them, finally through Jesus rather than a flawed judge like Jephthah. Chase calls listeners to take God's correction as a Father's love, to repent in prayer, and to rest in His everlasting love.",
+ "topics": [
+  "God's Love and Mercy",
+  "Repentance"
+ ],
+ "sections": [
+  {
+   "topic": "Sin and Temptation",
+   "start": 330,
+   "end": 648,
+   "note": "Israel's repeated idolatry and our own compromise"
+  },
+  {
+   "topic": "Suffering and Trials",
+   "start": 867,
+   "end": 1376,
+   "note": "God's loving discipline corrects us and produces holiness"
+  },
+  {
+   "topic": "Prayer",
+   "start": 1785,
+   "end": 1974,
+   "note": "Seeking God's mercy in prayer, per Calvin"
+  }
+ ]
 }

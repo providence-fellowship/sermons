@@ -1,4 +1,21 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on Matthew 3:13-17, Chad explains that Jesus' baptism shows His passion to fulfill all righteousness and that the Spirit rests on Him to equip Him for ministry. Believers are called to share both that passion for righteousness and the same Spirit's power. Chad urges listeners to grow in knowledge of Christ through the Word, to ask God for the Spirit's filling, and to live as a church that depends on Him."
+ "summary": "In this sermon on Matthew 3:13-17, Chad explains that Jesus' baptism shows His passion to fulfill all righteousness and that the Spirit rests on Him to equip Him for ministry. Believers are called to share both that passion for righteousness and the same Spirit's power. Chad urges listeners to grow in knowledge of Christ through the Word, to ask God for the Spirit's filling, and to live as a church that depends on Him.",
+ "topics": [
+  "The Holy Spirit"
+ ],
+ "sections": [
+  {
+   "topic": "Holiness",
+   "start": 297,
+   "end": 820,
+   "note": "Defining righteousness; our lack of passion for it, Christ fulfills it"
+  },
+  {
+   "topic": "The Bible",
+   "start": 820,
+   "end": 1190,
+   "note": "Growing in knowledge of God's Word increases passion for righteousness"
+  }
+ ]
 }

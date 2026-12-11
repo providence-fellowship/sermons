@@ -1,0 +1,786 @@
+[
+ {
+  "group": "Knowing God",
+  "topics": [
+   {
+    "name": "God's Love and Mercy",
+    "about": "His steadfast love, compassion and kindness toward sinners.",
+    "synonyms": [
+     "loved",
+     "compassion",
+     "kindness",
+     "lovingkindness",
+     "steadfast love",
+     "merciful",
+     "tender",
+     "Father's love"
+    ]
+   },
+   {
+    "name": "God's Sovereignty",
+    "about": "God's rule over all things, and his plan that cannot fail.",
+    "synonyms": [
+     "sovereign",
+     "providence",
+     "control",
+     "God's will",
+     "God's plan",
+     "election",
+     "predestination",
+     "purpose"
+    ]
+   },
+   {
+    "name": "God's Greatness",
+    "about": "His power, majesty and glory, and our smallness before him.",
+    "synonyms": [
+     "majesty",
+     "glory",
+     "power",
+     "almighty",
+     "holy",
+     "awesome",
+     "omnipotent",
+     "Creator"
+    ]
+   },
+   {
+    "name": "God's Promises",
+    "about": "What God has pledged, and why he can be trusted to keep it.",
+    "synonyms": [
+     "promise",
+     "covenant",
+     "faithfulness",
+     "faithful",
+     "trust",
+     "trustworthy",
+     "assurance",
+     "fulfilled"
+    ]
+   },
+   {
+    "name": "Who Jesus Is",
+    "about": "The person of Christ: his deity, humanity and offices.",
+    "synonyms": [
+     "Christ",
+     "Messiah",
+     "Son of God",
+     "deity",
+     "incarnation",
+     "Lord",
+     "Savior",
+     "high priest",
+     "identity of Jesus"
+    ]
+   },
+   {
+    "name": "The Holy Spirit",
+    "about": "The Spirit's person and his work in believers and the church.",
+    "synonyms": [
+     "Spirit",
+     "Pentecost",
+     "filled with the Spirit",
+     "fruit of the Spirit",
+     "Comforter",
+     "Helper",
+     "indwelling"
+    ]
+   },
+   {
+    "name": "Fear of the Lord",
+    "about": "Reverence and awe before God, and living in light of it.",
+    "synonyms": [
+     "fear",
+     "fearing God",
+     "reverence",
+     "awe",
+     "respect",
+     "tremble",
+     "wisdom"
+    ]
+   },
+   {
+    "name": "Seeking God",
+    "about": "Desiring, pursuing and delighting in God above all else.",
+    "synonyms": [
+     "seek",
+     "pursue",
+     "desire",
+     "delight",
+     "hunger",
+     "thirst",
+     "devotion",
+     "quiet time",
+     "knowing God"
+    ]
+   },
+   {
+    "name": "The Bible",
+    "about": "The authority, truth and sufficiency of God's Word.",
+    "synonyms": [
+     "Scripture",
+     "Word of God",
+     "God's Word",
+     "truth",
+     "inspiration",
+     "authority",
+     "Bible reading",
+     "study",
+     "doctrine"
+    ]
+   },
+   {
+    "name": "Prayer",
+    "about": "Why and how we pray, and God's answers.",
+    "synonyms": [
+     "pray",
+     "praying",
+     "intercession",
+     "petition",
+     "ask",
+     "fasting",
+     "Lord's Prayer",
+     "supplication"
+    ]
+   },
+   {
+    "name": "Worship",
+    "about": "Praising God, alone and gathered with his people.",
+    "synonyms": [
+     "praise",
+     "singing",
+     "adoration",
+     "glorify",
+     "exalt",
+     "music",
+     "worship service"
+    ]
+   },
+   {
+    "name": "Thankfulness and Joy",
+    "about": "Gratitude and gladness in God in every circumstance.",
+    "synonyms": [
+     "thanks",
+     "thanksgiving",
+     "gratitude",
+     "grateful",
+     "rejoice",
+     "gladness",
+     "happiness",
+     "joyful"
+    ]
+   }
+  ]
+ },
+ {
+  "group": "The gospel",
+  "topics": [
+   {
+    "name": "The Gospel",
+    "about": "The good news of salvation in Jesus Christ.",
+    "synonyms": [
+     "good news",
+     "salvation",
+     "saved",
+     "justification",
+     "redemption",
+     "born again",
+     "believe",
+     "faith in Christ"
+    ]
+   },
+   {
+    "name": "Grace",
+    "about": "God's undeserved favor that saves and sustains us.",
+    "synonyms": [
+     "unmerited favor",
+     "gift",
+     "mercy",
+     "undeserved",
+     "works",
+     "legalism",
+     "earning",
+     "free"
+    ]
+   },
+   {
+    "name": "The Cross",
+    "about": "Christ's death for sinners and what it accomplished.",
+    "synonyms": [
+     "crucifixion",
+     "atonement",
+     "blood",
+     "sacrifice",
+     "substitution",
+     "Calvary",
+     "death of Christ",
+     "propitiation"
+    ]
+   },
+   {
+    "name": "Resurrection",
+    "about": "Christ raised from the dead, and our resurrection in him.",
+    "synonyms": [
+     "risen",
+     "raised",
+     "empty tomb",
+     "alive",
+     "victory over death",
+     "new life"
+    ]
+   },
+   {
+    "name": "Repentance",
+    "about": "Turning from sin to God, and confessing honestly.",
+    "synonyms": [
+     "repent",
+     "confess",
+     "confession",
+     "turn",
+     "sorrow",
+     "forgiveness of sins",
+     "contrition",
+     "guilt"
+    ]
+   },
+   {
+    "name": "Assurance of Salvation",
+    "about": "Knowing that we belong to Christ and are secure in him.",
+    "synonyms": [
+     "assurance",
+     "security",
+     "eternal security",
+     "doubt",
+     "doubts",
+     "am I saved",
+     "confidence",
+     "adoption"
+    ]
+   }
+  ]
+ },
+ {
+  "group": "Growing as a Christian",
+  "topics": [
+   {
+    "name": "Holiness",
+    "about": "Being set apart for God in how we think and live.",
+    "synonyms": [
+     "holy",
+     "sanctification",
+     "godliness",
+     "purity",
+     "righteous living",
+     "set apart",
+     "obedience"
+    ]
+   },
+   {
+    "name": "Sin and Temptation",
+    "about": "The nature of sin, and how to fight it.",
+    "synonyms": [
+     "sin",
+     "tempted",
+     "temptation",
+     "struggle",
+     "flesh",
+     "addiction",
+     "idolatry",
+     "idols",
+     "lust of the flesh"
+    ]
+   },
+   {
+    "name": "Sexual Purity",
+    "about": "Honoring God with our bodies and desires.",
+    "synonyms": [
+     "lust",
+     "pornography",
+     "adultery",
+     "sexual immorality",
+     "sex",
+     "purity",
+     "fornication",
+     "chastity"
+    ]
+   },
+   {
+    "name": "Following Jesus",
+    "about": "Discipleship: the call, the cost and daily obedience.",
+    "synonyms": [
+     "discipleship",
+     "disciple",
+     "obey",
+     "obedience",
+     "take up your cross",
+     "cost",
+     "commitment",
+     "surrender"
+    ]
+   },
+   {
+    "name": "Spiritual Growth",
+    "about": "Maturing in faith, knowledge and Christlike character.",
+    "synonyms": [
+     "maturity",
+     "mature",
+     "growing",
+     "sanctification",
+     "discipline",
+     "spiritual disciplines",
+     "fruit",
+     "abide"
+    ]
+   },
+   {
+    "name": "Endurance",
+    "about": "Persevering in faith and finishing well.",
+    "synonyms": [
+     "perseverance",
+     "persevere",
+     "steadfast",
+     "patience",
+     "finish",
+     "stand firm",
+     "faithfulness",
+     "weary"
+    ]
+   },
+   {
+    "name": "Suffering and Trials",
+    "about": "Hardship, grief and God's purposes in them.",
+    "synonyms": [
+     "suffer",
+     "pain",
+     "grief",
+     "loss",
+     "hardship",
+     "affliction",
+     "tribulation",
+     "sorrow",
+     "sickness",
+     "death"
+    ]
+   },
+   {
+    "name": "Anxiety and Peace",
+    "about": "Worry and fear, and the peace God gives.",
+    "synonyms": [
+     "worry",
+     "worried",
+     "anxious",
+     "fear",
+     "afraid",
+     "stress",
+     "panic",
+     "calm",
+     "trust",
+     "depression"
+    ]
+   },
+   {
+    "name": "Contentment",
+    "about": "Being satisfied in Christ, whatever we have.",
+    "synonyms": [
+     "content",
+     "satisfied",
+     "enough",
+     "envy",
+     "coveting",
+     "greed",
+     "comparison",
+     "discontent"
+    ]
+   },
+   {
+    "name": "Hope",
+    "about": "Confident expectation in what God has promised.",
+    "synonyms": [
+     "hopeful",
+     "expectation",
+     "future",
+     "despair",
+     "hopeless",
+     "encouragement",
+     "waiting"
+    ]
+   },
+   {
+    "name": "Humility",
+    "about": "Lowliness before God and others; the danger of pride.",
+    "synonyms": [
+     "humble",
+     "pride",
+     "proud",
+     "arrogance",
+     "lowly",
+     "meekness",
+     "servant",
+     "selfishness"
+    ]
+   },
+   {
+    "name": "Rest and Priorities",
+    "about": "Sabbath rest, busyness and putting first things first.",
+    "synonyms": [
+     "Sabbath",
+     "busy",
+     "busyness",
+     "tired",
+     "burnout",
+     "time",
+     "priorities",
+     "stress",
+     "weary",
+     "margin"
+    ]
+   },
+   {
+    "name": "False Teaching",
+    "about": "Recognizing and resisting error and deception.",
+    "synonyms": [
+     "false teachers",
+     "heresy",
+     "deception",
+     "deceived",
+     "error",
+     "wolves",
+     "discernment",
+     "false prophets"
+    ]
+   },
+   {
+    "name": "Spiritual Warfare",
+    "about": "The enemy's schemes and standing firm against them.",
+    "synonyms": [
+     "Satan",
+     "devil",
+     "enemy",
+     "demons",
+     "armor of God",
+     "battle",
+     "evil",
+     "darkness"
+    ]
+   },
+   {
+    "name": "Work and Diligence",
+    "about": "Laziness, hard work and laboring for God's glory.",
+    "synonyms": [
+     "work",
+     "job",
+     "labor",
+     "lazy",
+     "laziness",
+     "sluggard",
+     "idleness",
+     "vocation",
+     "calling",
+     "career"
+    ]
+   }
+  ]
+ },
+ {
+  "group": "Home and relationships",
+  "topics": [
+   {
+    "name": "Marriage",
+    "about": "God's design for husbands and wives.",
+    "synonyms": [
+     "husband",
+     "wife",
+     "spouse",
+     "wedding",
+     "divorce",
+     "submission",
+     "headship",
+     "singleness",
+     "married"
+    ]
+   },
+   {
+    "name": "Family and Parenting",
+    "about": "Raising children and discipling them at home.",
+    "synonyms": [
+     "children",
+     "kids",
+     "parents",
+     "father",
+     "mother",
+     "family worship",
+     "raising children",
+     "home",
+     "generations"
+    ]
+   },
+   {
+    "name": "Love for Others",
+    "about": "Loving our neighbors, enemies and one another.",
+    "synonyms": [
+     "love one another",
+     "neighbor",
+     "kindness",
+     "compassion",
+     "enemies",
+     "hospitality",
+     "serving others",
+     "mercy"
+    ]
+   },
+   {
+    "name": "Forgiveness and Conflict",
+    "about": "Forgiving, being reconciled and handling disagreement.",
+    "synonyms": [
+     "forgive",
+     "forgiving",
+     "reconcile",
+     "reconciliation",
+     "bitterness",
+     "grudge",
+     "disagreement",
+     "fight",
+     "peacemaking",
+     "offense"
+    ]
+   },
+   {
+    "name": "Unity",
+    "about": "Oneness among believers, and what threatens it.",
+    "synonyms": [
+     "united",
+     "one body",
+     "division",
+     "divisions",
+     "fellowship",
+     "togetherness",
+     "harmony",
+     "one another"
+    ]
+   }
+  ]
+ },
+ {
+  "group": "Church and mission",
+  "topics": [
+   {
+    "name": "The Local Church",
+    "about": "What the church is, and why belonging to one matters.",
+    "synonyms": [
+     "church",
+     "body of Christ",
+     "congregation",
+     "membership",
+     "member",
+     "gathering",
+     "fellowship",
+     "community",
+     "attendance"
+    ]
+   },
+   {
+    "name": "Serving and Spiritual Gifts",
+    "about": "Using what God has given to build up the body.",
+    "synonyms": [
+     "serve",
+     "service",
+     "ministry",
+     "gifts",
+     "volunteer",
+     "gifting",
+     "calling",
+     "tongues",
+     "prophecy"
+    ]
+   },
+   {
+    "name": "Leadership",
+    "about": "Elders, pastors and godly leadership.",
+    "synonyms": [
+     "elders",
+     "pastors",
+     "deacons",
+     "shepherd",
+     "overseer",
+     "leaders",
+     "authority",
+     "qualifications"
+    ]
+   },
+   {
+    "name": "Sharing the Gospel",
+    "about": "Evangelism and missions, near and far.",
+    "synonyms": [
+     "evangelism",
+     "witness",
+     "witnessing",
+     "missions",
+     "missionary",
+     "Great Commission",
+     "outreach",
+     "testimony",
+     "the lost"
+    ]
+   },
+   {
+    "name": "Persecution",
+    "about": "Opposition for the faith, and boldness under it.",
+    "synonyms": [
+     "persecuted",
+     "opposition",
+     "boldness",
+     "courage",
+     "martyr",
+     "hated",
+     "suffering for Christ",
+     "stand"
+    ]
+   },
+   {
+    "name": "Baptism and the Lord's Supper",
+    "about": "The two ordinances Christ gave his church.",
+    "synonyms": [
+     "baptize",
+     "baptized",
+     "communion",
+     "Lord's table",
+     "ordinances",
+     "bread and cup",
+     "sacraments"
+    ]
+   },
+   {
+    "name": "Money and Generosity",
+    "about": "Stewardship, giving and the danger of riches.",
+    "synonyms": [
+     "giving",
+     "tithe",
+     "tithing",
+     "wealth",
+     "riches",
+     "stewardship",
+     "generous",
+     "offering",
+     "possessions",
+     "greed"
+    ]
+   }
+  ]
+ },
+ {
+  "group": "Last things and seasons",
+  "topics": [
+   {
+    "name": "Christ's Return",
+    "about": "The second coming, and being ready for it.",
+    "synonyms": [
+     "second coming",
+     "end times",
+     "last days",
+     "return of Christ",
+     "rapture",
+     "Revelation",
+     "watchful",
+     "ready"
+    ]
+   },
+   {
+    "name": "Judgment and Hell",
+    "about": "God's wrath against sin and the final judgment.",
+    "synonyms": [
+     "wrath",
+     "judgment day",
+     "condemnation",
+     "eternal punishment",
+     "lake of fire",
+     "justice",
+     "warning"
+    ]
+   },
+   {
+    "name": "Heaven",
+    "about": "Eternal life and the new creation.",
+    "synonyms": [
+     "eternity",
+     "eternal life",
+     "new creation",
+     "new heavens and new earth",
+     "paradise",
+     "glory",
+     "new Jerusalem"
+    ]
+   },
+   {
+    "name": "Christmas",
+    "about": "Advent and the birth of Christ.",
+    "synonyms": [
+     "Advent",
+     "nativity",
+     "birth of Jesus",
+     "incarnation",
+     "manger",
+     "Bethlehem",
+     "Emmanuel"
+    ]
+   },
+   {
+    "name": "Easter",
+    "about": "Palm Sunday, Good Friday and Resurrection Sunday.",
+    "synonyms": [
+     "Palm Sunday",
+     "Good Friday",
+     "Resurrection Sunday",
+     "Holy Week",
+     "triumphal entry",
+     "empty tomb"
+    ]
+   }
+  ]
+ },
+ {
+  "group": "Other",
+  "topics": [
+   {
+    "name": "Sanctity of Life",
+    "about": "The value of every person made in God's image.",
+    "synonyms": [
+     "abortion",
+     "pro-life",
+     "unborn",
+     "image of God",
+     "human dignity",
+     "life"
+    ]
+   },
+   {
+    "name": "Our Words",
+    "about": "How we use our tongues, speech that wounds or heals, gossip and encouragement.",
+    "synonyms": [
+     "speech",
+     "tongue",
+     "gossip",
+     "harsh words",
+     "slander",
+     "encouragement",
+     "talking",
+     "social media",
+     "unkind words"
+    ]
+   },
+   {
+    "name": "Honesty",
+    "about": "Telling the truth and keeping our word before God and people.",
+    "synonyms": [
+     "truthfulness",
+     "lying",
+     "integrity",
+     "oaths",
+     "vows",
+     "keeping promises",
+     "deceit",
+     "dishonesty"
+    ]
+   }
+  ]
+ }
+]

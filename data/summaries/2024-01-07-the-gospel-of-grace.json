@@ -1,4 +1,16 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on Galatians 1:6-9, Chase shows Paul defending the one gospel of grace against teachers who added works of the law. Salvation is entirely Christ's doing, received by faith alone. He calls listeners to prize the gospel, refuse to mix their own works into it, and keep it pure by rejecting anyone who distorts it, while distinguishing gospel issues from secondary matters."
+ "summary": "In this sermon on Galatians 1:6-9, Chase shows Paul defending the one gospel of grace against teachers who added works of the law. Salvation is entirely Christ's doing, received by faith alone. He calls listeners to prize the gospel, refuse to mix their own works into it, and keep it pure by rejecting anyone who distorts it, while distinguishing gospel issues from secondary matters.",
+ "topics": [
+  "The Gospel",
+  "Grace"
+ ],
+ "sections": [
+  {
+   "topic": "False Teaching",
+   "start": 1663,
+   "end": 1990,
+   "note": "Refusing those who distort the gospel; tiers of doctrinal difference"
+  }
+ ]
 }

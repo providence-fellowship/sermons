@@ -1,4 +1,28 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on Revelation 2:1-7, Chad explains that Jesus commends Ephesus for tireless labor and for guarding doctrine, yet rebukes them for abandoning their first love. He teaches that believers should toil for their own hearts, for one another, and against error, but only from the love of the gospel, since there is nothing we can do to make God happy. Chad calls listeners to remember, repent, and labor out of God's love in Christ."
+ "summary": "In this sermon on Revelation 2:1-7, Chad explains that Jesus commends Ephesus for tireless labor and for guarding doctrine, yet rebukes them for abandoning their first love. He teaches that believers should toil for their own hearts, for one another, and against error, but only from the love of the gospel, since there is nothing we can do to make God happy. Chad calls listeners to remember, repent, and labor out of God's love in Christ.",
+ "topics": [
+  "The Gospel",
+  "Work and Diligence"
+ ],
+ "sections": [
+  {
+   "topic": "Spiritual Growth",
+   "start": 671,
+   "end": 857,
+   "note": "Guard your own heart; examine spiritual disciplines honestly"
+  },
+  {
+   "topic": "The Local Church",
+   "start": 857,
+   "end": 1047,
+   "note": "Toil for one another; meaningful connection in the body"
+  },
+  {
+   "topic": "False Teaching",
+   "start": 1047,
+   "end": 1243,
+   "note": "Guard doctrine and behavior against worldliness in the church"
+  }
+ ]
 }

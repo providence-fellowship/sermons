@@ -1,4 +1,34 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on Matthew 11:25-30, Chase explains that the things of the kingdom are hidden from the proud and self-sufficient and revealed to the weak and childlike, according to the Father's good pleasure. Jesus invites all who are weary and burdened to come to him for rest. Chase urges listeners to pray for those they are burdened for, to receive free forgiveness, and to take up Jesus' gentle yoke and learn from him."
+ "summary": "In this sermon on Matthew 11:25-30, Chase explains that the things of the kingdom are hidden from the proud and self-sufficient and revealed to the weak and childlike, according to the Father's good pleasure. Jesus invites all who are weary and burdened to come to him for rest. Chase urges listeners to pray for those they are burdened for, to receive free forgiveness, and to take up Jesus' gentle yoke and learn from him.",
+ "topics": [
+  "Grace",
+  "The Gospel"
+ ],
+ "sections": [
+  {
+   "topic": "Humility",
+   "start": 292,
+   "end": 829,
+   "note": "Gospel hidden from the proud, revealed to the weak"
+  },
+  {
+   "topic": "Sharing the Gospel",
+   "start": 829,
+   "end": 1012,
+   "note": "Burden for the lost; the gospel needs no dressing up"
+  },
+  {
+   "topic": "Who Jesus Is",
+   "start": 1153,
+   "end": 1409,
+   "note": "Jesus holds all knowledge and authority; reveals the Father"
+  },
+  {
+   "topic": "Following Jesus",
+   "start": 1832,
+   "end": 2192,
+   "note": "Take Christ's yoke, learn from him, find rest"
+  }
+ ]
 }

@@ -1,4 +1,22 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on Psalm 84:5-7, Chase teaches that true worshipers pursue the presence of God, and that the one whose strength is in Him is blessed. He calls listeners to pray in dependence on God, to stay devoted to the way to Zion, to persevere through valleys of suffering alongside the church, and to press on with determination using the means God gives, confident every pilgrim will arrive."
+ "summary": "In this sermon on Psalm 84:5-7, Chase teaches that true worshipers pursue the presence of God, and that the one whose strength is in Him is blessed. He calls listeners to pray in dependence on God, to stay devoted to the way to Zion, to persevere through valleys of suffering alongside the church, and to press on with determination using the means God gives, confident every pilgrim will arrive.",
+ "topics": [
+  "Seeking God",
+  "Endurance"
+ ],
+ "sections": [
+  {
+   "topic": "Suffering and Trials",
+   "start": 1398,
+   "end": 1917,
+   "note": "Persevering through the valley of Baca: temporary, shared, purposeful, graced"
+  },
+  {
+   "topic": "The Local Church",
+   "start": 1535,
+   "end": 1656,
+   "note": "We need the caravan of saints; no lone Christians"
+  }
+ ]
 }

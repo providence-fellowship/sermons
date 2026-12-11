@@ -1,4 +1,22 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on Jeremiah 33:23-26, Chase shows that even when Judah despaired in exile, God's promises stood firm: the new covenant, a people for himself, a king from David's line, and an eternal priesthood, all fulfilled in Christ. Because the promises are as permanent as the fixed order of creation, Chase calls listeners not to let circumstances speak louder than God's Word, and to believe his mercy for themselves and proclaim it to others."
+ "summary": "In this sermon on Jeremiah 33:23-26, Chase shows that even when Judah despaired in exile, God's promises stood firm: the new covenant, a people for himself, a king from David's line, and an eternal priesthood, all fulfilled in Christ. Because the promises are as permanent as the fixed order of creation, Chase calls listeners not to let circumstances speak louder than God's Word, and to believe his mercy for themselves and proclaim it to others.",
+ "topics": [
+  "God's Promises",
+  "Hope"
+ ],
+ "sections": [
+  {
+   "topic": "Grace",
+   "start": 967,
+   "end": 1198,
+   "note": "God forgives rebels and makes them his people"
+  },
+  {
+   "topic": "Who Jesus Is",
+   "start": 1221,
+   "end": 1702,
+   "note": "Christ as promised King and priest, interceding for us"
+  }
+ ]
 }

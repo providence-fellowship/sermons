@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block title %}Topics · {{ site_title }}{% endblock %}
+{% block hero %}
+<div class="wrap hero slim">
+  <h1>Topics</h1>
+  <p class="lede">Find sermons, and parts of sermons, by what they teach on.</p>
+</div>
+{% endblock %}
+{% block main %}
+<p class="jump topic-jump">{% for group in groups %}<a href="#{{ group.name|topicslug }}">{{ group.name }}</a>{% endfor %}</p>
+{% for group in groups %}
+<h2 class="group-head" id="{{ group.name|topicslug }}">{{ group.name }}</h2>
+<ul class="topic-grid">
+  {% for t in group.topics %}
+  <li>
+    <a class="topic-card" href="{{ base }}topics/{{ t.slug }}/">
+      <b>{{ t.name }}</b>
+      <span class="about">{{ t.about }}</span>
+      <span class="tally">{{ t.sermons|length }} sermon{{ 's' if t.sermons|length != 1 }}{% if t.parts %} · {{ t.parts|length }} section{{ 's' if t.parts|length != 1 }}{% endif %}</span>
+    </a>
+  </li>
+  {% endfor %}
+</ul>
+{% endfor %}
+{% endblock %}

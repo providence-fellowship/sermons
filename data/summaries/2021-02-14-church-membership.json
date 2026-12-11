@@ -1,4 +1,34 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on Matthew 28:18-20, Chad lays out the church's mission as following Jesus together and making disciples, through prayer, the Word, Christ-centered community, and evangelism. He explains that the local church is God's chosen context for discipleship and contrasts commitment-based membership with a country-club mentality. He invites listeners to formally become members, give generously, serve, and pursue disciple-making relationships."
+ "summary": "In this sermon on Matthew 28:18-20, Chad lays out the church's mission as following Jesus together and making disciples, through prayer, the Word, Christ-centered community, and evangelism. He explains that the local church is God's chosen context for discipleship and contrasts commitment-based membership with a country-club mentality. He invites listeners to formally become members, give generously, serve, and pursue disciple-making relationships.",
+ "topics": [
+  "The Local Church",
+  "Following Jesus"
+ ],
+ "sections": [
+  {
+   "topic": "Prayer",
+   "start": 628,
+   "end": 853,
+   "note": "Prayer as a cornerstone of following Jesus"
+  },
+  {
+   "topic": "The Bible",
+   "start": 853,
+   "end": 1011,
+   "note": "Knowing God's Word trains and protects us"
+  },
+  {
+   "topic": "Sharing the Gospel",
+   "start": 1218,
+   "end": 1353,
+   "note": "Evangelism flows from a Christ-centered community"
+  },
+  {
+   "topic": "Money and Generosity",
+   "start": 3242,
+   "end": 3457,
+   "note": "New Testament giving to the local church"
+  }
+ ]
 }

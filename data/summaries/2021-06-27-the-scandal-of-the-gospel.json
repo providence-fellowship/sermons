@@ -1,4 +1,22 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on Matthew 27:15-25, Chad explores the scandal of the cross, in which the innocent Jesus was condemned in place of the notorious Barabbas, and in place of us. He warns against growing bored with the gospel or neglecting it, and urges listeners to cherish it daily and fight sin by gazing at Christ. Pilate's passivity and the fickle crowd lead Chad to call us to stand with Jesus as true disciples, even when his gospel offends."
+ "summary": "In this sermon on Matthew 27:15-25, Chad explores the scandal of the cross, in which the innocent Jesus was condemned in place of the notorious Barabbas, and in place of us. He warns against growing bored with the gospel or neglecting it, and urges listeners to cherish it daily and fight sin by gazing at Christ. Pilate's passivity and the fickle crowd lead Chad to call us to stand with Jesus as true disciples, even when his gospel offends.",
+ "topics": [
+  "The Cross",
+  "The Gospel"
+ ],
+ "sections": [
+  {
+   "topic": "Spiritual Warfare",
+   "start": 1062,
+   "end": 1197,
+   "note": "The cross put Satan and evil powers to open shame"
+  },
+  {
+   "topic": "Following Jesus",
+   "start": 1514,
+   "end": 2009,
+   "note": "Disciples identify with Christ's offensive gospel, not the crowd"
+  }
+ ]
 }

@@ -1,4 +1,22 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on Psalm 36, Chad shows that Scripture describes our hearts as deeply sinful and blind to their own wickedness, so our greatest need is a Savior from sin, not merely help with problems. David then turns to the steadfast love of the Lord, which shelters and sustains those who fear Him. Chad calls listeners to honestly confess their sin, come to Christ for Christ Himself, and walk in the fear of the Lord."
+ "summary": "In this sermon on Psalm 36, Chad shows that Scripture describes our hearts as deeply sinful and blind to their own wickedness, so our greatest need is a Savior from sin, not merely help with problems. David then turns to the steadfast love of the Lord, which shelters and sustains those who fear Him. Chad calls listeners to honestly confess their sin, come to Christ for Christ Himself, and walk in the fear of the Lord.",
+ "topics": [
+  "Sin and Temptation",
+  "The Gospel"
+ ],
+ "sections": [
+  {
+   "topic": "Fear of the Lord",
+   "start": 1234,
+   "end": 1471,
+   "note": "Walking in the fear of the Lord is the solution"
+  },
+  {
+   "topic": "God's Love and Mercy",
+   "start": 1471,
+   "end": 1616,
+   "note": "David turns to God's steadfast love that keeps him"
+  }
+ ]
 }

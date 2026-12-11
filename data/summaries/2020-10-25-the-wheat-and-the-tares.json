@@ -1,4 +1,22 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on Matthew 13:24-30, Bill explains the parable of the weeds as Jesus himself interpreted it: the good seed and the enemy's seed grow together in the world until the harvest at the close of the age. Bill notes that believers also fight a battle between flesh and Spirit in their own hearts. He encourages listeners to keep sharing the gospel and to hold fast to the hope that grace will overcome at last."
+ "summary": "In this sermon on Matthew 13:24-30, Bill explains the parable of the weeds as Jesus himself interpreted it: the good seed and the enemy's seed grow together in the world until the harvest at the close of the age. Bill notes that believers also fight a battle between flesh and Spirit in their own hearts. He encourages listeners to keep sharing the gospel and to hold fast to the hope that grace will overcome at last.",
+ "topics": [
+  "Christ's Return",
+  "Sin and Temptation"
+ ],
+ "sections": [
+  {
+   "topic": "Hope",
+   "start": 581,
+   "end": 788,
+   "note": "Longing for Christ's return gives hope amid overwhelming wickedness"
+  },
+  {
+   "topic": "Judgment and Hell",
+   "start": 1124,
+   "end": 1360,
+   "note": "God's perfect judgment and the final gathering of believers and rejecters"
+  }
+ ]
 }

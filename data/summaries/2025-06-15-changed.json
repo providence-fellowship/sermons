@@ -1,4 +1,22 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on Acts 3:1-10, Chad uses the healing of the man lame from birth to show that the gospel does not merely help us but remakes us, since we come to Christ helpless and with nothing to offer. Peter gives him something better than silver and gold in the name of Jesus. Chad calls listeners to receive Christ freely, be content with Jesus alone rather than \"Jesus plus\" anything, and walk and rejoice in their changed lives."
+ "summary": "In this sermon on Acts 3:1-10, Chad uses the healing of the man lame from birth to show that the gospel does not merely help us but remakes us, since we come to Christ helpless and with nothing to offer. Peter gives him something better than silver and gold in the name of Jesus. Chad calls listeners to receive Christ freely, be content with Jesus alone rather than \"Jesus plus\" anything, and walk and rejoice in their changed lives.",
+ "topics": [
+  "The Gospel",
+  "Grace"
+ ],
+ "sections": [
+  {
+   "topic": "Sin and Temptation",
+   "start": 702,
+   "end": 944,
+   "note": "We are spiritually crippled and dead, not merely needing help"
+  },
+  {
+   "topic": "Contentment",
+   "start": 1724,
+   "end": 1945,
+   "note": "Christ alone is enough; not Jesus plus anything"
+  }
+ ]
 }

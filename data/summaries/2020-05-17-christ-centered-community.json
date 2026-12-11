@@ -1,4 +1,28 @@
 {
  "model": "claude-sonnet",
- "summary": "In this sermon on John 17, Chad looks at Jesus' prayer that his followers would be one, and describes two marks of Christ-centered community: a shared glory and a shared love. The church is united in pursuing God's power and holiness, and in the love Christ displayed on the cross. Chad encourages listeners to live holy lives together and to love one another sacrificially so that the world may know God."
+ "summary": "In this sermon on John 17, Chad looks at Jesus' prayer that his followers would be one, and describes two marks of Christ-centered community: a shared glory and a shared love. The church is united in pursuing God's power and holiness, and in the love Christ displayed on the cross. Chad encourages listeners to live holy lives together and to love one another sacrificially so that the world may know God.",
+ "topics": [
+  "Unity",
+  "The Local Church"
+ ],
+ "sections": [
+  {
+   "topic": "God's Greatness",
+   "start": 296,
+   "end": 619,
+   "note": "The glory of God's power and majesty"
+  },
+  {
+   "topic": "Holiness",
+   "start": 619,
+   "end": 1082,
+   "note": "God's holy glory; Christ purifies us for holiness"
+  },
+  {
+   "topic": "The Cross",
+   "start": 1464,
+   "end": 1660,
+   "note": "Christ's death displays God's perfect love"
+  }
+ ]
 }
