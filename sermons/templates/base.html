@@ -5,7 +5,19 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
   <title>{% block title %}{{ site_title }}{% endblock %}</title>
-  <meta name="description" content="{% block description %}Searchable archive of sermons from {{ church_name }} in Harvest, Alabama.{% endblock %}">
+  <meta name="description" content="{% block description %}Search every {{ church_name }} sermon since 2018 by word, topic or Scripture passage. Audio and full transcripts.{% endblock %}">
+  {# Link previews (Facebook, iMessage, Slack and others) #}
+  <meta property="og:site_name" content="{{ site_title }}">
+  <meta property="og:type" content="{% block og_type %}website{% endblock %}">
+  <meta property="og:title" content="{% block og_title %}{{ self.title() }}{% endblock %}">
+  <meta property="og:description" content="{{ self.description() }}">
+  <meta property="og:url" content="{{ page_url }}">
+  <meta property="og:image" content="{{ site_url }}/assets/share.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="{{ church_name }} sermon archive">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="{{ page_url }}">
   <link rel="icon" href="{{ base }}assets/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="{{ base }}favicon.ico" sizes="48x48">
   <link rel="apple-touch-icon" href="{{ base }}assets/apple-touch-icon.png">

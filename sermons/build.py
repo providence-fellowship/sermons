@@ -15,7 +15,7 @@ from pathlib import Path
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 from markupsafe import Markup, escape
 
-from . import CHURCH_NAME, CHURCH_URL, DATA, ROOT, SITE_TITLE, SPOTIFY_SHOW_URL, TRANSCRIPT_DIR
+from . import CHURCH_NAME, CHURCH_URL, DATA, ROOT, SITE_TITLE, SITE_URL, SPOTIFY_SHOW_URL, TRANSCRIPT_DIR
 from .bible import BOOK_NAMES, CHAPTERS, TESTAMENT, Ref, book_aliases, find_refs, slug
 from .readings import bible, find_readings
 from . import topics
@@ -278,6 +278,7 @@ def build(base: str, run_pagefind: bool = True) -> None:
         church_name=CHURCH_NAME,
         church_url=CHURCH_URL,
         spotify_url=SPOTIFY_SHOW_URL,
+        site_url=SITE_URL,
     )
 
     # Empty dist/ rather than deleting it, so a preview server running in it keeps working.
@@ -290,6 +291,7 @@ def build(base: str, run_pagefind: bool = True) -> None:
     def render(template: str, out: str, **ctx) -> None:
         path = DIST / out
         path.parent.mkdir(parents=True, exist_ok=True)
+        ctx["page_url"] = f"{SITE_URL}/{out.removesuffix('index.html')}"
         html = env.get_template(template).render(**ctx).replace("%BASE%", base)
         path.write_text(html, encoding="utf-8")
 

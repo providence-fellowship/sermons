@@ -1,6 +1,8 @@
 {% extends "base.html" %}
 {% block title %}{{ s.title }} · {{ site_title }}{% endblock %}
-{% block description %}{{ s.title }}{% if s.speaker %} — {{ s.speaker }}{% endif %}{% if s.passage %}, {{ s.passage }}{% endif %}. {{ s.date_long }}.{% endblock %}
+{% block description %}{% if s.summary %}{{ s.summary }}{% else %}{{ s.title }}{% if s.speaker %} — {{ s.speaker }}{% endif %}{% if s.passage %}, {{ s.passage }}{% endif %}. {{ s.date_long }}.{% endif %}{% endblock %}
+{% block og_type %}article{% endblock %}
+{% block og_title %}{{ s.title }}{% if s.speaker %} · {{ s.speaker }}{% endif %}{% if s.passage %} · {{ s.passage }}{% endif %}{% endblock %}
 {% block hero %}
 <div class="wrap hero slim sermon-hero">
   <p class="crumbs">

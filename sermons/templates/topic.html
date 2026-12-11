@@ -1,6 +1,7 @@
 {% extends "base.html" %}
 {% from "_macros.html" import sermon_row %}
 {% block title %}{{ t.name }} · {{ site_title }}{% endblock %}
+{% block description %}{{ t.about }} {{ t.sermons|length }} sermon{{ "s" if t.sermons|length != 1 }} from {{ church_name }} on {{ t.name }}.{% endblock %}
 {% block hero %}
 <div class="wrap hero slim">
   <p class="crumbs"><a href="{{ base }}topics/">Topics</a> · {{ group }}</p>
